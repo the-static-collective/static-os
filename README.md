@@ -128,3 +128,7 @@ UNRESOLVED != ABSENT
 SUPABARDO STATE != CANON
 BOOT != CONTINUITY
 ```
+
+## Battlestar review
+
+[BATTLESTAR-REVIEW-002](docs/BATTLESTAR-REVIEW-002.md) pins a candidate HOUSE read-only receipt viewer; no image build, boot or automatic authority is claimed.
