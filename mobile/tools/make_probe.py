@@ -9,7 +9,7 @@ def main():
     cert=re.search(r"Signer #1 certificate SHA-256 digest: ([0-9a-fA-F]{64})",info)
     if not cert: raise ValueError("No signer")
     data=apk.read_bytes()
-    payload=json.dumps({"schema":"static.capability.release/v1","id":"static.probe","label":"Static Probe","sequence":1,"expires":int(time.time())+7*86400,"habitat":"android","artifact":{"sha256":hashlib.sha256(data).hexdigest(),"bytes":len(data),"mediaType":"application/vnd.android.package-archive","providers":sys.argv[4:]},"adapter":{"packageName":"org.abundent.staticprobe","versionCode":1,"certificateSha256":cert.group(1).lower()},"offers":["android.launch/v1"]},separators=(",",":")).encode()
+    payload=json.dumps({"schema":"static.capability.release/v1","id":"static.probe","label":"Static Probe","sequence":1,"expires":int(time.time())+7*86400,"habitat":"android","artifact":{"sha256":hashlib.sha256(data).hexdigest(),"bytes":len(data),"mediaType":"application/vnd.android.package-archive","providers":sys.argv[4:]},"adapter":{"packageName":"org.abundent.staticprobe.living","versionCode":1,"certificateSha256":cert.group(1).lower()},"offers":["android.launch/v1"]},separators=(",",":")).encode()
     with tempfile.TemporaryDirectory() as td:
         key=str(pathlib.Path(td)/"test.pem")
         run("openssl","ecparam","-name","prime256v1","-genkey","-noout","-out",key)

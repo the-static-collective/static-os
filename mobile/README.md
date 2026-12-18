@@ -1,4 +1,6 @@
 # GENESIS MOBILE 001 — Static capability habitat
+
+**Living branch:** See [LIVING-001.md](LIVING-001.md) for the new default flow, build order and separate app IDs. The following is the historical laboratory flow; this branch's APK includes a bundled test.
 Experimental Android host and portable release contract. No existing organ or main branch is changed. Java/platform UI avoids runtime framework dependencies; Android 8+ (API 26), Android 11 is the initial field target.
 
 ## First field trial

@@ -3,3 +3,5 @@
 local.properties
 *.jks
 *.pem
+
+/host/src/main/assets/demo/

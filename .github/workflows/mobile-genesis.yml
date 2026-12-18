@@ -2,7 +2,7 @@ name: GENESIS MOBILE 001
 on:
   workflow_dispatch:
   push:
-    branches: [experiment/genesis-mobile-001]
+    branches: [experiment/genesis-mobile-001, experiment/living-001-human-terminal]
     paths: ['mobile/**', '.github/workflows/mobile-genesis.yml']
 permissions:
   contents: read
@@ -22,15 +22,26 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
-      - run: gradle --no-daemon -p mobile :host:assembleDebug :probe:assembleDebug
+      - name: Test portable bounded intent router
+        run: |
+          mkdir -p /tmp/intent-test
+          javac -d /tmp/intent-test mobile/host/src/main/java/org/abundent/staticmobile/HumanIntent.java mobile/tests/HumanIntentTest.java
+          java -cp /tmp/intent-test org.abundent.staticmobile.HumanIntentTest
+      - run: gradle --no-daemon -p mobile :probe:assembleDebug
       - run: |
           mkdir -p proof
-          cp mobile/host/build/outputs/apk/debug/host-debug.apk proof/static-os-mobile.apk
           python3 mobile/tools/make_probe.py mobile/probe/build/outputs/apk/debug/probe-debug.apk "$ANDROID_HOME/build-tools/35.0.0/apksigner" proof
-          (cd proof && sha256sum *.apk envelope.json fingerprint.txt > SHA256SUMS)
+          mkdir -p mobile/host/src/main/assets/demo
+          cp proof/{probe.apk,envelope.json,fingerprint.txt} mobile/host/src/main/assets/demo/
+      - run: gradle --no-daemon -p mobile :host:assembleDebug
+      - name: Package self-contained host and optional lab capsule
+        run: |
+          cp mobile/host/build/outputs/apk/debug/host-debug.apk proof/static-os-living.apk
+          (cd proof && zip -q test-organ.staticcap envelope.json probe.apk)
+          (cd proof && sha256sum *.apk envelope.json fingerprint.txt test-organ.staticcap > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
-          name: static-mobile-genesis-test
+          name: static-os-living-001
           path: proof/
           retention-days: 14
           if-no-files-found: error
