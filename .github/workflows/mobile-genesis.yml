@@ -1,0 +1,32 @@
+name: GENESIS MOBILE 001
+on:
+  workflow_dispatch:
+  push:
+    branches: [experiment/genesis-mobile-001]
+    paths: ['mobile/**', '.github/workflows/mobile-genesis.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - run: gradle -p mobile :host:assembleDebug :probe:assembleDebug
+      - run: |
+          mkdir -p proof
+          cp mobile/host/build/outputs/apk/debug/host-debug.apk proof/static-os-mobile.apk
+          python3 mobile/tools/make_probe.py mobile/probe/build/outputs/apk/debug/probe-debug.apk "$ANDROID_HOME/build-tools/35.0.0/apksigner" proof
+          (cd proof && sha256sum *.apk envelope.json fingerprint.txt > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: static-mobile-genesis-test
+          path: proof/
+          retention-days: 14
