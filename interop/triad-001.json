@@ -24,7 +24,7 @@
     {
       "id": "workbench",
       "repository": "the-static-collective/static-workbench",
-      "commit": "78be3286daf8687be1b35a31c9b76edab5963253",
+      "commit": "4b641157ed9db46287f9141d06b3bdc6afaf886c",
       "role": "local-interface",
       "integration": "existing-genesis-house-only"
     }
