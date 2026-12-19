@@ -15,3 +15,13 @@ The builder reads only the exact immutable [Workbench source revision](https://g
 The resulting page shares the exact command definitions and browser-local execution implementation: inventory, count, hash, duplicates, compare, help and clarification. No API keys, network runtime, shell commands in prompts, automatic deletion, or background processes. Hashing requires a browser that supports Web Crypto on the page's origin. No native OS installation or browser field proof yet.
 
 Source wiki: [Human Terminal command reference](https://github.com/the-static-collective/static-workbench/blob/feature/human-terminal-living-lexicon-20261219/docs/wiki/Home.md).
+
+## Learn the neighborhood — TEACHME v1
+
+This repository now publishes its own [TEACHME descriptor](../TEACHME.json). With CANNON and the participating revisions checked out under a common local parent, invoke its source-owned discovery engine:
+
+```sh
+node ~/static/CANNON/scripts/teachme.cjs ~/static static-os
+```
+
+The result is a local capability atlas, not an execution or canon grant. Missing descriptors and unavailable checkouts remain visible. See [CANNON USEME](https://github.com/the-static-collective/CANNON/blob/feature/useme-teachme-001/USEME.md) for the standard. No background discovery or duplicate registry is installed. Native contextual menu import is a subsequent adapter step.
