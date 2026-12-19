@@ -1,0 +1,37 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/static-os",
+  "purpose": "Local computational habitat; bootstrap, not a verified installed operating system.",
+  "useme": "docs/HUMAN-TERMINAL-001.md",
+  "capabilities": [
+    {
+      "id": "human-terminal.portable",
+      "summary": "Build an offline Human Terminal page from pinned Workbench source",
+      "inputs": [
+        "local-workbench-checkout"
+      ],
+      "outputs": [
+        "standalone-html"
+      ],
+      "effects": [
+        "create-new-local-file"
+      ],
+      "source": "scripts/static-human-terminal.py",
+      "state": "candidate"
+    }
+  ],
+  "neighbors": [
+    {
+      "repository": "the-static-collective/CANNON",
+      "relation": "source discovery"
+    },
+    {
+      "repository": "the-static-collective/static-workbench",
+      "relation": "owns Living Lexicon"
+    },
+    {
+      "repository": "the-static-collective/metaCARP",
+      "relation": "prospective instrument composition"
+    }
+  ]
+}
