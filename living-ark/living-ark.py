@@ -1,4 +1,4 @@
-"""Living Ark 3.3: incremental, local-only GitHub + GitLab source preservation."""
+"""Living Ark 3.4: incremental, local-only GitHub + GitLab source preservation."""
 import argparse
 import csv
 import datetime as dt
@@ -335,7 +335,7 @@ def main():
     ap.add_argument('--gitlab-project', action='append', default=[], help='Additional GitLab namespace/project path; repeat as needed')
     args = ap.parse_args()
     tools = setup_tools()
-    print('Living Ark 3.3 — tool locations:', tools, flush=True)
+    print('Living Ark 3.4 — tool locations:', tools, flush=True)
     if args.check:
         passed = True
         for tool, cmd in (('gh', ['gh','api','user','--jq','.login']), ('glab', ['glab','api','--hostname','gitlab.com','user','--jq','.username'])):

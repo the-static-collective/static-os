@@ -1,30 +1,29 @@
-# Living Ark 3.3 evidence
+# Living Ark 3.4 workshop evidence
 
-User receipt living-ark-20261220T135447640330Z.json: GitHub 121/121 OK,
-GitLab API discovery authenticated successfully; GitLab Git access failed with
-shell 'unexpected EOF' in the helper command embedding an apostrophe-bearing
-Windows user path. New override invokes glab through PATH, preserving local
-authentication while avoiding the malformed stored helper path. No credentials
-are copied, printed or committed. Test reproduces a malformed apostrophe-path
-helper and succeeds through the new argument list using a fixture credential.
+Adapted actual workspace source from Ark 3.3, verified its repository release
+manifest on Static-OS main before changing it. New modules: ark_workshop.py and
+workshop_gui.py. Existing backup/sharding/installer/receipt flow is retained.
 
-Static-OS repository main observed at commit
-2833ee03e26a4492138d2167f2102c674bf91970. Tree has Forage/Glean implementation,
-no existing Ark or installer on main. Added source under living-ark/ without
-editing those implementations or creating CI jobs. Prior local 3.2 source was
-adapted. Native Windows full GitLab backup remains unconfirmed.
+New capabilities: inventory local and explicitly attached same-ID shard paths,
+retain distinct source copies, resolve and export a selected Git commit into
+separate prepared source, package source ZIPs, syntax-check/package Python
+zipapps, and generate a local starter with initial Git history. Build receipts
+pin original source and actual output bytes and flag prepared edits. Runtime
+project commands, arbitrary compilers and generated apps are never run by the
+workshop. Backend verifies selected repo belongs to its actual inventory.
 
-Added pinned side-by-side installer, versioned ABOUT information, a private
-receipt outbox and optional psql PostgreSQL service writer. Shared summaries
-have Ark/node/time/slice and outcome counts; no repository names or local
-paths. Insert uses deterministic IDs and ON CONFLICT DO NOTHING. Offline/error
-leaves queued receipts. Registry table provisioned on authorized existing Neon
-Memento database, separate living_ark schema. Native-client credential setup is
-not available on the user's machine; end-to-end app-to-Neon sync is unverified.
+Tests: python -m unittest test_living_ark test_shards test_distribution
+ test_workshop — 19 passed. Four new tests cover full generated-source ->
+prepared-source -> built-Python-app -> execution of known fixture -> edited
+prepared-source build; unchanged original Git source; same-ID mounted shard
+inventory and preparation; unrelated ID rejection; tar traversal/symlink and
+metadata collision rejection; and dirty-project preparation rejection. Full
+Git preservation, shard and installer/registry tests remain passing.
 
-15 local tests pass: inherited mirror/shard tests plus malformed helper path,
-pinned installer integrity, failed install leaving prior selection untouched,
-invalid release path rejection, local outbox retry/dedup and sensitive-field
-omission. psql calls mocked. Dependency installation, live update download and
-native Windows GUI tests are pending. Existing GitHub backup success is user
-receipt evidence; do not extrapolate to GitLab success or shared receipt sync.
+The fixture-generated app actually ran in the local test. This does not prove
+arbitrary user apps, dependencies, native compiler builds or Windows GUI
+behavior. Python compile checks passed. No GUI display environment was
+available. No user data, external project or cloud database was modified by
+workshop tests. No automatic network discovery, peer data transfer, semantic
+organization, provider publication, or native C++/Android compiler exists.
+Operations use the Ark lock and separate workspace folders.

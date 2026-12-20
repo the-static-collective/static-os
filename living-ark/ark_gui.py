@@ -11,6 +11,7 @@ import importlib.util
 import ark_shards as shards
 import ark_registry
 import json
+from workshop_gui import Workshop
 
 SCRIPT = Path(__file__).with_name('living-ark.py')
 spec = importlib.util.spec_from_file_location('living_ark_core', SCRIPT)
@@ -21,7 +22,7 @@ core.setup_tools()
 class Window:
     def __init__(self):
         self.win = tk.Tk()
-        self.win.title('Living Ark 3.3 | Static OS')
+        self.win.title('Living Ark 3.4 | Static OS')
         self.win.geometry('850x550')
         self.root = tk.StringVar()
         try: self.root.set(str(core.recovery_root(None)))
@@ -29,6 +30,7 @@ class Window:
         self.status = tk.StringVar(value='Ready')
         self.events = queue.Queue()
         self.busy = False
+        self.workshops=[]
         self.win.protocol('WM_DELETE_WINDOW', self.close)
         panel = ttk.Frame(self.win, padding=16); panel.pack(fill='both', expand=True)
         ttk.Label(panel, text='LIVING ARK', font=('Arial', 22, 'bold')).pack(anchor='w')
@@ -48,7 +50,7 @@ class Window:
         ttk.Label(shardbar,text='of').pack(side='left')
         ttk.Spinbox(shardbar,from_=1,to=64,width=3,textvariable=self.slice_total).pack(side='left',padx=4)
         self.passport_buttons=[]
-        for title,callback in [('Export passport',self.export_passport),('Join / import',self.import_passport),('Coverage',self.coverage),('App / updates',self.app_info)]:
+        for title,callback in [('Export passport',self.export_passport),('Join / import',self.import_passport),('Coverage',self.coverage),('App / updates',self.app_info),('Workshop',self.workshop)]:
             button=ttk.Button(shardbar,text=title,command=callback); button.pack(side='left',padx=3); self.passport_buttons.append(button)
         self.load_slice()
         self.log = scrolledtext.ScrolledText(panel, height=22, bg='#13221d', fg='#e7f4e9', insertbackground='white')
@@ -90,6 +92,10 @@ class Window:
         if self.busy: return
         try: self.write(shards.coverage(self.archive()))
         except Exception as e: messagebox.showerror('Coverage',str(e))
+    def workshop(self):
+        if self.busy:return
+        try: self.workshops.append(Workshop(self.win,self.archive(),core))
+        except Exception as e:messagebox.showerror('Workshop',str(e))
     def app_info(self):
         if self.busy: return
         info=tk.Toplevel(self.win);info.title('Living Ark — app and updates')
@@ -114,7 +120,7 @@ class Window:
         ttk.Button(info,text='Install repository update',command=update_app).pack(pady=6)
         ttk.Button(info,text='Sync private receipts',command=sync_receipts).pack(pady=6)
     def close(self):
-        if self.busy:
+        if self.busy or any(w.busy for w in self.workshops):
             messagebox.showinfo('Backup running', 'Wait until this operation finishes before closing Living Ark.')
             return
         self.win.destroy()

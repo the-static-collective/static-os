@@ -1,13 +1,14 @@
 {
- "name":"Living Ark / Static OS",
- "version":"3.3.0",
- "home":"https://github.com/the-static-collective/static-os/tree/main/living-ark",
- "instructions":[
-  "Update Ark preserves this computer's selected repository slice.",
-  "Export/import passports to share the Ark identity and dated copy observations.",
-  "Install repository update stages a commit-pinned app version; restart from the installed launcher to use it.",
-  "Backup archives and local credentials stay outside the app installation.",
-  "Private receipt sync needs psql and a configured ARK_RECEIPT_SERVICE.",
-  "A successful summary is a node report; restore testing and independent verification are separate."
- ]
+  "name": "Living Ark / Static OS",
+  "version": "3.4.0",
+  "home": "https://github.com/the-static-collective/static-os/tree/main/living-ark",
+  "instructions": [
+    "Update Ark preserves this computer's selected repository slice.",
+    "Export/import passports to share the Ark identity and dated copy observations.",
+    "Install repository update stages a commit-pinned app version; restart from the installed launcher to use it.",
+    "Backup archives and local credentials stay outside the app installation.",
+    "Private receipt sync needs psql and a configured ARK_RECEIPT_SERVICE.",
+    "A successful summary is a node report; restore testing and independent verification are separate.",
+    "Workshop gathers accessible Git shards, prepares pinned revisions, and builds source ZIPs or Python zipapps; build commands from source documents are never run."
+  ]
 }

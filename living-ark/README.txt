@@ -1,8 +1,8 @@
-LIVING ARK 3.3 — Static OS home, pinned updates, private receipt outbox
+LIVING ARK 3.4 — Static OS home, pinned updates, private receipt outbox
 
 RUN NOW
 Extract the full folder, close older Ark windows after their run finishes,
-and run Start-Living-Ark-3.3.cmd. Choose the existing archive, then Update Ark.
+and run Start-Living-Ark-3.4.cmd. Choose the existing archive, then Update Ark.
 GitLab now overrides the broken per-user credential helper FOR THIS COMMAND
 with 'glab auth git-credential' from PATH. It does not embed an apostrophe-
 containing Windows profile path in shell code or change global Git config.
@@ -71,4 +71,15 @@ backups are future adapters. LFS, issues, wikis, separate submodule repos and
 CI artifacts are not included. The database ledger stores node reports, not
 proof of restore or complete per-source coverage. Passport exchange retains
 per-source observations. Extract Books/Replicate Ark remain outside this app.
-15 tests pass locally; native Windows / real database client sync need testing.
+19 tests pass locally; native Windows / real database client sync need testing.
+
+WORKSHOP — PRESERVE, GATHER, PREPARE, BUILD, MAKE
+Open Workshop from the main window. Gather lists existing Git mirrors and
+local workshop projects. Add shard folder registers an accessible USB/mounted
+archive with the same Ark ID. Peer passport reports alone do not contain data.
+Select a source copy and Prepare source. Choose HEAD, branch, tag, or commit.
+It exports a pinned source revision into workshop/prepared in this archive.
+Build source-zip for a source package, or python-zipapp for a Python app whose
+source root has __main__.py. See WORKSHOP.md. No external compiler is invoked.
+New project creates a small working Python app with an initial local Git
+commit, ready to select, prepare and build. No remote project is created.
