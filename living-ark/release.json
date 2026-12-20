@@ -1,0 +1,22 @@
+{
+  "schema": "static-os.ark-release.v1",
+  "version": "3.3.0",
+  "files": {
+    "ABOUT.json": "94b8b34bd4c3d65309653946d5f4f0581b3c4bb4d944d24f577b2d648ed790a5",
+    "ADAPTERS.md": "5b6388249e6d8c14885a5840b3274574c93961ff3aefa2b2ca42b1383009b4d8",
+    "EVIDENCE.md": "971a4467df2ab3fe9c1a89f8dafb4c7900341a2f9b774c9d5390e393de5a22d7",
+    "Install-Living-Ark.cmd": "8e2eeedce66f9d2105d7906b09130e84fe3de84989ac3bb0fb90d0d3b9013970",
+    "README.txt": "3067fa2e694ea7c09a0a6902581f0c58c297c2b0057941f261ae2b396b32e11e",
+    "Start-Living-Ark-3.3.cmd": "6cf220c59cd1fe8300c98d9b392c3acd822b40553d2e4add7643aefdb01bd789",
+    "ark_gui.py": "b885080afaacff343e038609dcdadf4fc6506c78e058c83ab51636e00fd4baf6",
+    "ark_install.py": "a560414303d27c28cc967fe45bbc60a8e35f1754c4ba4434d3135bcfd865be07",
+    "ark_registry.py": "d6d2f32f3064a6d29a0ec1f27513ad398f6ad629774163bd4a2da38e43e8ec8d",
+    "ark_shards.py": "1bebaa6fd6b8b3eaa33553df75eb67ed654dbad272ce48ca55e40c52423bb377",
+    "living-ark.py": "0351d22a3effee7e8ade4b5c4c18a0bec5457fb7552e16636cecc94074f9e391",
+    "registry.sql": "4418a8204abd787266f45ec81aafcc974997d5b850de26c3bf7acd274ad0bd1b",
+    "test-results.txt": "7fbafff7439f4e55be5dc79c5ee414053a20d5ecf91a985ed5787d062e4b416e",
+    "test_distribution.py": "069bb5deb60b7680a895ed6c90c7b58f413b0c1f989969107bc3aba1ffb5c7e0",
+    "test_living_ark.py": "0eb58a6c51456d7f980ac1003fa39e721cf0737d3ff004f3cc02e833161cbf27",
+    "test_shards.py": "baa44978c625db75e4bf44d5a59e619d77344af8c4d1d34e5f2b010bb4138983"
+  }
+}
