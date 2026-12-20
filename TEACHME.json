@@ -6,7 +6,7 @@
   "capabilities": [
     {
       "id": "human-terminal.portable",
-      "summary": "Build an offline Human Terminal page from pinned Workbench source",
+      "summary": "Build an offline Human Terminal with plain-language next steps from pinned Workbench source",
       "inputs": [
         "local-workbench-checkout"
       ],
