@@ -7,7 +7,7 @@ import html
 import subprocess
 from pathlib import Path
 
-PIN = "256f9e796a55cf0b5018f1f05c2c0e0d1f8d6fcf"
+PIN = "ae9e50d33faefc70385f2185227514b37ea523dc"
 SOURCE = "static_workbench/web/living-lexicon.js"
 
 def build(repo, output):
