@@ -13,6 +13,8 @@ Open **Workshop**. The action bar is deliberately small:
 | Prepare source | Resolves the chosen ref to a commit and exports it into workshop/prepared |
 | Build | Makes a source ZIP or Python app archive and writes a build receipt |
 | New project | Creates a small Python starter with an initial local Git commit |
+| Forge | Recovers a fixed, receipt-bearing forge component from an accessible shard |
+| Cross to Rust | Translates portable JavaScript into a dependency-free Rust Cargo project |
 
 Choose an existing source row, then **Prepare source**. HEAD is convenient;
 a named branch, tag or exact commit may be better when the mirror retains
@@ -57,3 +59,9 @@ window stays responsive, but closing waits for an operation to finish.
 Future compiler recipes should state target platform, exact source commits,
 dependency/toolchain inputs, build command, and verification. The current
 workshop does not execute commands found in READMEs, notes, or passports.
+
+Crossforge is the first compiler crossing. Translate-only does not execute the
+selected program. Native proof is a separate explicit choice: it uses Cargo in
+offline mode, then runs the accepted portable JavaScript with Node and the
+generated native program, with timeouts, and compares normalized stdout. See
+CROSSFORGE.md for the supported language profile and limitations.

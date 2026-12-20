@@ -1,6 +1,6 @@
 {
   "name": "Living Ark / Static OS",
-  "version": "3.5.0",
+  "version": "3.6.0",
   "home": "https://github.com/the-static-collective/static-os/tree/main/living-ark",
   "instructions": [
     "Update Ark preserves this computer's selected repository slice.",
@@ -10,6 +10,7 @@
     "Private receipt sync needs psql and a configured ARK_RECEIPT_SERVICE.",
     "A successful summary is a node report; restore testing and independent verification are separate.",
     "Workshop gathers accessible Git shards, prepares pinned revisions, and builds source ZIPs or Python zipapps; build commands from source documents are never run.",
-    "Workshop / Forge recovers pinned FREEFORGE, Execution Commons, PHOENIX and CARPFORGE from the local GitLab mirror; Android project generation is explicit."
+    "Workshop / Forge recovers pinned FREEFORGE, Execution Commons, PHOENIX and CARPFORGE from the local GitLab mirror; Android project generation is explicit.",
+    "Workshop / Cross to Rust translates the documented portable JavaScript subset into a dependency-free Cargo project; local compilation and behavior comparison are separate explicit proof actions."
   ]
 }

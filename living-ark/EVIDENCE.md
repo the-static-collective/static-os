@@ -27,3 +27,21 @@ available. No user data, external project or cloud database was modified by
 workshop tests. No automatic network discovery, peer data transfer, semantic
 organization, provider publication, or native C++/Android compiler exists.
 Operations use the Ark lock and separate workspace folders.
+
+## Living Ark 3.6 Crossforge evidence
+
+Added `crossforge.py`, `test_crossforge.py`, `CROSSFORGE.md`, and the explicit
+Workshop **Cross to Rust** action. The translator uses a local lexer, parser,
+portable-profile validator, Rust emitter, atomic output folder and two receipts.
+It copies the exact selected JavaScript into the output and emits a Cargo project
+without dependencies or a build script. Unknown names and unsupported runtime
+features are refused with source positions.
+
+The full regression suite reports 26 passing tests and one skipped test. The
+three Crossforge tests cover a function/control-flow/console JavaScript fixture,
+output and receipt construction, rejection of unknown runtimes and invalid file
+types, and a conditional native Node/Cargo output comparison. Cargo/Rust was not
+installed in this build environment, so the native proof test skipped; Node was
+available. This means translation behavior is exercised, Python syntax is
+verified, and existing Ark regressions pass, but actual Rust compilation remains
+an honest field test rather than a completed claim.

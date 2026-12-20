@@ -1,8 +1,8 @@
-LIVING ARK 3.5 — Static OS home, pinned updates, private receipt outbox
+LIVING ARK 3.6 — JavaScript → Rust Crossforge, forge bridge, distributed Ark
 
 RUN NOW
 Extract the full folder, close older Ark windows after their run finishes,
-and run Start-Living-Ark-3.5.cmd. Choose the existing archive, then Update Ark.
+and run Start-Living-Ark-3.6.cmd. Choose the existing archive, then Update Ark.
 GitLab now overrides the broken per-user credential helper FOR THIS COMMAND
 with 'glab auth git-credential' from PATH. It does not embed an apostrophe-
 containing Windows profile path in shell code or change global Git config.
@@ -71,7 +71,8 @@ backups are future adapters. LFS, issues, wikis, separate submodule repos and
 CI artifacts are not included. The database ledger stores node reports, not
 proof of restore or complete per-source coverage. Passport exchange retains
 per-source observations. Extract Books/Replicate Ark remain outside this app.
-19 tests pass locally; native Windows / real database client sync need testing.
+26 tests pass locally (one Rust-native proof test skips when Cargo is absent);
+native Windows, real database client sync, and the Cargo proof need field testing.
 
 WORKSHOP — PRESERVE, GATHER, PREPARE, BUILD, MAKE
 Open Workshop from the main window. Gather lists existing Git mirrors and
@@ -87,3 +88,9 @@ commit, ready to select, prepare and build. No remote project is created.
 FORGE: Open Workshop / Forge. Recover a pinned component from TROJAN CARP.
 CARPFORGE can explicitly generate one of two Android source projects using Node.js.
 No APK build, CI, cloud upload or automatic execution of recovered packages.
+
+CROSSFORGE: Open Workshop / Cross to Rust and choose a portable JavaScript file.
+Translate-only creates a dependency-free Cargo project without executing code.
+Native proof additionally builds offline, runs both versions locally, and compares
+their output. Unsupported JavaScript stops with a line/column error. See
+CROSSFORGE.md for the exact supported profile and receipt meaning.

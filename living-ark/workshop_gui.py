@@ -6,6 +6,7 @@ import threading
 from tkinter import ttk, filedialog, simpledialog, messagebox
 import ark_workshop as shop
 import forge_bridge as forge
+import crossforge
 
 class Workshop:
     def __init__(self,parent,archive,core):
@@ -17,7 +18,7 @@ class Workshop:
             self.tree.heading(name,text=title);self.tree.column(name,width=width)
         self.tree.pack(fill='both',expand=True,padx=10)
         bar=ttk.Frame(self.win,padding=10);bar.pack(fill='x')
-        for title,cmd in [('Gather',self.gather),('Add shard folder',self.peer),('Prepare source',self.prepare),('Build',self.build),('New project',self.new),('Forge',self.forge)]:
+        for title,cmd in [('Gather',self.gather),('Add shard folder',self.peer),('Prepare source',self.prepare),('Build',self.build),('New project',self.new),('Forge',self.forge),('Cross to Rust',self.cross_rust)]:
             button=ttk.Button(bar,text=title,command=cmd);button.pack(side='left',padx=4);self.buttons.append(button)
         self.recipe=tk.StringVar(value='source-zip')
         ttk.Combobox(bar,textvariable=self.recipe,values=['source-zip','python-zipapp'],state='readonly',width=17).pack(side='left')
@@ -88,6 +89,16 @@ class Workshop:
                         self.perform(lambda:forge.generate_android(self.archive,path,recipe),lambda p:self.status.set('Generated '+str(p)+'; APK not compiled.'))
             self.perform(lambda:forge.recover(self.archive,name),ready)
         ttk.Button(dialog,text='Recover component',command=recover).pack(pady=6)
+    def cross_rust(self):
+        source=filedialog.askopenfilename(parent=self.win,title='Choose portable JavaScript to cross into Rust',filetypes=[('JavaScript','*.js *.mjs'),('All files','*.*')])
+        if not source:return
+        choice=messagebox.askyesnocancel('JavaScript → Rust','Create a dependency-free Rust Cargo project.\n\nYes: also compile it and compare its output with Node.js. This explicitly runs the selected JavaScript locally.\n\nNo: translate only; do not run or compile anything.',parent=self.win)
+        if choice is None:return
+        def ready(result):
+            path,receipt=result
+            self.status.set('Crossed into '+str(path)+'. Compile: '+receipt['compile']+'; behavior: '+receipt['behavior']+'.')
+            messagebox.showinfo('Crossforge','Rust project: '+str(path)+'\nCompile: '+receipt['compile']+'\nBehavior: '+receipt['behavior']+'\nReceipt saved beside the project.',parent=self.win)
+        self.perform(lambda:crossforge.cross_js_to_rust(self.archive,Path(source),choice),ready)
     def new(self):
         name=simpledialog.askstring('New local project','Project name:',parent=self.win)
         if not name:return
