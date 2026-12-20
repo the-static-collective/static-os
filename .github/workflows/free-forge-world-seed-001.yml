@@ -1,0 +1,19 @@
+name: FREE FORGE WORLD SEED 001
+on:
+  pull_request:
+    paths:
+      - 'scripts/static-forge.py'
+      - 'tests/test_free_forge_world_seed_001.py'
+      - 'docs/free-forge-world-seed-001.md'
+      - '.github/workflows/free-forge-world-seed-001.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline reconstruction and refusal gates
+        run: python3 -m unittest discover -s tests -p 'test_free_forge_world_seed_001.py' -v
