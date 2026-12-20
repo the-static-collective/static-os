@@ -5,6 +5,7 @@ import queue
 import threading
 from tkinter import ttk, filedialog, simpledialog, messagebox
 import ark_workshop as shop
+import forge_bridge as forge
 
 class Workshop:
     def __init__(self,parent,archive,core):
@@ -16,7 +17,7 @@ class Workshop:
             self.tree.heading(name,text=title);self.tree.column(name,width=width)
         self.tree.pack(fill='both',expand=True,padx=10)
         bar=ttk.Frame(self.win,padding=10);bar.pack(fill='x')
-        for title,cmd in [('Gather',self.gather),('Add shard folder',self.peer),('Prepare source',self.prepare),('Build',self.build),('New project',self.new)]:
+        for title,cmd in [('Gather',self.gather),('Add shard folder',self.peer),('Prepare source',self.prepare),('Build',self.build),('New project',self.new),('Forge',self.forge)]:
             button=ttk.Button(bar,text=title,command=cmd);button.pack(side='left',padx=4);self.buttons.append(button)
         self.recipe=tk.StringVar(value='source-zip')
         ttk.Combobox(bar,textvariable=self.recipe,values=['source-zip','python-zipapp'],state='readonly',width=17).pack(side='left')
@@ -72,6 +73,21 @@ class Workshop:
         if not self.prepared:messagebox.showinfo('Build','Prepare a source revision first.',parent=self.win);return
         recipe=self.recipe.get()
         self.perform(lambda:shop.build(self.archive,self.prepared,recipe),lambda path:self.status.set('Built '+str(path)+'; receipt saved beside it. Application has not been run.'))
+    def forge(self):
+        dialog=tk.Toplevel(self.win);dialog.title('Recover existing forge');dialog.geometry('570x220')
+        ttk.Label(dialog,text='Recover pinned components from an accessible TROJAN CARP shard.\nNo cloud jobs or automatic code execution.',padding=10).pack()
+        component=tk.StringVar(value='carpforge')
+        ttk.Combobox(dialog,textvariable=component,values=list(forge.PINS),state='readonly').pack(pady=4)
+        def recover():
+            name=component.get();dialog.destroy()
+            def ready(path):
+                self.status.set('Recovered '+str(path)+'; receipt beside folder.')
+                if name=='carpforge':
+                    recipe=simpledialog.askstring('CARPFORGE','Generate Android project? Enter carpseed or mooncarp; Cancel only recovers source.',parent=self.win)
+                    if recipe is not None:
+                        self.perform(lambda:forge.generate_android(self.archive,path,recipe),lambda p:self.status.set('Generated '+str(p)+'; APK not compiled.'))
+            self.perform(lambda:forge.recover(self.archive,name),ready)
+        ttk.Button(dialog,text='Recover component',command=recover).pack(pady=6)
     def new(self):
         name=simpledialog.askstring('New local project','Project name:',parent=self.win)
         if not name:return

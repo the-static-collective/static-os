@@ -1,4 +1,4 @@
-Ark 3208f452-5cbc-46ef-9617-65169c7708b9 | slice 2/3: 10 of 31 discovered repositories assigned here.
+Ark f1c6beab-ba97-452b-97f3-c3991f867e21 | slice 2/3: 10 of 31 discovered repositories assigned here.
 Updating GitHub the-static-collective/repo-7
 OK GitHub the-static-collective/repo-7
 Updating GitHub the-static-collective/repo-10
@@ -19,35 +19,35 @@ Updating GitHub the-static-collective/repo-22
 OK GitHub the-static-collective/repo-22
 Updating GitHub the-static-collective/repo-23
 OK GitHub the-static-collective/repo-23
-Local receipt queued: c3b89a04365e90cf38d86c141cbac20f866af68fb21710a3e22f97ef3e5d177d
-Updated 10 of 10 repositories. Report: /tmp/tmptt1m0mry/living-ark-20261220T142102050627Z.csv
+Local receipt queued: 56a2a5ceb9ce939aab30e5240aacb36d58658071992da31b99dadc2f87f254ae
+Updated 10 of 10 repositories. Report: /tmp/tmpn_cnzml9/living-ark-20261220T164230566876Z.csv
 ...GitHub discovery failed: auth failure
-Ark c0a08ee1-a250-4c7f-a88d-518639d487c4 | slice 1/1: 2 of 2 discovered repositories assigned here.
+Ark b01bbd5e-bf00-42ac-a9c1-2cfa0727a624 | slice 1/1: 2 of 2 discovered repositories assigned here.
 Updating GitLab new/repo
 OK GitLab new/repo
 Updating GitLab thestaticcollective/trojan-carp
 OK GitLab thestaticcollective/trojan-carp
-Local receipt queued: f97f79ed20c2a4159ed431d75adba7fb8f644cba82864a6340cd6190e0507717
-Updated 2 of 2 repositories. Report: /tmp/tmp2aqjennd/living-ark-20261220T142102061799Z.csv
+Local receipt queued: bedaab14aa0447cfc747e78f13aa23a6d65cc069be74afe23506a438ecf98191
+Updated 2 of 2 repositories. Report: /tmp/tmpz4pv43c6/living-ark-20261220T164230592663Z.csv
 GitLab discovery incomplete: auth failure
-Ark 4565ebd2-67fa-4524-b90f-468bef6a6a41 | slice 1/1: 2 of 2 discovered repositories assigned here.
+Ark 3a8140aa-2002-4cb2-ba26-3c838e3a3a31 | slice 1/1: 2 of 2 discovered repositories assigned here.
 Updating GitHub the-static-collective/sample
 OK GitHub the-static-collective/sample
 Updating GitLab thestaticcollective/trojan-carp
 OK GitLab thestaticcollective/trojan-carp
-Local receipt queued: e8761fad780ed2228a81b6e16ace59d92ab069213d3a91d720deec56e055da6e
-Updated 2 of 2 repositories. Report: /tmp/tmpw12glu3d/living-ark-20261220T142102064035Z.csv
-Ark b97e9f9f-17fd-4a8b-a9b9-00c5941e3d78 | slice 1/1: 3 of 3 discovered repositories assigned here.
+Local receipt queued: c11e62681c2f125f8aff4651d1cdf70ecb09e81fa09c6aa3e2360bdef4b5ad9c
+Updated 2 of 2 repositories. Report: /tmp/tmp3f1xqk2z/living-ark-20261220T164230601143Z.csv
+Ark 63f47c9b-b2a1-44d0-92f7-8cbac844e6e6 | slice 1/1: 3 of 3 discovered repositories assigned here.
 Updating GitHub the-static-collective/sample
 OK GitHub the-static-collective/sample
 Updating GitLab new/repo
 OK GitLab new/repo
 Updating GitLab thestaticcollective/trojan-carp
 OK GitLab thestaticcollective/trojan-carp
-Local receipt queued: 8b5e7bf2812cddda186008f124dab1692f4075434c6846a06be230456f19a4e6
-Updated 3 of 3 repositories. Report: /tmp/tmp62i19n4w/living-ark-20261220T142102066784Z.csv
-................
+Local receipt queued: 77c6468bdd1cf768758d5f6e1531e837de851287239ec14ceae98b508d5d82b6
+Updated 3 of 3 repositories. Report: /tmp/tmp5hzp6xxg/living-ark-20261220T164230610183Z.csv
+....................
 ----------------------------------------------------------------------
-Ran 19 tests in 0.427s
+Ran 23 tests in 4.350s
 
 OK

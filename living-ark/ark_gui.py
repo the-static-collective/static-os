@@ -22,7 +22,7 @@ core.setup_tools()
 class Window:
     def __init__(self):
         self.win = tk.Tk()
-        self.win.title('Living Ark 3.4 | Static OS')
+        self.win.title('Living Ark 3.5 | Static OS')
         self.win.geometry('850x550')
         self.root = tk.StringVar()
         try: self.root.set(str(core.recovery_root(None)))

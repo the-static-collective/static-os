@@ -1,26 +1,29 @@
 {
   "schema": "static-os.ark-release.v1",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "files": {
-    "ABOUT.json": "5287ea655b930b5b8d4634ec83912cd3c50cb24d79b077d196714e7c0d4a1b97",
+    "ABOUT.json": "7f155bc41c648f19003e6b1236e9adb4d2d7412f533aa1d5966e1ece5ab6821d",
     "ADAPTERS.md": "5b6388249e6d8c14885a5840b3274574c93961ff3aefa2b2ca42b1383009b4d8",
     "EVIDENCE.md": "37fb079b5bddedb2639b07e6c4365645e3b681f4dd4b0eedfbcf79904701ff6f",
+    "FORGE.md": "7379c71c94953f2710d901d0a029440f06d57c39a639ea4e697682fdf68315c4",
     "Install-Living-Ark.cmd": "8e2eeedce66f9d2105d7906b09130e84fe3de84989ac3bb0fb90d0d3b9013970",
-    "README.txt": "eae521bc76c400f9f6bba3a254cb4420b5c40a4d34377afb125a74f52b7a5d53",
-    "Start-Living-Ark-3.4.cmd": "6cf220c59cd1fe8300c98d9b392c3acd822b40553d2e4add7643aefdb01bd789",
+    "README.txt": "1656423b2fcd754bc7398c1838113b7e81fb40a5b9e42a867f4f0e771ac0cb37",
+    "Start-Living-Ark-3.5.cmd": "6cf220c59cd1fe8300c98d9b392c3acd822b40553d2e4add7643aefdb01bd789",
     "WORKSHOP.md": "24c2bcb6029ee3407e48b2a72e4e1b521724c273f7a7e684f7d00fc809cb7d68",
-    "ark_gui.py": "f9cbffdcca4d79ac6eab532851f6feab77df269a7a27d40e0b0e0115da477a3b",
+    "ark_gui.py": "5ef71dba831f5a7146cc122b282c9a7f55a35eacf3f3d9648985d0d11ac97998",
     "ark_install.py": "a560414303d27c28cc967fe45bbc60a8e35f1754c4ba4434d3135bcfd865be07",
     "ark_registry.py": "d6d2f32f3064a6d29a0ec1f27513ad398f6ad629774163bd4a2da38e43e8ec8d",
     "ark_shards.py": "1bebaa6fd6b8b3eaa33553df75eb67ed654dbad272ce48ca55e40c52423bb377",
     "ark_workshop.py": "c049d21aa1777c55bcd5d776f4edf38b2cb9a48d80e0fd70c75164bab986de24",
-    "living-ark.py": "0bc76fb52fc227e02ed7f6417105514ba16ab5b8f0378e15579d3c7550da55b7",
+    "forge_bridge.py": "14201c3fa84c16846147cc20f0d0c75461ae62d018d4383ce99787d061c23f16",
+    "living-ark.py": "c2636c53a483228bd5c5ea4887d7fc9bfb3208d0938d5b104c0494e45a28da68",
     "registry.sql": "4418a8204abd787266f45ec81aafcc974997d5b850de26c3bf7acd274ad0bd1b",
-    "test-results.txt": "a6786a9eb2877561cfb1c59ba53ca1f4e4668f146149ed44c1206b9a651963b8",
+    "test-results.txt": "5d328d4ceb6be8f8006c1f3de7171b99483479b6f14d05651d38d81d7da09056",
     "test_distribution.py": "069bb5deb60b7680a895ed6c90c7b58f413b0c1f989969107bc3aba1ffb5c7e0",
+    "test_forge_bridge.py": "fc571d1e3f05128b4ad0538d5b92b370c409aa3a0209a5016f1911f703becbf3",
     "test_living_ark.py": "0eb58a6c51456d7f980ac1003fa39e721cf0737d3ff004f3cc02e833161cbf27",
     "test_shards.py": "baa44978c625db75e4bf44d5a59e619d77344af8c4d1d34e5f2b010bb4138983",
     "test_workshop.py": "7320fcbb4d89220cbfef8be4f6a000833b615a6cffa890b1e1d2a9608ff5db3f",
-    "workshop_gui.py": "3b048865b4dd13af62175fd7258ccddb374927f715fa11162083ca70d4397c21"
+    "workshop_gui.py": "e6c8c6f2f63b9b5fc01107b61a1e8f02e6cdf29e5f76dec95798933a8720e0a9"
   }
 }

@@ -1,8 +1,8 @@
-LIVING ARK 3.4 — Static OS home, pinned updates, private receipt outbox
+LIVING ARK 3.5 — Static OS home, pinned updates, private receipt outbox
 
 RUN NOW
 Extract the full folder, close older Ark windows after their run finishes,
-and run Start-Living-Ark-3.4.cmd. Choose the existing archive, then Update Ark.
+and run Start-Living-Ark-3.5.cmd. Choose the existing archive, then Update Ark.
 GitLab now overrides the broken per-user credential helper FOR THIS COMMAND
 with 'glab auth git-credential' from PATH. It does not embed an apostrophe-
 containing Windows profile path in shell code or change global Git config.
@@ -83,3 +83,7 @@ Build source-zip for a source package, or python-zipapp for a Python app whose
 source root has __main__.py. See WORKSHOP.md. No external compiler is invoked.
 New project creates a small working Python app with an initial local Git
 commit, ready to select, prepare and build. No remote project is created.
+
+FORGE: Open Workshop / Forge. Recover a pinned component from TROJAN CARP.
+CARPFORGE can explicitly generate one of two Android source projects using Node.js.
+No APK build, CI, cloud upload or automatic execution of recovered packages.
