@@ -7,7 +7,7 @@ import html
 import subprocess
 from pathlib import Path
 
-PIN = "256f9e796a55cf0b5018f1f05c2c0e0d1f8d6fcf"
+PIN = "f9b80da9f34be8d28001f7206295dc22bba38f67"
 SOURCE = "static_workbench/web/living-lexicon.js"
 
 def build(repo, output):
@@ -31,8 +31,8 @@ h1{font-size:2rem}textarea{width:100%;box-sizing:border-box;padding:12px;border-
 button,select,input{font:inherit;margin:6px;padding:8px;max-width:100%}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
 label{display:block;margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}#lexicon{margin-top:22px}p{line-height:1.45}
 </style><main><h1>human terminal.</h1>
-<label for="intent">What are you trying to do?</label><textarea id="intent" placeholder="Find duplicate books"></textarea>
-<section id="lexicon" aria-label="Contextual command legend"></section>
+<label for="intent">What’s happening, or what are you trying to do?</label><textarea id="intent" placeholder="I think I’ve got the same photos in here twice."></textarea>
+<section id="lexicon" aria-label="Next useful step"></section>
 <small>Source: Static Workbench / pinned Living Lexicon. Files stay local.</small></main>
 <script>""" + script + """</script>
 <script>window.LivingLexicon.mount(document.getElementById('lexicon'),document.getElementById('intent'));</script></html>"""
