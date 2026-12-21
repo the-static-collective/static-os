@@ -65,7 +65,9 @@ The automatic goal is to find repeated track titles with available resources. Th
 
 ### Portable plan
 
-Save this data as moonkarp.json. LOADOUT binds the recipe, seed digest, destination and permitted local build effects before construction. Only the listed fields, one or two CPUs and 512 or 768 MiB are accepted. The run command separately sets the machine budget.
+Open [planner.html](../resurrection/planner.html) locally using GitHub’s Download raw file option. Choose the memory and processor count, preview the recipe, and save moonkarp.json. The browser performs no build. It exports the following format.
+
+LOADOUT binds the recipe, seed digest, destination and permitted local build effects before construction. Only the listed fields, one or two CPUs and 512 or 768 MiB are accepted. The run command separately sets the machine budget.
 
 ```json
 {"schema":"static-os.plan/4","architecture":"x86_64","purpose":"mix-tfdn","memory_mib":768,"cpus":2}
