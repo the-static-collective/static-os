@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and cold-boot the two Static OS Resurrection profiles on x86-64 Linux."""
+"""Build and cold-boot Static OS Resurrection profiles on x86-64 Linux."""
 import argparse
 import hashlib
 import json
@@ -107,7 +107,7 @@ def verify(seed):
 
 
 def valid(name):
-    return name in PROFILES or bool(re.fullmatch(r'mix-(?=.)[tb]?f?[du]?n?',name))
+    return isinstance(name,str) and (name in PROFILES or bool(re.fullmatch(r'mix-(?=.)[tb]?f?[du]?n?',name)))
 
 
 def image(seed, profile, output, ancestors=()):
@@ -138,22 +138,33 @@ def realize(seed, plan, dest, fence=None):
     """Accept a data-only CarpCrater plan. A build never starts a VM implicitly."""
     sys.path.insert(0,str(ROOT/'carpcrater/vendor'))
     from loadout.bind import evaluate_binding, validate_execution_attempt
-    require(type(plan) is dict and set(plan)=={'schema','architecture','purpose','memory_mib'}
-            and plan['schema']=='static-os.plan/3','unknown plan')
+    require(type(plan) is dict and plan.get('schema') in ('static-os.plan/3','static-os.plan/4'),'unknown plan')
+    moon=plan['schema']=='static-os.plan/4'
+    keys={'schema','architecture','purpose','memory_mib'}
+    require(set(plan)==(keys|{'cpus'} if moon else keys),'unknown plan')
     require(plan['architecture']=='x86_64','unsupported target architecture')
-    require(plan['purpose'] in PROFILES,'unsupported purpose')
+    purpose=plan['purpose']
     ram=plan['memory_mib']
     require(type(ram) is int and ram in (512,768),'select 512 or 768 MiB for a tested profile')
+    if moon:
+        cpus=plan['cpus']
+        require(type(cpus) is int and cpus in (1,2),'select one or two virtual CPUs')
+        require(valid(purpose) and purpose.startswith('mix-'),'unsupported recipe')
+        require(('f' not in purpose or cpus==2) and
+                (not set('du').intersection(purpose) or ram==768),'recipe exceeds policy budget')
+    else:
+        require(purpose in PROFILES,'unsupported purpose')
     parameters={'plan':plan,'seed':sha(seed/'origin.json'),'output':str(dest.absolute())}
     effects=['LOCAL_READ','LOCAL_COMPUTE','COMPILE_SEED','CREATE_LOCAL_ARTIFACT']
     gate=evaluate_binding({'capability':'static-os.resurrection','parameters':parameters,
                            'reachable_effects':effects},effects if fence is None else fence)
     require(validate_execution_attempt(gate,parameters)['disposition']=='BIND','LOADOUT refused build')
     manifest=verify(seed)
+    require(not moon or 'parts.c' in manifest['files'],'requires a MoonKarp seed')
     dest.mkdir()
     output=dest/'root.cpio'
     image(seed,plan['purpose'],output)
-    receipt={'schema':'static-os.build/3','plan':plan,'gate':gate,'seed':parameters['seed'],
+    receipt={'schema':'static-os.build/4' if moon else 'static-os.build/3','plan':plan,'gate':gate,'seed':parameters['seed'],
              'initramfs_sha256':sha(output),'kernel_sha256':manifest['files'].get('vmlinuz'),
              'boot':'not attempted'}
     write(dest/'build.json',receipt)

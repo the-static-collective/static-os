@@ -66,7 +66,7 @@ def field(root):
     # The witness schema normally records human claims. Label the actual source.
     receipt={'schema':'static-os.field/4','source':'automated QEMU replay, no phone observation',
              'records':len(ledger),'witness':r.sha(path),'offer_id':selected['offer_id'],
-             'proof':r.sha(root/'verified.json'),'kernel':proof['kernel'],'runtime':proof['runtime'],
+             'proof':r.sha(root/'verified.json'),'seed':proof['seed'],'kernel':proof['kernel'],'runtime':proof['runtime'],
              'parent':rows[2]['input'],'child':rows[2]['output'],'lineage':rows[2]['lineage'],
              'delivery':'unknown','assignment':None}
     r.write(root/'field.json',receipt)

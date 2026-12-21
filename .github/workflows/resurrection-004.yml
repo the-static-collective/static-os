@@ -97,6 +97,25 @@ jobs:
         run: |
           (cd roads && npm install --ignore-scripts --no-audit --no-fund --omit=dev --package-lock=false json-canonicalize@3.0.1)
           node scripts/moonkarp-courier.mjs proof roads door
+      - name: Recover a signed recipe in a new process and reproduce the actual grandchild
+        run: |
+          node scripts/moonkarp-receive.mjs roads proof/courier.json proof/recovered.json
+          python3 scripts/moonkarp-replay.py seed proof/recovered.json replay.cpio
+          cmp proof/fork.cpio replay.cpio
+          python3 - <<'PYTEST'
+          from pathlib import Path
+          import json,subprocess
+          packets=json.loads(Path('proof/courier.json').read_bytes())
+          packets['packets'].pop()
+          Path('incomplete.json').write_text(json.dumps(packets))
+          receipt=json.loads(Path('proof/recovered.json').read_bytes())
+          receipt['lineage'][-1]='mix-t'
+          Path('changed.json').write_text(json.dumps(receipt))
+          for cmd in [['node','scripts/moonkarp-receive.mjs','roads','incomplete.json'],
+                      ['python3','scripts/moonkarp-replay.py','seed','changed.json']]:
+              result=subprocess.run(cmd+['unexpected'],capture_output=True)
+              assert result.returncode and not Path('unexpected').exists()
+          PYTEST
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -88,6 +88,22 @@ class Moon(unittest.TestCase):
         names=['mix-'+''.join(ops) for ops in itertools.product(['','t','b'],['','f'],['','d','u'],['','n']) if any(ops)]
         self.assertEqual(sum(map(r.valid,names)),35)
 
+    def test_plan(self):
+        if 'STATIC_SEED' not in os.environ:
+            self.skipTest('Set STATIC_SEED to a MoonKarp seed')
+        seed=Path(os.environ['STATIC_SEED'])
+        plan=dict(schema='static-os.plan/4',architecture='x86_64',purpose='mix-tfdn',memory_mib=768,cpus=2)
+        for change in [dict(memory_mib=512),dict(cpus=True),dict(cpus=1),dict(purpose='mix-du'),
+                       dict(schema='static-os.plan/3'),dict(command='run')]:
+            with self.assertRaises(ValueError):
+                r.realize(seed,dict(plan,**change),self.w/'bad')
+        with self.assertRaisesRegex(ValueError,'LOADOUT'):
+            r.realize(seed,plan,self.w/'bad',fence=[])
+        self.assertFalse((self.w/'bad').exists())
+        receipt=r.realize(seed,plan,self.w/'built')
+        self.assertEqual(receipt['gate']['disposition'],'BIND')
+        self.assertEqual(unpack((self.w/'built/root.cpio').read_bytes())['profile'],b'mix-tfdn')
+
     def test_compile_all(self):
         if 'STATIC_SEED' not in os.environ:
             self.skipTest('Set STATIC_SEED to a MoonKarp seed')
