@@ -27,7 +27,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends qemu-system-x86 flex bison libelf-dev libssl-dev bc
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         id: foundation
         with:
           path: foundation
@@ -49,6 +49,11 @@ jobs:
       - name: Compile musl and Linux from local sources
         if: steps.foundation.outputs.cache-hit != 'true'
         run: JOBS=$(nproc) sh scripts/moonkarp-foundation.sh linux musl foundation
+      - uses: actions/cache/save@v4
+        if: steps.foundation.outputs.cache-hit != 'true'
+        with:
+          path: foundation
+          key: ${{ steps.foundation.outputs.cache-primary-key }}
       - name: Prepare TinyCC and generate seed
         run: |
           (cd foundation && sha256sum -c SHA256SUMS)

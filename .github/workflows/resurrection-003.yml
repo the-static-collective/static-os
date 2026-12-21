@@ -1,0 +1,57 @@
+name: Resurrection 003 · offline parent and descendant
+on:
+  pull_request:
+    paths:
+      - 'scripts/static-resurrection.py'
+      - 'scripts/resurrection-seed.sh'
+      - 'resurrection/**'
+      - 'carpcrater/forge.js'
+      - 'carpcrater/line_tool.py'
+      - 'carpcrater/test_forge.cjs'
+      - 'tests/test_resurrection.py'
+      - '.github/workflows/resurrection-003.yml'
+permissions:
+  contents: read
+jobs:
+  boot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: TinyCC/tinycc
+          ref: 3d75aa81765c1231b00a54249e3febb3619f0fb0
+          path: tinycc
+          persist-credentials: false
+      - name: Acquire a stock kernel and emulator on the disposable runner
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends qemu-system-x86
+          pkg=$(apt-cache depends linux-image-virtual | awk '/Depends: linux-image-[0-9]/ {print $2;exit}')
+          test -n "$pkg"
+          apt-get download "$pkg"
+          dpkg-deb -x linux-image-*.deb stock
+          chmod +r stock/boot/vmlinuz-*
+      - name: Build TinyCC stage zero and seal the local inputs
+        run: |
+          sh scripts/resurrection-seed.sh tinycc stock/boot/vmlinuz-* seed
+      - name: Replay the portable workshop plan and test the seed
+        run: STATIC_SEED=seed python3 tests/test_resurrection.py -v
+      - name: Boot two generations with no network or guest disk
+        run: |
+          python3 scripts/static-resurrection.py prove seed proof --ram 768
+          python3 scripts/static-resurrection.py prove seed lean --ram 512
+      - name: Retain receipts and serial traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resurrection-proof
+          path: |
+            seed/origin.json
+            proof/*.log
+            proof/verified.json
+            lean/*.log
+            lean/verified.json

@@ -19,6 +19,11 @@ static void fail(const char *what) {
     exit(1);
 }
 
+#ifdef MOON
+#include "choice.h"
+#include "fork.h"
+#endif
+
 static void run(char **cmd) {
     int status;
     pid_t pid=fork();
@@ -81,7 +86,7 @@ static void entry(FILE *out,const char *name, unsigned mode,const char *path) {
         pad(out,size);
     }
 }
-static void pack(void) {
+static void pack(char *profile) {
     const char *files[]={"compiler.c","support.c","args.c","crt1.o","crti.o","crtn.o",
                          "init.c","humkin.c","library.c","origin.json",NULL};
     FILE *out=fopen("next.cpio","wb");
@@ -99,6 +104,11 @@ static void pack(void) {
     entry(out,"lib64/ld-linux-x86-64.so.2",0100755,"lib64/ld-linux-x86-64.so.2");
 #endif
     for (int i=0;files[i];i++) entry(out,files[i],0100644,files[i]);
+#ifdef MOON
+    entry(out,"parts.c",0100644,"parts.c");
+    entry(out,"lineage",0100644,"new.lineage");
+    if (recipe(profile)) entry(out,"recipe.c",0100644,"new.recipe.c");
+#endif
     entry(out,"profile",0100644,"new.profile");
     entry(out,"cc",0100755,"new.cc");
     entry(out,"init",0100755,"new.init");
@@ -112,6 +122,9 @@ static void check_tool(char *path, char *value) {
     run(args);
 }
 static int known(char *value) {
+#ifdef MOON
+    if (recipe(value)) return 1;
+#endif
     return !strcmp(value,"humkin") || !strcmp(value,"library");
 }
 static void build(char *profile) {
@@ -122,13 +135,38 @@ static void build(char *profile) {
     compile("./new.cc","init.c","new.init");
     if (!same("init","new.init")) fail("init changed");
     puts("STATIC INIT MATCH");
-    compile("./new.cc",!strcmp(profile,"humkin")?"humkin.c":"library.c","new.tool");
+    char *src=!strcmp(profile,"humkin")?"humkin.c":"library.c";
+#ifdef MOON
+    lineage(profile);
+    if (recipe(profile)) { generate(profile); src="new.recipe.c"; }
+#endif
+    compile("./new.cc",src,"new.tool");
     check_tool("./new.tool",NULL);
     FILE *f=fopen("new.profile","w");
     if (!f || fprintf(f,"%s",profile)<0 || fclose(f)) fail("profile write");
-    pack();
+    pack(profile);
     printf("STATIC BUILT %s\n",profile);
 }
+
+#ifdef MOON
+/* A proposal never writes an image. Recheck the offer at construction. */
+static int resolve(char *current,char *request,char *name) {
+    unsigned mib,cpus;
+    if (!hardware(&mib,&cpus)) return 0;
+    if (!strcmp(request,"auto")) {
+        if (!plan(mib,cpus,name)) return 0;
+    } else if (!strncmp(request,"add-",4)) {
+        if (!fork_recipe(current,request+4,name)) return 0;
+    } else {
+        if (!known(request)) return 0;
+        strcpy(name,request);
+    }
+    unsigned now,ncpu;
+    if (!hardware(&now,&ncpu) || now!=mib || ncpu!=cpus || !eligible(name,now,ncpu)) return 0;
+    printf("GHOT REVALIDATED %s\n",name);
+    return 1;
+}
+#endif
 
 /* The second emulated UART is an output stream, never a disk or network. */
 static void emit(void) {
@@ -174,11 +212,23 @@ int main(int argc,char **argv) {
     printf("STATIC BOOT %s\n",current);
     check_tool("./tool",NULL);
     if (argc==3 && !strcmp(argv[1],"spawn")) {
+#ifdef MOON
+        char selected[32];
+        if (!resolve(current,argv[2],selected)) fail("request held");
+        build(selected);
+#else
         build(argv[2]);
+#endif
         emit();
         for (;;) pause();
     }
+#ifdef MOON
+    puts("STATIC OS / MoonKarp 004");
+    puts(":plan   :build auto   :build mix-t   :build add-n   :lineage");
+    puts("mix- [t title or b basename] [f fold] [d duplicates or u unique] [n number]");
+#else
     puts("STATIC OS / Resurrection 003");
+#endif
     puts("Paste an audio path (humkin) or name|name|other (library).");
     puts(":test   :build humkin   :build library   :export (second serial port)");
     char line[2048];
@@ -188,7 +238,26 @@ int main(int argc,char **argv) {
         if (!fgets(line,sizeof(line),stdin)) { clearerr(stdin); sleep(1); continue; }
         line[strcspn(line,"\r\n")]=0;
         if (!strcmp(line,":test")) check_tool("./tool",NULL);
+#ifdef MOON
+        else if (!strcmp(line,":plan")) {
+            unsigned m,c;
+            char name[32];
+            if (!hardware(&m,&c) || !plan(m,c,name)) puts("HOLD hardware");
+        } else if (!strcmp(line,":lineage")) {
+            FILE *history=fopen("lineage","r");
+            if (history) {
+                while (fgets(line,sizeof(line),history)) fputs(line,stdout);
+                fclose(history);
+            }
+        } else if (!strncmp(line,":build ",7)) {
+            char name[32];
+            ready=0;
+            if (resolve(current,line+7,name)) { build(name); ready=1; }
+            else puts("HOLD invalid recipe or insufficient hardware");
+        }
+#else
         else if (!strncmp(line,":build ",7) && known(line+7)) { build(line+7); ready=1; }
+#endif
         else if (!strcmp(line,":export") && ready && !exported) { emit(); exported=1; }
         else if (*line==':') puts("Check command or build before export.");
         else check_tool("./tool",line);

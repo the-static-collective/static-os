@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import platform
+import re
 import shutil
 import subprocess as sp
 import tempfile
@@ -47,7 +48,7 @@ def compile_c(w, cc, source, output):
             source,'support.c','args.c',libc,'crtn.o'],cwd=w,check=True)
 
 
-def prepare(tc, dest, kernel=None, checkout=None, musl=None):
+def prepare(tc, dest, kernel=None, checkout=None, musl=None, compose=False):
     """Prepare once on x86-64 Debian/Ubuntu. Upstream inputs are local files."""
     require(platform.system()=='Linux' and platform.machine()=='x86_64','Linux x86-64 required')
     tc=tc.resolve(strict=True)
@@ -70,23 +71,30 @@ def prepare(tc, dest, kernel=None, checkout=None, musl=None):
         shutil.copyfile(LIB/'ld-linux-x86-64.so.2',dest/'lib64/ld-linux-x86-64.so.2')
     for name in ['crt1.o','crti.o','crtn.o']:
         shutil.copyfile((musl/'lib' if musl else LIB)/name,dest/name)
+    compose=compose or bool(musl)
+    if compose:
+        flags+=['-DMOON=1']
     for name,source in [('compiler','tcc.c'),('support','lib/libtcc1.c'),('args','lib/va_list.c'),
-                        *[(n,SRC/(n+'.c')) for n in ('init',*PROFILES)]]:
+                        *[(n,SRC/(n+'.c')) for n in ('init',*PROFILES,*(['parts'] if compose else []))]]:
         with (dest/(name+'.c')).open('xb') as out:
             sp.run([tc/'tcc','-B.','-I.',*flags,'-E','-P','-DONE_SOURCE=1',source],
                    cwd=tc,check=True,stdout=out)
     compile_c(dest,tc/'tcc','compiler.c','cc')
     if kernel:
         shutil.copyfile(kernel,dest/'vmlinuz')
-    files=(MUSL_INPUTS if musl else INPUTS)+(['vmlinuz'] if kernel else [])
-    write(dest/'origin.json',{'schema':'static-os.resurrection/4' if musl else 'static-os.resurrection/3','tcc_reference':TCC,
+    files=(MUSL_INPUTS if musl else INPUTS)+(['parts.c'] if compose else [])+(['vmlinuz'] if kernel else [])
+    write(dest/'origin.json',{'schema':'static-os.resurrection/4' if compose else 'static-os.resurrection/3','tcc_reference':TCC,
           'checkout_commit':revision,'stage0_sha256':sha(tc/'tcc'),'files':{name:sha(dest/name) for name in files}})
     print('Seed manifest SHA-256',sha(dest/'origin.json'))
 
 
 def verify(seed):
     receipt=json.loads((seed/'origin.json').read_bytes())
-    required=set(MUSL_INPUTS if receipt['schema']=='static-os.resurrection/4' else INPUTS)
+    required=set(INPUTS)
+    if receipt['schema']=='static-os.resurrection/4':
+        if 'lib/libc.so' in receipt['files']:
+            required=set(MUSL_INPUTS)
+        required.add('parts.c')
     if 'vmlinuz' in receipt['files']:
         required.add('vmlinuz')
     require(receipt['schema'] in ('static-os.resurrection/3','static-os.resurrection/4') and set(receipt['files'])==required,
@@ -98,12 +106,17 @@ def verify(seed):
     return receipt
 
 
-def image(seed, profile, output):
+def valid(name):
+    return name in PROFILES or bool(re.fullmatch(r'mix-(?=.)[tb]?f?[du]?n?',name))
+
+
+def image(seed, profile, output, ancestors=()):
     """Recompile the compiler, PID 1 and profile from a sealed, prepared seed."""
-    require(profile in PROFILES,'invalid profile')
+    require(valid(profile) and len(ancestors)<=40 and all(valid(p) for p in ancestors),'invalid profile')
     if output.exists() or output.is_symlink():
         raise FileExistsError(output)
     manifest=verify(seed)
+    require('parts.c' in manifest['files'] or (profile in PROFILES and not ancestors),'requires a MoonKarp seed')
     with tempfile.TemporaryDirectory() as tmp:
         w=Path(tmp)
         for n in (set(manifest['files'])-{'vmlinuz'})|{'origin.json'}:
@@ -112,6 +125,8 @@ def image(seed, profile, output):
         if (w/'lib/libc.so').exists():
             (w/'lib/libc.so').chmod(0o755)
         (w/'cc').chmod(0o755)
+        if ancestors:
+            (w/'lineage').write_text(''.join(n+'\n' for n in ancestors))
         compile_c(w,'./cc','init.c','init')
         sp.run(['./init','--build',profile],cwd=w,check=True)
         with output.open('xb') as out:
@@ -145,17 +160,17 @@ def realize(seed, plan, dest, fence=None):
     return receipt
 
 
-def qemu(kernel, root, ram):
+def qemu(kernel, root, ram, cpus=1):
     require(ram>=384,'Give this x86-64 profile at least 384 MiB')
-    return ['qemu-system-x86_64','-accel','tcg','-cpu','max','-m',str(ram),'-no-reboot',
+    return ['qemu-system-x86_64','-accel','tcg','-cpu','max','-smp',str(cpus),'-m',str(ram),'-no-reboot',
             '-nic','none','-monitor','none','-display','none','-kernel',str(kernel),
             '-initrd',str(root)]
 
 
-def boot(kernel, root, current, child, dest, ram):
+def boot(kernel, root, current, child, dest, ram, request=None, cpus=1):
     log=dest.with_suffix('.log')
-    cmd=qemu(kernel,root,ram)+['-serial','file:'+str(log),'-serial','file:'+str(dest),
-        '-append','console=ttyS0,115200 panic=1 quiet rdinit=/init -- spawn '+child]
+    cmd=qemu(kernel,root,ram,cpus)+['-serial','file:'+str(log),'-serial','file:'+str(dest),
+        '-append','console=ttyS0,115200 panic=1 quiet rdinit=/init -- spawn '+(request or child)]
     deadline=time.monotonic()+300
     start=time.monotonic()
     with sp.Popen(cmd,stdin=sp.DEVNULL) as vm:
@@ -189,13 +204,17 @@ def prove(seed,dest,ram):
     initial=dest/'humkin.cpio'
     expected=dest/'reference-library.cpio'
     image(seed,'humkin',initial)
-    image(seed,'library',expected)
+    moon='parts.c' in verify(seed)['files']
+    image(seed,'library',expected,['humkin'] if moon else [])
     events=[]
     current=initial
     for i,(before,after,reference) in enumerate([('humkin','library',expected),
                                                 ('library','humkin',initial)],1):
         child=dest/f'guest-{i}.cpio'
         events.append(boot(kernel,current,before,after,child,ram))
+        if moon and i==2:
+            reference=dest/'reference-return.cpio'
+            image(seed,'humkin',reference,['humkin','library'])
         require(child.read_bytes()==reference.read_bytes(),'descendant differs from clean rebuild')
         current=child
     receipt={'schema':'static-os.boot-proof/3','kernel':sha(kernel),'memory_mib':ram,
@@ -213,10 +232,11 @@ def main():
     p.add_argument('seed',type=Path)
     p.add_argument('--kernel',type=Path)
     p.add_argument('--musl',type=Path)
+    p.add_argument('--compose',action='store_true',help='Develop recipes on the stock runtime')
     p.add_argument('--source-checkout',type=Path,help='Record the origin used by the seed helper')
     p=sub.add_parser('build')
     p.add_argument('seed',type=Path)
-    p.add_argument('profile',choices=PROFILES)
+    p.add_argument('profile')
     p.add_argument('output',type=Path)
     p=sub.add_parser('realize')
     p.add_argument('seed',type=Path)
@@ -228,10 +248,11 @@ def main():
         p.add_argument('path',type=Path)
         p.add_argument('--ram',type=int,default=512)
         if op=='run':
+            p.add_argument('--cpus',type=int,choices=[1,2],default=1)
             p.add_argument('--export',type=Path,help='Fresh file for one :export command')
     a=cli.parse_args()
     if a.action=='prepare':
-        prepare(a.tcc,a.seed,a.kernel,a.source_checkout,a.musl)
+        prepare(a.tcc,a.seed,a.kernel,a.source_checkout,a.musl,a.compose)
     elif a.action=='build':
         image(a.seed,a.profile,a.output)
     elif a.action=='realize':
@@ -248,7 +269,7 @@ def main():
         require(',' not in str(output),'choose a serial capture path without a comma')
         output.touch(exist_ok=False)
         print('One :export per session. Serial output file',output,flush=True)
-        sp.run(qemu(a.seed/'vmlinuz',a.path,a.ram)+['-serial','stdio','-serial','file:'+str(output),
+        sp.run(qemu(a.seed/'vmlinuz',a.path,a.ram,a.cpus)+['-serial','stdio','-serial','file:'+str(output),
                 '-append','console=ttyS0,115200 quiet rdinit=/init'],check=True)
 
 

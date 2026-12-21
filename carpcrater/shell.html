@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CarpCrater 002 · Offline workshop</title>
+<style>
+*{box-sizing:border-box}html{background:#f5f2e9;color:#162e30;font:16px/1.45 system-ui,sans-serif}body{margin:0}main,header,footer{max-width:1130px;margin:auto;padding:0 28px}header,.row,nav,.between{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.between{justify-content:space-between}header{padding-top:22px;padding-bottom:20px;border-bottom:1px solid #c4c9bd}.brand{display:flex;align-items:center;gap:9px;font-size:23px;letter-spacing:-1.2px;font-weight:800}.eyebrow,small,.tag{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}.tag{color:#25634f}.tag:before{content:'●';color:#39865f;margin-right:7px}button,select,input,textarea{font:inherit;color:inherit;max-width:100%;border:1px solid #aeb9ad;border-radius:8px;padding:10px 13px;background:#fffcf5}button,select{cursor:pointer;font-weight:600;font-size:14px}button:hover{filter:brightness(.94)}:focus-visible{outline:3px solid #dd772e;outline-offset:3px}button:disabled{opacity:.48;cursor:default}button.primary,nav .on{background:#153c39;color:white;border-color:#153c39}button.warm{background:#ffb16d;color:#232c2b;border-color:#ffb16d}nav{gap:5px;margin:22px 0}nav button{border-color:transparent;background:none;padding:10px 16px}h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(31px,4vw,50px)/1.09 Georgia,serif;letter-spacing:-1.2px;overflow-wrap:anywhere}h2{font-size:30px}h3{font-size:17px;overflow-wrap:anywhere}p{overflow-wrap:anywhere}#intro{margin:27px 0 20px}#intro p{margin-top:10px;color:#526565}#intro .eyebrow{color:#9d4625;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;align-items:start}.box,.probe{border:1px solid #d0d5c9;padding:23px;background:#fffdf8;border-radius:15px;min-width:0;margin-bottom:16px}.probe{background:#123c39;color:#f4f4e9;border-color:#123c39;padding:28px;position:relative;overflow:hidden}.probe h2{margin:18px 0;font-size:clamp(26px,3vw,37px);position:relative}.probe .eyebrow{color:#8ce1bd}.probe p{color:#d3e8df}.probe .row{margin-top:18px}.probe button{min-width:88px;font-size:16px}.probe .outline{background:transparent;border-color:#86aaa0;color:white}.probe small{letter-spacing:.3px}.muted,.note{font-size:14px;color:#536866}.note{margin:10px 0 14px}.list{padding:13px 0;border-bottom:1px solid #e0e3d9;overflow-wrap:anywhere}.list:last-child{border:0;padding-bottom:0}.list p{margin-top:5px}.out{opacity:.58}.out strong{text-decoration:line-through}.dot{color:#218266}.line{margin:7px 0;background:#e3e9df;height:5px;border-radius:5px}.line div{background:#308375;height:100%;border-radius:5px}details{margin-top:15px}summary{cursor:pointer;font-weight:600}label{display:block;font-size:14px;font-weight:600;margin:9px 0}label input,label textarea,label select{width:100%;display:block;font-weight:400;margin-top:5px;font-size:16px}textarea{resize:vertical;min-height:75px}.fields{display:grid;grid-template-columns:1fr 95px 95px;gap:10px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choose{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:400;overflow-wrap:anywhere}.choose select{width:110px;flex-shrink:0}.danger{color:#932e13}footer{padding-top:18px;padding-bottom:40px;margin-top:15px;border-top:1px solid #c5cbbf;color:#526565;font-size:14px;overflow-wrap:anywhere}#notice{background:#ffdfae;padding:12px 16px;margin-bottom:14px;border-radius:9px}code{font-size:13px;overflow-wrap:anywhere}.toolbar{display:flex;flex-wrap:wrap;gap:8px}.toolbar button{font-size:13px}li{margin-bottom:9px}.heroart{position:absolute;right:-20px;top:-52px;width:150px;height:150px;border:1px solid #446860;border-radius:50%;box-shadow:0 0 0 13px #123c39,0 0 0 14px #446860,0 0 0 26px #123c39,0 0 0 27px #446860;opacity:.6;pointer-events:none} [hidden]{display:none!important}
+@media(max-width:760px){main,header,footer{padding-left:16px;padding-right:16px}.grid,.pair{display:block}.fields{grid-template-columns:1fr 1fr}.fields label:first-child{grid-column:span 2}.box,.probe{padding:18px}nav{margin:16px 0;gap:3px}nav button{padding:9px 10px}header{padding-top:13px;padding-bottom:12px}.tag{font-size:10px}.brand{font-size:21px}#intro{margin:20px 0}.heroart{width:125px;height:125px;top:-60px}.probe button{min-width:64px}}
+.probe select{color:#163635}.probe h2{max-width:91%}label textarea{font:14px/1.55 ui-monospace,monospace;min-height:114px;white-space:pre;overflow:auto}textarea[readonly]{background:#e2f0e7}.box h2{margin-top:10px}#found,#trial{scroll-margin-top:12px}
+@media(max-width:760px){nav button{font-size:13px;padding:10px 7px}.toolbar{margin-bottom:12px}}
+</style></head><body>
+<header><div class="brand"><svg width="44" height="40" viewBox="0 0 48 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#f4a065"/><ellipse cx="22" cy="22" rx="22" ry="12" fill="none" stroke="#153c39" stroke-width="1.6" transform="rotate(-32 22 22)"/><path fill="#153c39" d="M5 24Q17 7 34 21L43 13L41 23L45 30L34 25Q19 38 5 24Z"/><circle cx="13" cy="22" r="2" fill="#fff"/></svg>CarpCrater <small>002</small></div><span class="tag">Offline workshop</span></header>
+<main>
+<div class="between"><nav><button data-act="tools" class="on">Tools</button><button data-act="run">Reason</button><button data-act="edit">Design</button><button data-act="build">Build &amp; save</button><button data-act="os">Static OS</button></nav>
+<div class="toolbar"><button data-act="open">Open case</button><button data-act="examples">New case</button></div></div>
+<div id="notice" role="status" hidden></div><div id="view"></div>
+<input id="checks-file" type="file" accept=".json,application/json" hidden>
+<input id="recipe-file" type="file" accept=".json,application/json" hidden>
+<input id="upload" type="file" accept=".json,application/json" hidden>
+</main>
+<footer>STATIC COLLECTIVE &nbsp; / &nbsp; Human Terminal &nbsp; · &nbsp; Local session only. Save your workshop or case receipt before closing.
+<details><summary>Method &amp; source versions</summary>
+<p class="note">The browser uses a JavaScript port of the MOTIF spine. Each explanation starts with equal weight. The score is the entropy of predicted outcomes in bits, minus your cost and risk penalties. Unknown predictions form a separate group and survive either answer. A positive score proposes a check. A surviving explanation still needs verification. A reviewed answer is your declaration. Multiple problems may coexist outside the case.</p>
+<p class="note">The Python export runs the original MOTIF functions and LOADOUT binding check for local computation. The browser has fixed operations and downloads only on request. No model, shell, external service or background sync. The binding check describes declared effects and provides no OS isolation.</p>
+<div id="versions"></div></details></footer>
+<script id="seed" type="application/octet-stream">@SEED@</script>
+<script>
+"use strict";
+const template='@TEMPLATE@';
+const $=id=>document.getElementById(id),dec=s=>new TextDecoder().decode(Uint8Array.from(atob(s),c=>c.charCodeAt(0)));
+function enc(s){let b=new TextEncoder().encode(s),r='';for(let i=0;i<b.length;i+=16000)r+=String.fromCharCode(...b.subarray(i,i+16000));return btoa(r)}
+const pins=@PINS@, python=dec('@PY@'), samples=JSON.parse(dec('@CASES@'));
+let c=JSON.parse(dec($('seed').textContent)),mode='run',draft,dirty=false;
+const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const button=(act,title,cls='',attr='')=>'<button class="'+cls+'" data-act="'+act+'" '+attr+'>'+esc(title)+'</button>';
+const tag=s=>'<div class="eyebrow">'+esc(s)+'</div>';
+const label=x=>x.label||x.id;
+const clone=o=>JSON.parse(JSON.stringify(o));
+function notice(s=''){$('notice').hidden=!s;$('notice').textContent=s}
+$('versions').innerHTML='<code>LOADOUT '+pins.LOADOUT+'<br>JAR-VIS / MOTIF '+pins['JAR-VIS']+'</code>';
+
+function validate(x){
+ const check=(ok,msg)=>{if(!ok)throw Error(msg)},str=v=>typeof v==='string'&&v.trim()&&v.length<=3000;
+ check(x&&str(x.question)&&str(x.goal),'Enter a question and goal.');
+ check(Array.isArray(x.tests)&&x.tests.length<=32&&Array.isArray(x.hypotheses)&&x.hypotheses.length&&x.hypotheses.length<=32,'Use 1–32 explanations and up to 32 tests.');
+ const ts=new Set(),hs=new Set(),id=(v,set)=>{check(str(v)&&/^[a-zA-Z0-9_.-]{1,80}$/.test(v)&&!set.has(v)&&!Object.hasOwn(Object.prototype,v),'Use unique short IDs with letters, numbers, dots, underscores or dashes.');set.add(v)};
+ for(const t of x.tests){id(t.id,ts);check(t.label===undefined||str(t.label),'Enter a test question.');for(let k of ['cost','risk']){if(t[k]===undefined)t[k]=0;check(Number.isFinite(t[k])&&t[k]>=0&&t[k]<=1e6,'Costs and risks must be between 0 and 1,000,000.')}}
+ const outcome=v=>['yes','no','unknown'].includes(v);
+ for(let h of x.hypotheses){id(h.id,hs);check((h.label===undefined||str(h.label))&&(h.plan===undefined||typeof h.plan==='string'),'Give each explanation a name.');check(h.predictions&&typeof h.predictions==='object'&&!Array.isArray(h.predictions)&&Object.entries(h.predictions).every(([k,v])=>ts.has(k)&&outcome(v)),'Check the predictions and test IDs.')}
+ if(x.reports===undefined)x.reports=[];
+ check(Array.isArray(x.reports)&&x.reports.length<=256&&x.reports.every(r=>r&&ts.has(r.test)&&str(r.source_root)&&outcome(r.outcome)&&[undefined,'reported','reviewed'].includes(r.status)&&(r.status!=='reviewed'||typeof r.review_receipt==='string')),'Invalid reports or more than 256 observations.');
+ check(new TextEncoder().encode(JSON.stringify(x)).length<=180000,'Keep the case under 180 KB.');return x;
+}
+function analyze(x){
+ const by=new Map(),reviewed=new Map(),conflicts=[];
+ for(const r of x.reports){if(!by.has(r.test))by.set(r.test,new Map());by.get(r.test).set(r.source_root,r)}
+ for(const [key,rows] of by){let a=[...rows.values()];if(new Set(a.map(r=>r.outcome)).size>1)conflicts.push(key);else if(a.some(r=>r.status==='reviewed'))reviewed.set(key,a[0].outcome)}
+ const live=x.hypotheses.filter(h=>[...reviewed].every(([k,v])=>[v,'unknown'].includes(h.predictions[k]||'unknown')));
+ const round=n=>Number(n.toFixed(6));
+ let ranks=x.tests.filter(t=>!reviewed.has(t.id)).map(t=>{
+ let bins=new Map();for(let h of live){let v=h.predictions[t.id]||'unknown';bins.set(v,(bins.get(v)||0)+1)}
+ let bits=0;for(let n of bins.values()){let p=n/live.length;bits-=p*Math.log2(p)}
+ return {id:t.id,bits:round(bits),score:round(bits-(t.cost+t.risk))}}).sort((a,b)=>b.score-a.score||(a.id<b.id?-1:a.id>b.id?1:0));
+ let next=ranks[0]?.score>0?ranks[0].id:null;
+ const status=!live.length?'HOLD_MODEL_FALSIFIED':conflicts.length?'HOLD_CONTESTED_REPORTS':live.length===1&&reviewed.size?'VERIFY_HYPOTHESIS_NOT_TRUTH':next?'PROPOSE_PROBE':'HOLD_INFORMATION_NOT_WORTH_COST';
+ return {status,next,live:live.map(h=>h.id),ranks,conflicts,reviewed:Object.fromEntries(reviewed)}
+}
+function intro(x){return '<div id="intro">'+tag('Field case  /  '+x.hypotheses.length+' explanations  ·  '+x.tests.length+' checks')+'<h1>'+esc(x.question)+'</h1><p>'+esc(x.goal)+'</p>'+(typeof x.context==='string'?'<p class="muted">'+esc(x.context)+'</p>':'')+'</div>'}
+function run(){
+ let r=analyze(c),test=id=>c.tests.find(t=>t.id===id),t=test(r.next),n=r.live.length,propose=r.status==='PROPOSE_PROBE',one=c.hypotheses.find(h=>r.live.includes(h.id));
+ let [k,title,detail]=({
+ PROPOSE_PROBE:['Next check',t&&label(t),'Use an observation you have checked yourself. Leave it open if you’re unsure.'],
+ HOLD_CONTESTED_REPORTS:['Hold · reports disagree','Check the sources',r.conflicts.map(i=>label(test(i))).join(' / ')],
+ HOLD_MODEL_FALSIFIED:['Hold · no fit','Revisit the explanations','No listed explanation fits the reviewed answers. Check the record or add a possibility.'],
+ VERIFY_HYPOTHESIS_NOT_TRUTH:['One fit · verify independently',one&&label(one),one?.plan||'Find an independent check before drawing a conclusion.'],
+ HOLD_INFORMATION_NOT_WORTH_COST:['Hold · no useful split','Add a better check','No remaining check scores above zero. Look for a low-cost observation with different predictions.']
+ })[r.status];
+ return intro(c)+'<div class="grid"><div><section class="probe"><div class="heroart"></div>'+tag(k)+'<h2>'+esc(title)+'</h2><p>'+esc(detail)+'</p>'+
+ (propose?'<div class="row">'+button('yes','Yes','warm')+button('no','No','outline')+button('observe','Other evidence','outline')+'</div>':'<div class="row">'+button('observe','Review evidence','warm')+button('edit','Edit case','outline')+'</div>')+
+ '</section><section class="box"><div class="between">'+tag('Evidence  /  '+c.reports.length)+button('undo','Undo last','',c.reports.length?'':'disabled')+'</div>'+
+ (c.reports.length?c.reports.map(o=>'<div class="list"><strong>'+esc(label(test(o.test)))+' · '+esc(o.outcome)+'</strong><p class="muted">'+esc(o.source_root)+' / '+esc(o.status||'reported')+' '+esc(o.review_receipt||o.note||'')+'</p></div>').join(''):'<p class="note">Your answers appear here. Only reviewed observations narrow the list.</p>')+
+ '<div class="row" style="margin-top:15px">'+button('receipt','Save receipt','primary')+button('reset','Clear answers','',c.reports.length?'':'disabled')+'</div></section></div>'+
+ '<div><section class="box"><div class="between">'+tag('Still in play')+'<strong>'+n+' / '+c.hypotheses.length+'</strong></div>'+
+ [...c.hypotheses].sort((a,b)=>Number(r.live.includes(b.id))-Number(r.live.includes(a.id))).map(h=>{let ok=r.live.includes(h.id);return '<div class="list '+(ok?'':'out')+'"><strong>'+(ok?'<span class="dot">●</span> ':'× ')+esc(label(h))+'</strong>'+(ok&&propose?'<p class="muted">Predicts '+esc(h.predictions[t.id]||'unknown')+' on this check</p>':'')+'</div>'}).join('')+'</section>'+
+ '<section class="box">'+tag('Why this order?')+'<p class="note">Expected information − cost − risk. Higher scores go first.</p>'+
+ (r.ranks.map(a=>{let b=test(a.id);return '<div class="list"><strong>'+esc(label(b))+'</strong><div class="line"><div style="width:'+Math.max(0,a.score/Math.max(.001,r.ranks[0].score)*100)+'%"></div></div><p class="muted">'+a.bits.toFixed(3)+' − '+b.cost+' − '+b.risk+' = <b>'+a.score.toFixed(3)+'</b></p></div>'}).join('')||'All checks reviewed.')+'</section></div></div>'
+}
+function observe(){
+ return '<section class="box"><h2>Record an observation</h2><p class="note">Use a separate name for each source. A later answer from the same source revises its earlier answer. Different sources that disagree put the case on hold.</p><label>Check<select id="obs">'+c.tests.map(t=>'<option value="'+t.id+'">'+esc(label(t))+'</option>').join('')+'</select></label><label>Source<input id="src" value="operator" maxlength="100"></label><label>Answer<select id="ans"><option>yes</option><option>no</option><option>unknown</option></select></label><label>Record as<select id="kind"><option value="reported">Reported only</option><option value="reviewed">Reviewed by me</option></select></label><label>Note or reference<input id="note" maxlength="500"></label><p class="note">Use reported only for unknown answers. An unknown report can flag disagreement without eliminating explanations.</p><div class="row">'+button('record','Add observation','primary',c.tests.length?'':'disabled')+button('run','Cancel')+'</div></section>'
+}
+function field(text,group,key,i,v,num=false){return '<label>'+esc(text)+'<input data-group="'+group+'" data-key="'+key+'" data-i="'+i+'" value="'+esc(v)+'" maxlength="1000" '+(num?'type="number" step="0.01" min="0"':'')+'></label>'}
+function edit(){
+ let d=draft;
+ return '<section class="box"><div class="between"><h2>Design a case</h2><div class="row">'+button('apply','Use this case','primary')+button('cancel','Cancel')+'</div></div><p class="note">Write competing explanations, then predict each answer. Changing a case starts a fresh evidence record. Save existing evidence first.</p>'+field('Question','case','question',0,d.question)+field('Goal','case','goal',0,d.goal)+field('Context (optional)','case','context',0,d.context||'')+'</section>'+
+ '<section class="box"><div class="between"><h2>Checks</h2>'+button('addT','+ Check')+'</div><p class="note">Give each check a question with a yes or no answer. Set cost and risk in the same units as the information score. A perfect two-way split is worth 1.</p>'+
+ d.tests.map((t,i)=>'<div class="list"><div class="fields">'+field('Check '+(i+1),'tests','label',i,t.label??t.id)+field('Cost','tests','cost',i,t.cost,true)+field('Risk','tests','risk',i,t.risk,true)+'</div>'+button('delT','Remove check','danger','data-i="'+i+'"')+'</div>').join('')+'</section>'+
+ '<div class="between" style="margin:22px 0"><h2>Explanations</h2>'+button('addH','+ Explanation')+'</div><div class="pair">'+d.hypotheses.map((h,i)=>'<section class="box">'+field('Explanation '+(i+1),'hypotheses','label',i,h.label??h.id)+field('How to verify','hypotheses','plan',i,h.plan||'')+tag('Predictions')+
+ d.tests.map((t,j)=>'<label class="choose"><span data-test="'+j+'">'+esc(t.label??t.id)+'</span><select data-group="prediction" data-i="'+i+'" data-key="'+t.id+'">'+['yes','no','unknown'].map(v=>'<option '+((h.predictions[t.id]||'unknown')===v?'selected':'')+'>'+v+'</option>').join('')+'</select></label>').join('')+button('delH','Remove explanation','danger','data-i="'+i+'" '+(d.hypotheses.length===1?'disabled':''))+'</section>').join('')+'</div><div class="row" style="margin-bottom:20px">'+button('apply','Use this case','primary')+button('cancel','Cancel')+'</div>'
+}
+
+
+function build(){return intro(c)+'<section class="box"><h2>Make a tool from this case</h2><p class="note">Both tools include the question, goal, context, checks, explanations and plans. They start with empty evidence. The receipt keeps your current answers. Each download stands alone.</p><div class="list"><h3>Browser workshop</h3><p class="note">A working copy with this case and an empty tool shelf. Select Reason to open the case. It can design and build more tools, even without an internet connection.</p>'+button('html','Build HTML','primary')+'</div><div class="list"><h3>Python decision tool</h3><p class="note">One Python 3.10+ script with the case and original planner inside. No packages to install. It prints a JSON result and accepts saved cases or receipts on standard input.</p>'+button('py','Build Python','primary')+'<p class="note"><code>python carp-case.py<br>python carp-case.py - &lt; carp-receipt.json</code><br>Use Command Prompt on Windows for the second command.</p></div><div class="list"><h3>Evidence and replay</h3><p class="note">Open either JSON file here to resume. Results are recalculated from the case each time. Files contain your text in plain form.</p><div class="row">'+button('receipt','Save receipt','primary')+button('case','Save MOTIF case')+'</div></div></section>'}
+function examples(){return '<section class="box"><h2>Start a case</h2><p class="note">These are editable examples. Predictions are assumptions you can replace.</p>'+samples.map((s,i)=>'<div class="list"><h3>'+esc(s.question)+'</h3><p class="note">'+esc(s.goal)+'</p>'+button('sample',i===2?'Design your own':'Open example','primary','data-i="'+i+'"')+'</div>').join('')+'</section>'}
+@FORGE@
+function show(m,top=true){mode=m;notice();$('view').innerHTML=({os:osPage,tools:shelfPage,run,edit,observe,build,examples})[m]();document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.act===m));if(m==='os')refreshPlan();if(top)scrollTo(0,0)}
+function save(name,body,mime){
+ const url=URL.createObjectURL(new Blob([body],{type:mime})),a=document.createElement('a');a.download=name;a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);notice('Download requested · '+name)
+}
+function clean(){
+ return {schema:'motif.reason-case/v1',question:c.question,goal:c.goal,context:typeof c.context==='string'?c.context:undefined,
+ tests:c.tests.map(({id,label,cost,risk})=>({id,label,cost,risk})),
+ hypotheses:c.hypotheses.map(({id,label,plan,predictions})=>({id,label,plan,predictions})),reports:[]}
+}
+function exportCase(act){
+ const data=enc(JSON.stringify(clean()));
+ if(act==='html')return save('carp-workshop.html',seedHTML(clean(),[]),'text/html');
+ if(act==='py')return save('carp-case.py',python.replace('__EMBED__',data),'text/plain');
+ const out=act==='case'?c:{schema:'carpcrater.receipt/v1',case:c,browser:analyze(c),method:'MOTIF JS port 001',sources:pins};
+ save('carp-'+act+'.json',JSON.stringify(out,null,2),'application/json')
+}
+function change(op){let d=clone(c);op(d);c=validate(d);show('run')}
+function allowReplace(){return (!dirty&&!c.reports.length)||confirm('Replace this session? Unsaved changes and answers will be lost.')}
+function startEdit(source=c){draft=clone(source);draft.reports=[];show('edit')}
+function fresh(rows,key){let i=1;while(rows.some(x=>x.id===key+i))i++;return key+i}
+$('view').addEventListener('input',e=>{
+ let el=e.target,{group,key,i}=el.dataset;if(mode==='tools')return toolInput(el);if(!group)return;
+ let v=el.type==='number'?(el.value===''?null:el.valueAsNumber):el.value;
+ if(group==='case')draft[key]=v;else if(group==='prediction')draft.hypotheses[i].predictions[key]=v;else draft[group][i][key]=v;
+ if(group==='tests'&&key==='label')document.querySelectorAll('[data-test="'+i+'"]').forEach(n=>n.textContent=v)
+});
+$('upload').onchange=async e=>{let f=e.target.files[0];if(!f)return;e.target.value='';try{if(f.size>1000000)throw Error('Choose a JSON file under 1 MB.');let o=JSON.parse(await f.text()),x=validate(o.case??o);if(!allowReplace())return;c=x;dirty=true;show('run');notice('Case loaded. Recomputed from the supplied observations.')}catch(err){notice('Could not open file. '+err.message)}};
+$('view').addEventListener('change',()=>{if(mode==='os')refreshPlan()});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-act]');if(!b)return;let a=b.dataset.act,i=Number(b.dataset.i);
+ try{
+ if(mode==='edit'&&['run','build','examples','open','tools','os'].includes(a)&&!confirm('Leave without applying these edits?'))return;
+ if(['os','tools','run','observe','build','examples','cancel'].includes(a))return show(a==='cancel'?'run':a);
+ if(a==='plan')return save('static-os.json',JSON.stringify(osPlan($('arch').value,$('purpose').value,Number($('ram').value)),null,2),'application/json');
+ if(a==='open')return $('upload').click();
+ if(a==='sample'){if(!allowReplace())return;if(i===2)return startEdit(samples[i]);c=clone(samples[i]);dirty=false;return show('run')}
+ if(a==='edit'){if(mode!=='edit')startEdit();return}
+ if(['html','py','case','receipt'].includes(a))return exportCase(a);
+ if(mode==='tools')return toolAction(a,i);
+ if(a==='apply'){let x=validate(clone(draft));if(c.reports.length&&!confirm('Start this edited case with empty evidence?'))return;c=x;dirty=true;return show('run')}
+ if(a==='reset'){if(confirm('Clear all observations for this case?'))change(x=>x.reports=[]);return}
+ if(a==='undo')return change(x=>x.reports.pop());
+ if(a==='yes'||a==='no'){let r=analyze(c);if(r.status==='PROPOSE_PROBE')change(x=>x.reports.push({test:r.next,outcome:a,source_root:'operator',status:'reviewed',review_receipt:'Manual answer '+(x.reports.length+1)}));return}
+ if(a==='record'){let r={test:$('obs').value,source_root:$('src').value.trim(),outcome:$('ans').value,status:$('kind').value};if(r.status==='reviewed'&&r.outcome==='unknown')throw Error('Record unknown as reported only.');if(r.status==='reviewed')r.review_receipt=$('note').value.trim()||'Manually reviewed';else r.note=$('note').value.trim();return change(x=>x.reports.push(r))}
+ if(a==='addT'){if(draft.tests.length>=32)throw Error('Maximum 32 checks.');draft.tests.push({id:fresh(draft.tests,'t'),label:'New check?',cost:.05,risk:0})}
+ if(a==='addH'){if(draft.hypotheses.length>=32)throw Error('Maximum 32 explanations.');draft.hypotheses.push({id:fresh(draft.hypotheses,'h'),label:'New explanation',predictions:{},plan:''})}
+ if(a==='delT'){let id=draft.tests.splice(i,1)[0].id;draft.hypotheses.forEach(h=>delete h.predictions[id])}
+ if(a==='delH')draft.hypotheses.splice(i,1);
+ show('edit',false);
+ if(a==='addH'||a==='addT'){let arr=document.querySelectorAll('input[data-key="label"][data-group="'+(a==='addH'?'hypotheses':'tests')+'"]');arr[arr.length-1].select();arr[arr.length-1].scrollIntoView({block:'center'})}
+ }catch(err){notice(err.message);scrollTo(0,0)}
+});
+validate(c);show(JSON.stringify(c)===JSON.stringify(samples[0])?'tools':'run')
+</script></body></html>
