@@ -282,3 +282,37 @@ $('view').addEventListener('change',e=>{
   if(e.target.id==='route'){choose(Number(e.target.value));show('tools',false)}
 });
 
+
+function osPlan(architecture,purpose,memory) {
+  if(architecture!=='x86_64')throw Error('The boot test currently covers x86-64 only. You can still use the browser tools here.');
+  if(!['humkin','library'].includes(purpose)||![512,768].includes(memory))
+    throw Error('Choose a supported tool and RAM budget.');
+  return {schema:'static-os.plan/3',architecture,purpose,memory_mib:memory};
+}
+function osPage(){
+  return '<div id="intro">'+tag('Static OS / Resurrection 003')+
+    '<h1>Build a tiny Linux workshop</h1><p>Choose what it does at startup. Both versions carry the compiler and source needed to build each other.</p></div>'+
+    '<div class="grid"><section class="box">'+tag('01 / Choose the guest')+
+    '<label>Purpose<select id="purpose"><option value="humkin">Humkin · Extract audio titles</option><option value="library">Library · Find repeated file names</option></select></label>'+
+    '<label>Target processor<select id="arch"><option value="x86_64">x86-64 Linux</option><option value="arm64">ARM64 · pending</option></select></label>'+
+    '<label>Guest RAM<select id="ram"><option value="768">768 MiB</option><option value="512">512 MiB</option></select></label>'+
+    '<div id="plan-preview" class="note"></div>'+button('plan','Save OS plan','primary')+
+    '<p class="note">The JSON plan contains these three choices. It never starts a build or a VM by itself.</p></section>'+
+    '<section class="box">'+tag('02 / Build on Linux')+
+    '<p class="note">In the Static OS checkout, put the plan alongside the prepared seed directory. Run this in a terminal with Python 3.</p>'+
+    '<code>python3 scripts/static-resurrection.py realize seed static-os.json MyOS</code>'+
+    '<p class="note">This writes a new startup image and a build receipt. Start the guest separately using QEMU and the kernel in your seed.</p>'+
+    '<code id="boot-command"></code><p class="note">To test both generations, use a fresh proof folder.</p>'+
+    '<code>python3 scripts/static-resurrection.py prove seed proof</code>'+
+    '<p class="note">Browser tools work offline on their own. Building Linux needs the source checkout and prepared compiler files. The guest is a text console.</p></section></div>';
+}
+function refreshPlan(){
+  const el=$('plan-preview'), ram=Number($('ram').value);
+  const b=document.querySelector('[data-act="plan"]');
+  try{
+    const data=osPlan($('arch').value,$('purpose').value,ram);
+    el.textContent=data.purpose==='humkin'?'Album/Moon Tune.flac → Moon Tune':'book.txt|note.md|book.txt → book.txt';
+    $('boot-command').textContent='python3 scripts/static-resurrection.py run seed MyOS/root.cpio --ram '+ram;
+    b.disabled=false;
+  }catch(err){b.disabled=true;el.textContent=err.message;$('boot-command').textContent='No boot command for this target.'}
+}
