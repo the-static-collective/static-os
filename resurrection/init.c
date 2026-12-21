@@ -28,8 +28,13 @@ static void run(char **cmd) {
 }
 
 static void compile(char *cc, char *src, char *out) {
+#ifdef MOON_MUSL
+    char *args[]={cc,"-Wl,-dynamic-linker=./lib/libc.so","-nostdlib","-nostdinc","-B.","-o",out,
+                  "crt1.o","crti.o",src,"support.c","args.c","lib/libc.so","crtn.o",NULL};
+#else
     char *args[]={cc,"-nostdlib","-nostdinc","-B.","-o",out,"crt1.o","crti.o",
                   src,"support.c","args.c","lib/libc.so.6","crtn.o",NULL};
+#endif
     run(args);
 }
 
@@ -85,10 +90,14 @@ static void pack(void) {
     entry(out,"dev",0040755,NULL);
     entry(out,"dev/console",0020600,NULL);
     entry(out,"lib",0040755,NULL);
-    entry(out,"lib64",0040755,NULL);
     entry(out,"tmp",0041777,NULL);
+#ifdef MOON_MUSL
+    entry(out,"lib/libc.so",0100755,"lib/libc.so");
+#else
+    entry(out,"lib64",0040755,NULL);
     entry(out,"lib/libc.so.6",0100755,"lib/libc.so.6");
     entry(out,"lib64/ld-linux-x86-64.so.2",0100755,"lib64/ld-linux-x86-64.so.2");
+#endif
     for (int i=0;files[i];i++) entry(out,files[i],0100644,files[i]);
     entry(out,"profile",0100644,"new.profile");
     entry(out,"cc",0100755,"new.cc");

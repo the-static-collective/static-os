@@ -21,6 +21,9 @@ INPUTS = ['compiler.c','args.c','support.c','init.c','humkin.c','library.c',
           'crt1.o','crti.o','crtn.o','lib/libc.so.6','lib64/ld-linux-x86-64.so.2','cc']
 
 
+MUSL_INPUTS = [n for n in INPUTS if '/' not in n] + ['lib/libc.so']
+
+
 def require(ok, message):
     if not ok:
         raise ValueError(message)
@@ -37,11 +40,14 @@ def write(path, obj):
 
 
 def compile_c(w, cc, source, output):
-    sp.run([cc,'-nostdlib','-nostdinc','-B.','-o',output,'crt1.o','crti.o',
-            source,'support.c','args.c','lib/libc.so.6','crtn.o'],cwd=w,check=True)
+    musl=(w/'lib/libc.so').is_file()
+    linker=['-Wl,-dynamic-linker=./lib/libc.so'] if musl else []
+    libc='lib/libc.so' if musl else 'lib/libc.so.6'
+    sp.run([cc,*linker,'-nostdlib','-nostdinc','-B.','-o',output,'crt1.o','crti.o',
+            source,'support.c','args.c',libc,'crtn.o'],cwd=w,check=True)
 
 
-def prepare(tc, dest, kernel=None, checkout=None):
+def prepare(tc, dest, kernel=None, checkout=None, musl=None):
     """Prepare once on x86-64 Debian/Ubuntu. Upstream inputs are local files."""
     require(platform.system()=='Linux' and platform.machine()=='x86_64','Linux x86-64 required')
     tc=tc.resolve(strict=True)
@@ -53,31 +59,37 @@ def prepare(tc, dest, kernel=None, checkout=None):
         sp.run(['git','diff','--quiet','HEAD','--'],cwd=checkout,check=True)
     dest.mkdir()
     (dest/'lib').mkdir()
-    (dest/'lib64').mkdir()
+    flags=[]
+    if musl:
+        musl=musl.resolve(strict=True)
+        shutil.copy(musl/'lib/libc.so',dest/'lib/libc.so')
+        flags=['-nostdinc','-Iinclude','-I'+str(musl/'include'),'-DMOON_MUSL=1']
+    else:
+        (dest/'lib64').mkdir()
+        shutil.copyfile(LIB/'libc.so.6',dest/'lib/libc.so.6')
+        shutil.copyfile(LIB/'ld-linux-x86-64.so.2',dest/'lib64/ld-linux-x86-64.so.2')
     for name in ['crt1.o','crti.o','crtn.o']:
-        shutil.copyfile(LIB/name,dest/name)
-    shutil.copyfile(LIB/'libc.so.6',dest/'lib/libc.so.6')
-    shutil.copyfile(LIB/'ld-linux-x86-64.so.2',dest/'lib64/ld-linux-x86-64.so.2')
+        shutil.copyfile((musl/'lib' if musl else LIB)/name,dest/name)
     for name,source in [('compiler','tcc.c'),('support','lib/libtcc1.c'),('args','lib/va_list.c'),
                         *[(n,SRC/(n+'.c')) for n in ('init',*PROFILES)]]:
         with (dest/(name+'.c')).open('xb') as out:
-            sp.run([tc/'tcc','-B.','-I.','-E','-P','-DONE_SOURCE=1',source],
+            sp.run([tc/'tcc','-B.','-I.',*flags,'-E','-P','-DONE_SOURCE=1',source],
                    cwd=tc,check=True,stdout=out)
     compile_c(dest,tc/'tcc','compiler.c','cc')
     if kernel:
         shutil.copyfile(kernel,dest/'vmlinuz')
-    files=INPUTS+(['vmlinuz'] if kernel else [])
-    write(dest/'origin.json',{'schema':'static-os.resurrection/3','tcc_reference':TCC,
+    files=(MUSL_INPUTS if musl else INPUTS)+(['vmlinuz'] if kernel else [])
+    write(dest/'origin.json',{'schema':'static-os.resurrection/4' if musl else 'static-os.resurrection/3','tcc_reference':TCC,
           'checkout_commit':revision,'stage0_sha256':sha(tc/'tcc'),'files':{name:sha(dest/name) for name in files}})
     print('Seed manifest SHA-256',sha(dest/'origin.json'))
 
 
 def verify(seed):
     receipt=json.loads((seed/'origin.json').read_bytes())
-    required=set(INPUTS)
+    required=set(MUSL_INPUTS if receipt['schema']=='static-os.resurrection/4' else INPUTS)
     if 'vmlinuz' in receipt['files']:
         required.add('vmlinuz')
-    require(receipt['schema']=='static-os.resurrection/3' and set(receipt['files'])==required,
+    require(receipt['schema'] in ('static-os.resurrection/3','static-os.resurrection/4') and set(receipt['files'])==required,
             'unexpected seed manifest')
     for n in required:
         f=seed/n
@@ -91,12 +103,14 @@ def image(seed, profile, output):
     require(profile in PROFILES,'invalid profile')
     if output.exists() or output.is_symlink():
         raise FileExistsError(output)
-    verify(seed)
+    manifest=verify(seed)
     with tempfile.TemporaryDirectory() as tmp:
         w=Path(tmp)
-        for n in INPUTS+['origin.json']:
+        for n in (set(manifest['files'])-{'vmlinuz'})|{'origin.json'}:
             (w/n).parent.mkdir(exist_ok=True)
             shutil.copyfile(seed/n,w/n)
+        if (w/'lib/libc.so').exists():
+            (w/'lib/libc.so').chmod(0o755)
         (w/'cc').chmod(0o755)
         compile_c(w,'./cc','init.c','init')
         sp.run(['./init','--build',profile],cwd=w,check=True)
@@ -198,6 +212,7 @@ def main():
     p.add_argument('tcc',type=Path)
     p.add_argument('seed',type=Path)
     p.add_argument('--kernel',type=Path)
+    p.add_argument('--musl',type=Path)
     p.add_argument('--source-checkout',type=Path,help='Record the origin used by the seed helper')
     p=sub.add_parser('build')
     p.add_argument('seed',type=Path)
@@ -216,7 +231,7 @@ def main():
             p.add_argument('--export',type=Path,help='Fresh file for one :export command')
     a=cli.parse_args()
     if a.action=='prepare':
-        prepare(a.tcc,a.seed,a.kernel,a.source_checkout)
+        prepare(a.tcc,a.seed,a.kernel,a.source_checkout,a.musl)
     elif a.action=='build':
         image(a.seed,a.profile,a.output)
     elif a.action=='realize':

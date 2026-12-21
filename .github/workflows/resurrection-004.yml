@@ -1,0 +1,68 @@
+name: MoonKarp 004 · source to descendant
+on:
+  pull_request:
+    paths:
+      - 'scripts/*resurrection*'
+      - 'scripts/moonkarp*'
+      - 'resurrection/**'
+      - 'tests/test_moonkarp.py'
+      - '.github/workflows/resurrection-004.yml'
+permissions:
+  contents: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: TinyCC/tinycc
+          ref: 3d75aa81765c1231b00a54249e3febb3619f0fb0
+          path: tinycc
+          persist-credentials: false
+      - name: Acquire build tools and emulator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends qemu-system-x86 flex bison libelf-dev libssl-dev bc
+      - uses: actions/cache@v4
+        id: foundation
+        with:
+          path: foundation
+          key: moonkarp-x86-24-${{ hashFiles('scripts/moonkarp-foundation.sh') }}
+      - uses: actions/checkout@v4
+        if: steps.foundation.outputs.cache-hit != 'true'
+        with:
+          repository: ifduyue/musl
+          ref: 0784374d561435f7c787a555aeab8ede699ed298
+          path: musl
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: steps.foundation.outputs.cache-hit != 'true'
+        with:
+          repository: gregkh/linux
+          ref: 013075f5de70b3c9e3d12bd3fd15e18faad91552
+          path: linux
+          persist-credentials: false
+      - name: Compile musl and Linux from local sources
+        if: steps.foundation.outputs.cache-hit != 'true'
+        run: JOBS=$(nproc) sh scripts/moonkarp-foundation.sh linux musl foundation
+      - name: Prepare TinyCC and generate seed
+        run: |
+          (cd foundation && sha256sum -c SHA256SUMS)
+          sh scripts/resurrection-seed.sh tinycc foundation/vmlinuz seed foundation/usr
+      - name: Boot and rebuild on the reconstructed kernel
+        run: python3 scripts/static-resurrection.py prove seed proof --ram 512
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: moonkarp-proof
+          path: |
+            foundation/kernel.config
+            foundation/SHA256SUMS
+            foundation/sources
+            seed/origin.json
+            proof/*.log
+            proof/verified.json
