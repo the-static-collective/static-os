@@ -12,12 +12,25 @@ function run(html, test) {
       return nodes[id] ??= {addEventListener(){},scrollIntoView(){},textContent:id==='seed'?seed:''};
     },querySelectorAll(){return []}, addEventListener(){}
   };
-  const ctx = {assert,console,document,TextEncoder,TextDecoder,btoa,atob,scrollTo(){}};
+  const fixture = name => JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures',name+'.json'),'utf8'));
+  const ctx = {assert,fixture,console,document,TextEncoder,TextDecoder,btoa,atob,scrollTo(){}};
   vm.runInNewContext(script+'\n'+test,ctx,{timeout:15000});
   return ctx;
 }
 const html = fs.readFileSync(path.join(__dirname,'CarpCrater-002.html'),'utf8');
 const learned=run(html,`
+  // Two examples match both routes. Independent expectations catch the wrong one.
+  const order=checked(fixture('order-recipe'));
+  const reverse=checked({...order,steps:['reverse']});
+  const suite=checkedSuite(fixture('order-checks'));
+  assert.equal(replay(order,suite)[0].passed,true);
+  assert.equal(replay(reverse,suite)[0].passed,false);
+  assert.throws(()=>checkedSuite({schema:checksSchema,cases:suite.concat(suite)}));
+  assert.throws(()=>checkedSuite({schema:checksSchema,cases:suite,steps:['exec']}));
+  candidate=reverse;pinned=suite;
+  assert.match(shelfPage(),/Mismatch/);
+  assert.match(shelfPage(),/data-act="keep" disabled/);
+  resetChecks();
   assert.equal(shelf.length,0);
   lesson={name:'Order',tests:[['b\\na','a\\nb'],['z\\nx','x\\nz']]};
   toolAction('learn');

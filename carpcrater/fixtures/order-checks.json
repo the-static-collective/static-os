@@ -1,0 +1,6 @@
+{
+  "schema": "carpcrater.checks/v1",
+  "cases": [
+    {"label": "Three paths out of order", "input": "B.txt\nA.txt\nC.txt", "expected": "A.txt\nB.txt\nC.txt"}
+  ]
+}
