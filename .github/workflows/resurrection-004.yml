@@ -58,8 +58,45 @@ jobs:
         run: |
           (cd foundation && sha256sum -c SHA256SUMS)
           sh scripts/resurrection-seed.sh tinycc foundation/vmlinuz seed foundation/usr
-      - name: Boot and rebuild on the reconstructed kernel
-        run: python3 scripts/static-resurrection.py prove seed proof --ram 512
+      - name: Check all 729 evidence states and compile all 35 recipes
+        run: STATIC_SEED=seed python3 tests/test_moonkarp.py -v
+      - name: Boot two hardware profiles and both guest-made generations
+        run: python3 scripts/moonkarp.py seed proof
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/GHoT
+          ref: 5f0414912ed46db2287c5f211a36c9702d743427
+          path: bodies
+          sparse-checkout: ghot
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/static-briars
+          ref: 72ca3ca3ea84c25fc42aa386745f0f6c8188664b
+          path: witness
+          sparse-checkout: STATIC/field
+          persist-credentials: false
+      - name: Replay GHoT offers and validate runtime records in Static Briars
+        run: PYTHONPATH=bodies/ghot:witness/STATIC/field python3 scripts/moonkarp-field.py proof
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/reLATTE
+          ref: f7b51ec13ab084aa3c4d3880758f5f0f0562c5c8
+          path: roads
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/reLATTE
+          ref: a63c6be77e0de090dec0a648dee7c99a07f6c0f8
+          path: door
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Stage the reLATTE canonicalizer and replay a file crossing
+        run: |
+          (cd roads && npm install --ignore-scripts --no-audit --no-fund --omit=dev --package-lock=false json-canonicalize@3.0.1)
+          node scripts/moonkarp-courier.mjs proof roads door
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -70,4 +107,5 @@ jobs:
             foundation/sources
             seed/origin.json
             proof/*.log
-            proof/verified.json
+            proof/*.json
+            proof/*.jsonl
