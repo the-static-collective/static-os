@@ -9,3 +9,7 @@ The distribution integrates independently governed organs without absorbing thei
 **Non-collapses:** installed != ready; discovered != authorized; build receipt != boot proof; image != installed persistence; candidate != admitted; source SHA != reproducible package closure.
 
 See the GENESIS-001 proposal branch and PR for the executable first slice. Until its image and boot gates are run, claims of a working STATIC OS are premature.
+
+## Make an offline tool
+
+[Open CarpCrater 002](carpcrater/CarpCrater-002.html) and choose **Download raw file**. Open that file in a browser. No ZIP, accounts, server or package install are needed for the workshop. Teach it a text operation with examples, keep a matching tool, then combine it with other operations. The [walkthrough](docs/CarpCrater-002.md) covers saving the workshop and building a local Python app through Living Ark.
