@@ -17,3 +17,7 @@ See the GENESIS-001 proposal branch and PR for the executable first slice. Until
 ## Rebuild the workshop in a Linux guest
 
 [Resurrection 003](docs/Resurrection-003.md) adds a Static OS tab to the portable workshop. Use a prepared local seed to build an x86-64 Linux startup image, boot it with no guest network or attached drive, and recover a second image made by the guest. The test switches between Humkin and Library and checks every output byte. This experimental console uses a supplied Linux kernel. It is separate from the Genesis desktop and installer work.
+
+## Build Linux and musl, then fork a recipe
+
+[MoonKarp 004](docs/Resurrection-004.md) builds a small x86-64 kernel and C runtime from pinned local source. The booted console can inspect its hardware, compose a native tool and export a descendant. Follow the guide to reproduce the four boots or carry a build receipt between prepared workshops.

@@ -1,0 +1,132 @@
+name: MoonKarp 004 · source to descendant
+on:
+  pull_request:
+    paths:
+      - 'scripts/*resurrection*'
+      - 'scripts/moonkarp*'
+      - 'resurrection/**'
+      - 'tests/test_moonkarp*.py'
+      - '.github/workflows/resurrection-004.yml'
+permissions:
+  contents: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: TinyCC/tinycc
+          ref: 3d75aa81765c1231b00a54249e3febb3619f0fb0
+          path: tinycc
+          persist-credentials: false
+      - name: Acquire build tools and emulator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends qemu-system-x86 flex bison libelf-dev libssl-dev bc
+      - uses: actions/cache/restore@v4
+        id: foundation
+        with:
+          path: foundation
+          key: moonkarp-x86-24-${{ hashFiles('scripts/moonkarp-foundation.sh') }}
+      - uses: actions/checkout@v4
+        if: steps.foundation.outputs.cache-hit != 'true'
+        with:
+          repository: ifduyue/musl
+          ref: 0784374d561435f7c787a555aeab8ede699ed298
+          path: musl
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: steps.foundation.outputs.cache-hit != 'true'
+        with:
+          repository: gregkh/linux
+          ref: 013075f5de70b3c9e3d12bd3fd15e18faad91552
+          path: linux
+          persist-credentials: false
+      - name: Compile musl and Linux from local sources
+        if: steps.foundation.outputs.cache-hit != 'true'
+        run: JOBS=$(nproc) sh scripts/moonkarp-foundation.sh linux musl foundation
+      - uses: actions/cache/save@v4
+        if: steps.foundation.outputs.cache-hit != 'true'
+        with:
+          path: foundation
+          key: ${{ steps.foundation.outputs.cache-primary-key }}
+      - name: Prepare TinyCC and generate seed
+        run: |
+          (cd foundation && sha256sum -c SHA256SUMS)
+          sh scripts/resurrection-seed.sh tinycc foundation/vmlinuz seed foundation/usr
+      - name: Check all 729 evidence states and compile all 35 recipes
+        run: STATIC_SEED=seed python3 tests/test_moonkarp.py -v
+      - name: Exercise the offline planner in Chrome and build the exported plan
+        run: python3 tests/test_moonkarp_ui.py seed
+      - name: Boot two hardware profiles and both guest-made generations
+        run: python3 scripts/moonkarp.py seed proof
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/GHoT
+          ref: 5f0414912ed46db2287c5f211a36c9702d743427
+          path: bodies
+          sparse-checkout: ghot
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/static-briars
+          ref: 72ca3ca3ea84c25fc42aa386745f0f6c8188664b
+          path: witness
+          sparse-checkout: STATIC/field
+          persist-credentials: false
+      - name: Replay GHoT offers and validate runtime records in Static Briars
+        run: PYTHONPATH=bodies/ghot:witness/STATIC/field python3 scripts/moonkarp-field.py proof
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/reLATTE
+          ref: f7b51ec13ab084aa3c4d3880758f5f0f0562c5c8
+          path: roads
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/reLATTE
+          ref: a63c6be77e0de090dec0a648dee7c99a07f6c0f8
+          path: door
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Stage the reLATTE canonicalizer and replay a file crossing
+        run: |
+          (cd roads && npm install --ignore-scripts --no-audit --no-fund --omit=dev --package-lock=false json-canonicalize@3.0.1)
+          node scripts/moonkarp-courier.mjs proof roads door
+      - name: Recover a signed recipe in a new process and reproduce the actual grandchild
+        run: |
+          node scripts/moonkarp-receive.mjs roads proof/courier.json proof/recovered.json
+          python3 scripts/moonkarp-replay.py seed proof/recovered.json replay.cpio
+          cmp proof/fork.cpio replay.cpio
+          python3 - <<'PYTEST'
+          from pathlib import Path
+          import json,subprocess
+          packets=json.loads(Path('proof/courier.json').read_bytes())
+          packets['packets'].pop()
+          Path('incomplete.json').write_text(json.dumps(packets))
+          receipt=json.loads(Path('proof/recovered.json').read_bytes())
+          receipt['lineage'][-1]='mix-t'
+          Path('changed.json').write_text(json.dumps(receipt))
+          for cmd in [['node','scripts/moonkarp-receive.mjs','roads','incomplete.json'],
+                      ['python3','scripts/moonkarp-replay.py','seed','changed.json']]:
+              result=subprocess.run(cmd+['unexpected'],capture_output=True)
+              assert result.returncode and not Path('unexpected').exists()
+          PYTEST
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: moonkarp-proof
+          path: |
+            foundation/kernel.config
+            foundation/SHA256SUMS
+            foundation/sources
+            seed/origin.json
+            proof/*.log
+            proof/*.json
+            proof/*.jsonl
