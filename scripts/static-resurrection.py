@@ -9,6 +9,7 @@ import platform
 import shutil
 import subprocess as sp
 import tempfile
+import sys
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,10 +41,16 @@ def compile_c(w, cc, source, output):
             source,'support.c','args.c','lib/libc.so.6','crtn.o'],cwd=w,check=True)
 
 
-def prepare(tc, dest, kernel=None):
+def prepare(tc, dest, kernel=None, checkout=None):
     """Prepare once on x86-64 Debian/Ubuntu. Upstream inputs are local files."""
     require(platform.system()=='Linux' and platform.machine()=='x86_64','Linux x86-64 required')
     tc=tc.resolve(strict=True)
+    revision=None
+    checkout=checkout or tc
+    if (checkout/'.git').exists():
+        revision=sp.check_output(['git','rev-parse','HEAD'],cwd=checkout,text=True).strip()
+        require(revision==TCC,'unexpected TinyCC checkout')
+        sp.run(['git','diff','--quiet','HEAD','--'],cwd=checkout,check=True)
     dest.mkdir()
     (dest/'lib').mkdir()
     (dest/'lib64').mkdir()
@@ -61,7 +68,7 @@ def prepare(tc, dest, kernel=None):
         shutil.copyfile(kernel,dest/'vmlinuz')
     files=INPUTS+(['vmlinuz'] if kernel else [])
     write(dest/'origin.json',{'schema':'static-os.resurrection/3','tcc_reference':TCC,
-          'stage0_sha256':sha(tc/'tcc'),'files':{name:sha(dest/name) for name in files}})
+          'checkout_commit':revision,'stage0_sha256':sha(tc/'tcc'),'files':{name:sha(dest/name) for name in files}})
     print('Seed manifest SHA-256',sha(dest/'origin.json'))
 
 
@@ -82,6 +89,8 @@ def verify(seed):
 def image(seed, profile, output):
     """Recompile the compiler, PID 1 and profile from a sealed, prepared seed."""
     require(profile in PROFILES,'invalid profile')
+    if output.exists() or output.is_symlink():
+        raise FileExistsError(output)
     verify(seed)
     with tempfile.TemporaryDirectory() as tmp:
         w=Path(tmp)
@@ -94,6 +103,32 @@ def image(seed, profile, output):
         with output.open('xb') as out:
             out.write((w/'next.cpio').read_bytes())
     print(profile,sha(output),output,flush=True)
+
+
+def realize(seed, plan, dest, fence=None):
+    """Accept a data-only CarpCrater plan. A build never starts a VM implicitly."""
+    sys.path.insert(0,str(ROOT/'carpcrater/vendor'))
+    from loadout.bind import evaluate_binding, validate_execution_attempt
+    require(type(plan) is dict and set(plan)=={'schema','architecture','purpose','memory_mib'}
+            and plan['schema']=='static-os.plan/3','unknown plan')
+    require(plan['architecture']=='x86_64','unsupported target architecture')
+    require(plan['purpose'] in PROFILES,'unsupported purpose')
+    ram=plan['memory_mib']
+    require(type(ram) is int and ram in (512,768),'select 512 or 768 MiB for a tested profile')
+    parameters={'plan':plan,'seed':sha(seed/'origin.json'),'output':str(dest.absolute())}
+    effects=['LOCAL_READ','LOCAL_COMPUTE','COMPILE_SEED','CREATE_LOCAL_ARTIFACT']
+    gate=evaluate_binding({'capability':'static-os.resurrection','parameters':parameters,
+                           'reachable_effects':effects},effects if fence is None else fence)
+    require(validate_execution_attempt(gate,parameters)['disposition']=='BIND','LOADOUT refused build')
+    manifest=verify(seed)
+    dest.mkdir()
+    output=dest/'root.cpio'
+    image(seed,plan['purpose'],output)
+    receipt={'schema':'static-os.build/3','plan':plan,'gate':gate,'seed':parameters['seed'],
+             'initramfs_sha256':sha(output),'kernel_sha256':manifest['files'].get('vmlinuz'),
+             'boot':'not attempted'}
+    write(dest/'build.json',receipt)
+    return receipt
 
 
 def qemu(kernel, root, ram):
@@ -133,6 +168,7 @@ def boot(kernel, root, current, child, dest, ram):
 
 
 def prove(seed,dest,ram):
+    require(',' not in str(dest),'choose a proof path without a comma')
     require('vmlinuz' in verify(seed)['files'],'a Linux kernel is required for boot')
     dest.mkdir()
     kernel=seed/'vmlinuz'
@@ -162,25 +198,42 @@ def main():
     p.add_argument('tcc',type=Path)
     p.add_argument('seed',type=Path)
     p.add_argument('--kernel',type=Path)
+    p.add_argument('--source-checkout',type=Path,help='Record the origin used by the seed helper')
     p=sub.add_parser('build')
     p.add_argument('seed',type=Path)
     p.add_argument('profile',choices=PROFILES)
+    p.add_argument('output',type=Path)
+    p=sub.add_parser('realize')
+    p.add_argument('seed',type=Path)
+    p.add_argument('plan',type=Path)
     p.add_argument('output',type=Path)
     for op in ('prove','run'):
         p=sub.add_parser(op)
         p.add_argument('seed',type=Path)
         p.add_argument('path',type=Path)
         p.add_argument('--ram',type=int,default=512)
+        if op=='run':
+            p.add_argument('--export',type=Path,help='Fresh file for one :export command')
     a=cli.parse_args()
     if a.action=='prepare':
-        prepare(a.tcc,a.seed,a.kernel)
+        prepare(a.tcc,a.seed,a.kernel,a.source_checkout)
     elif a.action=='build':
         image(a.seed,a.profile,a.output)
+    elif a.action=='realize':
+        with a.plan.open('rb') as f:
+            raw=f.read(4097)
+        require(len(raw)<=4096,'oversized plan')
+        result=realize(a.seed,json.loads(raw),a.output)
+        print(json.dumps(result,indent=2))
     elif a.action=='prove':
         prove(a.seed,a.path,a.ram)
     else:
-        verify(a.seed)
-        sp.run(qemu(a.seed/'vmlinuz',a.path,a.ram)+['-serial','stdio','-serial','null',
+        require('vmlinuz' in verify(a.seed)['files'],'missing kernel')
+        output=a.export or a.path.with_name(a.path.name+'.descendant')
+        require(',' not in str(output),'choose a serial capture path without a comma')
+        output.touch(exist_ok=False)
+        print('One :export per session. Serial output file',output,flush=True)
+        sp.run(qemu(a.seed/'vmlinuz',a.path,a.ram)+['-serial','stdio','-serial','file:'+str(output),
                 '-append','console=ttyS0,115200 quiet rdinit=/init'],check=True)
 
 

@@ -3,7 +3,11 @@ on:
   pull_request:
     paths:
       - 'scripts/static-resurrection.py'
+      - 'scripts/resurrection-seed.sh'
       - 'resurrection/**'
+      - 'carpcrater/forge.js'
+      - 'carpcrater/line_tool.py'
+      - 'carpcrater/test_forge.cjs'
       - 'tests/test_resurrection.py'
       - '.github/workflows/resurrection-003.yml'
 permissions:
@@ -33,11 +37,13 @@ jobs:
           chmod +r stock/boot/vmlinuz-*
       - name: Build TinyCC stage zero and seal the local inputs
         run: |
-          (cd tinycc && sh configure --prefix=/usr --config-bcheck=no --config-backtrace=no && make -j2 tcc)
-          python3 scripts/static-resurrection.py prepare tinycc seed --kernel stock/boot/vmlinuz-*
+          sh scripts/resurrection-seed.sh tinycc stock/boot/vmlinuz-* seed
+      - name: Replay the portable workshop plan and test the seed
+        run: STATIC_SEED=seed python3 tests/test_resurrection.py -v
       - name: Boot two generations with no network or guest disk
         run: |
           python3 scripts/static-resurrection.py prove seed proof --ram 768
+          python3 scripts/static-resurrection.py prove seed lean --ram 512
       - name: Retain receipts and serial traces
         if: always()
         uses: actions/upload-artifact@v4
@@ -47,3 +53,5 @@ jobs:
             seed/origin.json
             proof/*.log
             proof/verified.json
+            lean/*.log
+            lean/verified.json

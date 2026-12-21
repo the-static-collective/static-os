@@ -12,6 +12,13 @@ SMOKE = """
     if(!button || button.disabled) throw Error(action);
     button.click();
   }
+  click('os');
+  if(document.querySelector('[data-act="plan"]').disabled) throw Error('plan');
+  const arch=document.getElementById('arch');
+  arch.value='arm64';
+  arch.dispatchEvent(new Event('change',{bubbles:true}));
+  if(!document.querySelector('[data-act="plan"]').disabled) throw Error('unsupported target');
+  click('tools');
   click('learn');
   click('keep');
   click('chain');

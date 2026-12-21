@@ -173,14 +173,14 @@ int main(int argc,char **argv) {
     puts("Paste an audio path (humkin) or name|name|other (library).");
     puts(":test   :build humkin   :build library   :export (second serial port)");
     char line[2048];
-    int ready=0;
+    int ready=0, exported=0;
     while (1) {
         printf("%s> ",current);
         if (!fgets(line,sizeof(line),stdin)) { clearerr(stdin); sleep(1); continue; }
         line[strcspn(line,"\r\n")]=0;
         if (!strcmp(line,":test")) check_tool("./tool",NULL);
         else if (!strncmp(line,":build ",7) && known(line+7)) { build(line+7); ready=1; }
-        else if (!strcmp(line,":export") && ready) { emit(); ready=0; }
+        else if (!strcmp(line,":export") && ready && !exported) { emit(); exported=1; }
         else if (*line==':') puts("Check command or build before export.");
         else check_tool("./tool",line);
     }

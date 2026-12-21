@@ -19,6 +19,8 @@ function run(html, test) {
 const html = fs.readFileSync(path.join(__dirname,'CarpCrater-002.html'),'utf8');
 const learned=run(html,`
   assert.equal(shelf.length,0);
+  assert.throws(()=>osPlan('arm64','humkin',768));
+  assert.throws(()=>osPlan('x86_64','humkin',128));
   lesson={name:'Order',tests:[['b\\na','a\\nb'],['z\\nx','x\\nz']]};
   toolAction('learn');
   assert.equal(results.winners.length,2);
@@ -47,6 +49,7 @@ const replay=run(learned.child,`
   assert(results.winners[0].path.some(o=>o.kept));
   assert.equal(applySteps('demo/Track 03.ogg\\nart.png',candidate.steps),'track_03');
   globalThis.recipe=JSON.stringify(candidate);
+  globalThis.plan=JSON.stringify(osPlan('x86_64','library',512));
   globalThis.generated=toolPython(candidate);
   assert.throws(()=>checked({...candidate,steps:['exec']}));
   assert.throws(()=>checked({...candidate,tests:[['x','x'],['x','y']]}));
@@ -61,7 +64,7 @@ const replay=run(learned.child,`
 `);
 run(replay.child,'assert.equal(shelf.length,2); assert.equal(learn(shelf[1].tests,shelf).winners[0].path.length,1)');
 if(process.argv[2]){
-  for(const [name,content] of [['recipe.json',replay.recipe],['generated.py',replay.generated],['vectors.json',JSON.stringify(replay.vectors)]])
+  for(const [name,content] of [['static-os.json',replay.plan],['recipe.json',replay.recipe],['generated.py',replay.generated],['vectors.json',JSON.stringify(replay.vectors)]])
     fs.writeFileSync(path.join(process.argv[2],name),content,{flag:'wx'});
 }
 console.log('PASS · search, mismatch, saved shelf, reuse and second generation');

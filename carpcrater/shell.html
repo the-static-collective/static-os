@@ -11,7 +11,7 @@
 </style></head><body>
 <header><div class="brand"><svg width="44" height="40" viewBox="0 0 48 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#f4a065"/><ellipse cx="22" cy="22" rx="22" ry="12" fill="none" stroke="#153c39" stroke-width="1.6" transform="rotate(-32 22 22)"/><path fill="#153c39" d="M5 24Q17 7 34 21L43 13L41 23L45 30L34 25Q19 38 5 24Z"/><circle cx="13" cy="22" r="2" fill="#fff"/></svg>CarpCrater <small>002</small></div><span class="tag">Offline workshop</span></header>
 <main>
-<div class="between"><nav><button data-act="tools" class="on">Tools</button><button data-act="run">Reason</button><button data-act="edit">Design</button><button data-act="build">Build &amp; save</button></nav>
+<div class="between"><nav><button data-act="tools" class="on">Tools</button><button data-act="run">Reason</button><button data-act="edit">Design</button><button data-act="build">Build &amp; save</button><button data-act="os">Static OS</button></nav>
 <div class="toolbar"><button data-act="open">Open case</button><button data-act="examples">New case</button></div></div>
 <div id="notice" role="status" hidden></div><div id="view"></div>
 <input id="recipe-file" type="file" accept=".json,application/json" hidden>
@@ -101,7 +101,7 @@ function edit(){
 function build(){return intro(c)+'<section class="box"><h2>Make a tool from this case</h2><p class="note">Both tools include the question, goal, context, checks, explanations and plans. They start with empty evidence. The receipt keeps your current answers. Each download stands alone.</p><div class="list"><h3>Browser workshop</h3><p class="note">A working copy with this case and an empty tool shelf. Select Reason to open the case. It can design and build more tools, even without an internet connection.</p>'+button('html','Build HTML','primary')+'</div><div class="list"><h3>Python decision tool</h3><p class="note">One Python 3.10+ script with the case and original planner inside. No packages to install. It prints a JSON result and accepts saved cases or receipts on standard input.</p>'+button('py','Build Python','primary')+'<p class="note"><code>python carp-case.py<br>python carp-case.py - &lt; carp-receipt.json</code><br>Use Command Prompt on Windows for the second command.</p></div><div class="list"><h3>Evidence and replay</h3><p class="note">Open either JSON file here to resume. Results are recalculated from the case each time. Files contain your text in plain form.</p><div class="row">'+button('receipt','Save receipt','primary')+button('case','Save MOTIF case')+'</div></div></section>'}
 function examples(){return '<section class="box"><h2>Start a case</h2><p class="note">These are editable examples. Predictions are assumptions you can replace.</p>'+samples.map((s,i)=>'<div class="list"><h3>'+esc(s.question)+'</h3><p class="note">'+esc(s.goal)+'</p>'+button('sample',i===2?'Design your own':'Open example','primary','data-i="'+i+'"')+'</div>').join('')+'</section>'}
 @FORGE@
-function show(m,top=true){mode=m;notice();$('view').innerHTML=({tools:shelfPage,run,edit,observe,build,examples})[m]();document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.act===m));if(top)scrollTo(0,0)}
+function show(m,top=true){mode=m;notice();$('view').innerHTML=({os:osPage,tools:shelfPage,run,edit,observe,build,examples})[m]();document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.act===m));if(m==='os')refreshPlan();if(top)scrollTo(0,0)}
 function save(name,body,mime){
  const url=URL.createObjectURL(new Blob([body],{type:mime})),a=document.createElement('a');a.download=name;a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);notice('Download requested · '+name)
 }
@@ -128,11 +128,13 @@ $('view').addEventListener('input',e=>{
  if(group==='tests'&&key==='label')document.querySelectorAll('[data-test="'+i+'"]').forEach(n=>n.textContent=v)
 });
 $('upload').onchange=async e=>{let f=e.target.files[0];if(!f)return;e.target.value='';try{if(f.size>1000000)throw Error('Choose a JSON file under 1 MB.');let o=JSON.parse(await f.text()),x=validate(o.case??o);if(!allowReplace())return;c=x;dirty=true;show('run');notice('Case loaded. Recomputed from the supplied observations.')}catch(err){notice('Could not open file. '+err.message)}};
+$('view').addEventListener('change',()=>{if(mode==='os')refreshPlan()});
 document.addEventListener('click',e=>{
  const b=e.target.closest('button[data-act]');if(!b)return;let a=b.dataset.act,i=Number(b.dataset.i);
  try{
- if(mode==='edit'&&['run','build','examples','open','tools'].includes(a)&&!confirm('Leave without applying these edits?'))return;
- if(['tools','run','observe','build','examples','cancel'].includes(a))return show(a==='cancel'?'run':a);
+ if(mode==='edit'&&['run','build','examples','open','tools','os'].includes(a)&&!confirm('Leave without applying these edits?'))return;
+ if(['os','tools','run','observe','build','examples','cancel'].includes(a))return show(a==='cancel'?'run':a);
+ if(a==='plan')return save('static-os.json',JSON.stringify(osPlan($('arch').value,$('purpose').value,Number($('ram').value)),null,2),'application/json');
  if(a==='open')return $('upload').click();
  if(a==='sample'){if(!allowReplace())return;if(i===2)return startEdit(samples[i]);c=clone(samples[i]);dirty=false;return show('run')}
  if(a==='edit'){if(mode!=='edit')startEdit();return}
