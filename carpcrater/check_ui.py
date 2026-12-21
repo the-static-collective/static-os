@@ -27,6 +27,18 @@ SMOKE = """
   field.value='album/Moon Tune.flac';
   field.dispatchEvent(new Event('input',{bubbles:true}));
   if(document.querySelector('#trial-out').value!=='moon_tune') throw Error('output');
+  const expected=document.querySelector('#trial-expected');
+  expected.closest('details').open=true;
+  expected.value='moon_tune';
+  expected.dispatchEvent(new Event('input',{bubbles:true}));
+  click('pinCheck');
+  if(!document.querySelector('#checks').innerText.includes('Trial 1: Pass')) throw Error('check pass');
+  const wrong=document.querySelector('#trial-expected');
+  wrong.value='not the title';
+  wrong.dispatchEvent(new Event('input',{bubbles:true}));
+  click('pinCheck');
+  if(!document.querySelector('[data-act="keep"]').disabled) throw Error('mismatch gate');
+  document.querySelector('[data-act="dropCheck"][data-i="1"]').click();
   click('keep');
   if(document.querySelectorAll('[data-act="reuse"]').length!==2) throw Error('shelf');
   click('run');

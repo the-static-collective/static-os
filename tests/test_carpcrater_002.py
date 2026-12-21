@@ -59,6 +59,23 @@ class WorkshopTests(unittest.TestCase):
         self.assertEqual(result['commit'],build.ark.inventory(self.output)['sources'][0]['commit'])
         self.assertEqual(self.run_app(self.output/result['artifact']), b"Moon Tune")
 
+    def test_regression_checks_refuse_a_route_that_passes_both_examples(self):
+        fixtures = build.LAB/'fixtures'
+        recipe = build.read_json(fixtures/'order-recipe.json')
+        checks = build.read_json(fixtures/'order-checks.json')
+        tempting = dict(recipe, steps=['reverse'])
+        build.validate(tempting)  # Two descending pairs cannot distinguish sort from reverse.
+        with self.assertRaisesRegex(ValueError, 'Three paths out of order'):
+            build.materialize(tempting, self.output, checks=checks)
+        self.assertFalse(self.output.exists())
+        with self.assertRaisesRegex(ValueError, 'distinct'):
+            build.materialize(recipe, self.output, checks=dict(checks, cases=checks['cases']*2))
+        self.assertFalse(self.output.exists())
+        result = build.materialize(recipe, self.output, checks=checks)
+        self.assertEqual(result['tests_passed'], 2)
+        self.assertEqual(result['regression_checks_passed'], ['Three paths out of order'])
+        self.assertEqual(result, json.loads((self.output/'verified.json').read_bytes()))
+
     @staticmethod
     def run_app(app):
         return sp.check_output([sys.executable, '-I', '-S', str(app)],

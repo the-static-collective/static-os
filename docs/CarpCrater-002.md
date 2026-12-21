@@ -55,3 +55,15 @@ The browser builder extends CarpCrater 001. Local project snapshots preserve dis
 - [Living Ark workshop](../living-ark/ark_workshop.py) supplies project creation, preparation and zipapp packaging directly from the checkout. The original Ark release is unchanged.
 
 These snapshots are pinned for offline use. The integration is a source-tree tool. It does not change an installed system, boot image or existing archive.
+
+## Keep the example that catches the wrong answer
+
+Two teaching examples can fit more than one route. In **Try it**, open **Pin a regression check**, enter what the *new input* should produce, and pin it. A mismatch shows expected and actual output and blocks keeping or exporting that route. Try another route without changing the check. Save the checks to replay them next time; the checks are separate from recipes and aren't stored in the shelf, Python export, or saved workshop.
+
+For a concrete case, sorting and reversing both turn `b / a` into `a / b` and `z / x` into `x / z`. The checked-in example uses three filenames in a different order to catch the reverse route. The browser and Ark tests use the same independently written check file:
+
+```sh
+python scripts/static-carpcrater.py carpcrater/fixtures/order-recipe.json sort-inventory --checks carpcrater/fixtures/order-checks.json
+```
+
+A failed check stops the build before it creates the output folder. A passing build also replays the checks through the packaged app and names them in `verified.json`. Passing these examples is evidence for those inputs, not a guarantee for all inputs. No network connection is needed. Check files contain the input and expected output in plain text.

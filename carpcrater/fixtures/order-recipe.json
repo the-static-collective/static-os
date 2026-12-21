@@ -1,0 +1,6 @@
+{
+  "schema": "carpcrater.tool/v2",
+  "name": "Sort inventory",
+  "steps": ["sort"],
+  "tests": [["b\na", "a\nb"], ["z\nx", "x\nz"]]
+}

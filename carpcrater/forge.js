@@ -114,8 +114,61 @@ function distinction(){
     '<div class="row">'+button('acceptProbe','Yes','primary')+button('rejectProbe','No')+'</div></section>';
 }
 
+const checksSchema='carpcrater.checks/v1';
+const checkText=(s, limit)=>typeof s==='string'&&!/[\uD800-\uDFFF]/u.test(s)&&bytes(s)<=limit;
+let pinned=[], expectedDraft='';
+function checkedSuite(suite) {
+  if(!suite||Object.keys(suite).sort().join()!=='cases,schema'||suite.schema!==checksSchema||
+     !Array.isArray(suite.cases)||suite.cases.length<1||suite.cases.length>8)
+    throw Error('Open a CarpCrater file with one to eight regression checks.');
+  const labels=new Set();
+  for(const c of suite.cases){
+    if(!c||Object.keys(c).sort().join()!=='expected,input,label'||
+       !checkText(c.label,128)||!c.label.trim()||!checkText(c.input,2048)||!checkText(c.expected,2048))
+      throw Error('Use named checks with up to 2 KiB per text box.');
+    if(labels.has(c.label))throw Error('Use distinct check names.');
+    labels.add(c.label);
+  }
+  return suite.cases;
+}
+function replay(tool,cases) {
+  return cases.map(c=>{
+    const actual=applySteps(c.input,tool.steps);
+    return {...c,actual,passed:actual===c.expected};
+  });
+}
+function checksPanel() {
+  const rows=replay(candidate,pinned);
+  return '<details id="checks"'+(rows.length?' open':'')+'><summary>Pin a regression check</summary>'+
+    '<p class="note">Use the new input above. Enter what should come out, even if the current route gets it wrong. Pinned checks never teach the search. Save them separately to test a future recipe.</p>'+
+    '<label>Expected trial result<textarea id="trial-expected" spellcheck="false">\n'+esc(expectedDraft)+'</textarea></label>'+
+    '<div class="row">'+button('pinCheck','Pin this check','',rows.length===8?'disabled':'')+
+    button('openChecks','Open checks')+button('saveChecks','Save checks','',rows.length?'':'disabled')+'</div>'+
+    rows.map((c,i)=>'<div class="list"><strong>'+esc(c.label)+': '+(c.passed?'Pass':'Mismatch')+'</strong>'+
+      '<label>Input<textarea readonly>\n'+esc(c.input)+'</textarea></label>'+
+      (c.passed?'':'<label>Expected<textarea readonly>\n'+esc(c.expected)+'</textarea></label>'+
+        '<label>Actual<textarea readonly>\n'+esc(c.actual)+'</textarea></label>')+
+      button('dropCheck','Remove check','','data-i="'+i+'"')+'</div>').join('')+
+    '</details>';
+}
+function pinCheck() {
+  if(!expectedDraft && !confirm('Should this input produce no text at all?'))return false;
+  let n=1;
+  while(pinned.some(c=>c.label==='Trial '+n))n++;
+  pinned=checkedSuite({schema:checksSchema,cases:pinned.concat([{label:'Trial '+n,input:trial,expected:expectedDraft}])});
+  expectedDraft='';
+  return true;
+}
+function resetChecks(){pinned=[];expectedDraft='';}
+function refreshChecks(){
+  show('tools',false);
+  $('checks').open=true;
+  $('checks').querySelector('summary').focus();
+}
+
 function shelfPage(){
   const out=candidate?applySteps(trial,candidate.steps):'';
+  const blocked=candidate&&replay(candidate,pinned).some(c=>!c.passed);
   const field=(i,j,title)=>'<label>'+title+'<textarea data-example="'+i+j+'" spellcheck="false">'+esc(lesson.tests[i][j])+'</textarea></label>';
   return '<div id="intro">'+tag('Living Ark  /  Tool workshop')+
     '<h1>Teach a tool by example</h1><p>Show one change and give a second example to test it. Start with the Humkin playlist or use your own text.</p></div>'+
@@ -133,23 +186,25 @@ function shelfPage(){
       '</select></label>':'<p class="note">The shelf and built-in steps could not do this within budget. Check whitespace, simplify the task, or teach one part first.</p>')+'</section>':'')+
     (results?distinction():'')+
     (candidate?'<section class="box" id="trial">'+tag('03 / Try it')+'<h2>'+esc(candidate.name)+'</h2><p class="note">'+esc(route(candidate.steps))+'</p>'+
-    '<label>New input<textarea id="trial-text">'+esc(trial)+'</textarea></label><label>Live result<textarea id="trial-out" readonly>'+esc(out)+'</textarea></label>'+
-    '<div class="row">'+button('keep','Keep on shelf','primary',shelf.some(t=>t.name===candidate.name)?'disabled':'')+button('saveText','Save result')+'</div>'+
-    '<div class="row" style="margin-top:10px">'+button('toolpy','Python tool')+button('tooljson','Ark recipe')+'</div>'+
-    '<p class="note">The recipe and Python file include both examples. The trial input stays here. Run the Python tool with --test or pipe in UTF-8 text.</p></section>':'')+'</div>'+
+    '<label>New input<textarea id="trial-text">\n'+esc(trial)+'</textarea></label><label>Live result<textarea id="trial-out" readonly>\n'+esc(out)+'</textarea></label>'+
+    checksPanel()+
+    (blocked?'<p class="note" role="status">A pinned check disagrees. Choose another route or review the check before keeping or exporting this recipe.</p>':'')+
+    '<div class="row">'+button('keep','Keep on shelf','primary',blocked||shelf.some(t=>t.name===candidate.name)?'disabled':'')+button('saveText','Save result')+'</div>'+
+    '<div class="row" style="margin-top:10px">'+button('toolpy','Python tool','',blocked?'disabled':'')+button('tooljson','Ark recipe','',blocked?'disabled':'')+'</div>'+
+    '<p class="note">The recipe and Python file include both teaching examples. Pinned trials go only in the separate checks file. Run the Python tool with --test or pipe in UTF-8 text.</p></section>':'')+'</div>'+
     '<div><section class="box"><div class="between">'+tag('Tool shelf')+'<strong>'+shelf.length+' / 8</strong></div>'+
     (shelf.length?shelf.map((t,i)=>'<div class="list"><h3>'+esc(t.name)+'</h3><p class="note">'+esc(route(t.steps))+'</p><div class="row">'+button('reuse','Use','primary','data-i="'+i+'"')+
     button('drop','Remove','danger','data-i="'+i+'"')+'</div></div>').join(''):'<p class="note">No tools kept yet. Keep a route to make it available in the next search.</p>')+
     '<p class="note">Save a workshop to carry your tools into another session. It includes the examples and starts with the default diagnostic case. You can also open a saved Ark recipe.</p><div class="row">'+button('carry','Save workshop','primary')+button('importTool','Open recipe')+'</div></section>'+
     '<section class="box">'+tag('Available steps')+'<p class="note">'+Object.values(opNames).join(' · ')+'</p><p class="note">Case changes use A–Z. Sort uses UTF-16 order. Audio recognizes MP3, WAV, FLAC, OGG, M4A, Opus and AAC. File names are text only. No files are renamed.</p>'+
-    '<details><summary>Build through Static OS</summary><p class="note">Download an Ark recipe. In the Static OS checkout run this command with the recipe path and a new folder.</p><code>python scripts/static-carpcrater.py carp-tool.json MyTool</code><p class="note">The builder creates a local Git project and replays both examples through the packaged app. Look for verified.json.</p></details></section></div></div>';
+    '<details><summary>Build through Static OS</summary><p class="note">Download an Ark recipe. In the Static OS checkout run this command with the recipe path and a new folder.</p><code>python scripts/static-carpcrater.py carp-tool.json MyTool</code><p class="note">Add <code>--checks carp-checks.json</code> to replay pinned checks as well as both examples. Look for verified.json.</p></details></section></div></div>';
 }
 function choose(index) {
   results.selected=index;
   candidate=checked({schema:'carpcrater.tool/v2',name:lesson.name.trim(),steps:results.winners[index].steps,tests:clone(lesson.tests)});
 }
 function showTool(tool) {
-  candidate=checked(tool); results=null;
+  candidate=checked(tool); results=null;resetChecks();
   lesson={name:tool.name,tests:clone(tool.tests)};
   show('tools');$('trial').scrollIntoView({block:'start'});
 }
@@ -170,8 +225,14 @@ function toolAction(a,i) {
       name:'Playlist keys',
       tests:[['bus/Radio Song.WAV\ncover.png\nLive/Night Owl.mp3','radio_song\nnight_owl'],
              ['tapes/Final Mix.ogg\nreadme.txt\nALT/Garden Hymn.FLAC','final_mix\ngarden_hymn']]};
-    candidate=results=null;show('tools');
-  }else if(a==='reuse')showTool(shelf[i]);
+    candidate=results=null;resetChecks();show('tools');
+  }else if(a==='pinCheck'){
+    if(pinCheck())refreshChecks();
+  }else if(a==='dropCheck'){
+    pinned=pinned.filter((_,index)=>index!==i);refreshChecks();
+  }else if(a==='openChecks') $('checks-file').click();
+  else if(a==='saveChecks') save('carp-checks.json',JSON.stringify({schema:checksSchema,cases:pinned},null,2),'application/json');
+  else if(a==='reuse')showTool(shelf[i]);
   else if(a==='keep'){
     shelf=checkShelf(shelf.concat([clone(checked(candidate))]));
     results=null;show('tools');notice('Kept for this session. Save workshop to carry it forward.');
@@ -184,6 +245,7 @@ function toolAction(a,i) {
   else if(a==='saveText') save('result.txt',applySteps(trial,candidate.steps),'text/plain');
 }
 function toolInput(el){
+  if(el.id==='trial-expected'){expectedDraft=el.value;return;}
   if(el.id==='trial-text'){
     try { $('trial-out').value=applySteps(el.value,candidate.steps);trial=el.value;notice() }
     catch(err){el.value=trial;notice(err.message)}
@@ -194,7 +256,7 @@ function toolInput(el){
     lesson.tests[i][j]=el.value;
   }else if(el.id==='tool-name')lesson.name=el.value;
   else return;
-  results=candidate=null;
+  results=candidate=null;resetChecks();
   $('found')?.remove();$('trial')?.remove();
 }
 $('recipe-file').onchange=async e=>{
@@ -203,6 +265,17 @@ $('recipe-file').onchange=async e=>{
   try{
     if(file.size>100000)throw Error('Use a recipe up to 100 KB.');
     showTool(JSON.parse(await file.text()));
+  }catch(error){notice(error.message)}
+};
+$('checks-file').onchange=async e=>{
+  const file=e.target.files[0];e.target.value='';
+  if(!file)return;
+  const reviewedCandidate=candidate;
+  try{
+    if(file.size>100000)throw Error('Use a checks file up to 100 KB.');
+    const cases=checkedSuite(JSON.parse(await file.text()));
+    if(!candidate||candidate!==reviewedCandidate)throw Error('Choose a route again before opening checks.');
+    pinned=cases;expectedDraft='';refreshChecks();
   }catch(error){notice(error.message)}
 };
 $('view').addEventListener('change',e=>{
