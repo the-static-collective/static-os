@@ -1,0 +1,16 @@
+{
+  "schema": "static-os.weave-relatte-trial/v0",
+  "relatte_commit": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+  "projection_preserved": true,
+  "authored_roles_restored": [
+    "voice",
+    "place",
+    "invitation"
+  ],
+  "payload_sha256": "213baf578a61a980bb60d499f48b3af45b4931a4df8c833f41201d3869c0c4c8",
+  "received_byte_length": 687,
+  "disposition": "R3_HOLD",
+  "custody": "PAYLOAD_BYTES_VERIFIED",
+  "semantic_effect": "none",
+  "scope": "LOCAL_FILE_CARRIER_SEPARATE_PROCESSES_ONLY"
+}

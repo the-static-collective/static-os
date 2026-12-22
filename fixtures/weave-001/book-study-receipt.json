@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/munificent/craftinginterpreters/blob/master/book/representing-code.md",
+  "adaptation": "Use a plain projection plus bounded authored structure as the intermediate crossing record",
+  "decision": "SUPPORTED",
+  "execution_permitted": false,
+  "cartridge": {
+    "schema": "motif.book-cartridge.v0",
+    "book_id": "ad9c675b62825f334e6ea8ae7e2bd802a27eb31ae540de11a1dbce9b2aac0343",
+    "claims": [
+      {
+        "kind": "language",
+        "term": "Choose an intermediate representation that is easy to produce and consume",
+        "sign": "YES",
+        "source": {
+          "section": 0,
+          "passage": 0,
+          "digest": "ceeba0761ac0e451decc867c22b1838c8df596d0c1235089e205bf68b940791f"
+        }
+      }
+    ],
+    "stage": "REVIEWED_BY_READER_NOT_AUTHENTICATED",
+    "real_world_authority": false,
+    "execution_permitted": false,
+    "checksum_sha256": "3ae84292bdc8848656c8da02715cac09e1d146e4a35915eda26ee743f8949782"
+  }
+}

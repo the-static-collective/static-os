@@ -1,0 +1,41 @@
+name: Weave 001 — portable readings and reLATTE custody
+on:
+  pull_request:
+    paths:
+      - 'weave/**'
+      - 'scripts/static-weave*.py'
+      - 'fixtures/weave-001/**'
+      - 'tests/test_weave_001.py'
+      - 'docs/weave-001.md'
+      - '.github/workflows/weave-001.yml'
+permissions:
+  contents: read
+jobs:
+  weave:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Offline translation and Foundry smoke
+        run: |
+          python -m unittest discover -s tests -p test_weave_001.py -v
+          python weave/foundry.py fixtures/weave-001/handoff.spec.json "$RUNNER_TEMP/weave-handoff.py"
+          python -I "$RUNNER_TEMP/weave-handoff.py" fixtures/weave-001/holiday-hours.handoff
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/reLATTE
+          ref: d2f18b0a26d177c76ebfe45edcf93aa60c10fd49
+          path: reLATTE
+      - name: Prepare exact reLATTE checkout
+        working-directory: reLATTE
+        run: npm install --omit=dev --ignore-scripts --no-audit --no-fund
+      - name: Verify separate-process custody and reconstruct from retained bytes
+        run: |
+          python scripts/static-weave-relatte.py reLATTE > "$RUNNER_TEMP/weave-receipt.json"
+          cmp "$RUNNER_TEMP/weave-receipt.json" fixtures/weave-001/relatte-receipt.json

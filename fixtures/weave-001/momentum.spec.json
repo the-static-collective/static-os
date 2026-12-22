@@ -1,0 +1,11 @@
+{
+  "name": "meeting-momentum",
+  "start": "decision",
+  "separator": "=>",
+  "fields": [
+    {"key": "agreed", "label": "Decision", "count": "one"},
+    {"key": "next", "label": "Next action", "count": "one-or-more"},
+    {"key": "owner", "label": "Owner", "count": "optional"},
+    {"key": "due", "label": "Due", "count": "optional"}
+  ]
+}
