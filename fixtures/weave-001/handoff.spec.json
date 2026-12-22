@@ -1,0 +1,10 @@
+{
+  "name": "owner-handoff",
+  "start": "job",
+  "separator": ":",
+  "fields": [
+    {"key": "do", "label": "Steps", "count": "one-or-more"},
+    {"key": "check", "label": "How to tell it worked", "count": "one"},
+    {"key": "if-stuck", "label": "If stuck", "count": "optional"}
+  ]
+}

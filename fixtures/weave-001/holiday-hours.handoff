@@ -1,0 +1,5 @@
+job Change holiday hours
+do: Open the hours section and enter the confirmed dates.
+do: Preview before publishing.
+check: Open the public page on a phone and read back the holiday hours.
+if-stuck: Leave the current hours in place and ask the owner.
