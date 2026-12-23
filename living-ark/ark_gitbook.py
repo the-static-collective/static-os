@@ -126,7 +126,7 @@ def snapshot(root, org_id, space_id, token, transport=None):
             if page["type"] == "group":
                 continue
             pid = page["id"]
-            body = request("/spaces/" + space_id + "/content/page/" + pid, token, transport)
+            body = request("/spaces/" + space_id + "/revisions/" + rid + "/page/" + pid + "?format=markdown", token, transport)
             digest = store_json(stage / "documents" / (pid + ".json"), body)
             documents.append({"id": pid, "sha256": digest})
         store_json(stage / "manifest.json",
