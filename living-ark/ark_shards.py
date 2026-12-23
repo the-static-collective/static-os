@@ -39,14 +39,14 @@ def selected(source_id, spec):
 
 
 def key(provider, project):
-    return ('github:' if provider=='GitHub' else 'gitlab:') + (project.lower() if provider=='GitHub' else project)
+    return {'GitHub': 'github:', 'GitLab': 'gitlab:', 'GitBook': 'gitbook:'}[provider] + (project.lower() if provider=='GitHub' else project)
 
 
 def valid_source(source):
     if not isinstance(source, str) or ':' not in source: return False
     provider, project = source.split(':',1)
     import re
-    return provider in ('github','gitlab') and bool(re.fullmatch(r'[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+', project)) and all(p not in ('.','..') for p in project.split('/'))
+    return provider in ('github','gitlab','gitbook') and bool(re.fullmatch(r'[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+', project)) and all(p not in ('.','..') for p in project.split('/')) and (provider!='gitbook' or project.count('/')==1)
 
 
 def validate(data):
