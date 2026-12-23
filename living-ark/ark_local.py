@@ -59,6 +59,9 @@ class LocalFiles(Provider):
         if not path.is_dir() or path.is_symlink():
             raise RuntimeError('Configured source disappeared or became a symlink')
         path=path.resolve()
+        archive_root=Path(archive_root).resolve()
+        if archive_root==path or path in archive_root.parents:
+            raise RuntimeError('Archive must not be inside the source directory')
         if identifier(path)!=source.identifier:
             raise RuntimeError('Local source identity changed')
         destination=archive_root/'Local'/source.identifier.replace('/','_')
@@ -69,11 +72,13 @@ class LocalFiles(Provider):
         # checks each file again immediately before reading.
         for directory,dirs,files in os.walk(path,followlinks=False):
             dirs[:]=sorted(d for d in dirs if not (Path(directory)/d).is_symlink()
-                           and (Path(directory)/d).resolve()!=archive_root.resolve())
+                           and (Path(directory)/d).resolve()!=archive_root)
             for filename in sorted(files):
                 item=Path(directory)/filename
                 if item.is_symlink() or not item.is_file():
                     continue
+                if item.resolve().is_relative_to(archive_root):
+                    raise RuntimeError('Refusing to archive the archive itself')
                 rel=item.relative_to(path).as_posix()
                 if any(part in ('.','..') for part in Path(rel).parts):
                     raise RuntimeError('Unsafe path in local directory')
@@ -94,7 +99,11 @@ class LocalFiles(Provider):
                     target=objects/sha[:2]/sha
                     target.parent.mkdir(parents=True,exist_ok=True)
                     if target.exists():
-                        if digest(target.read_bytes())!=sha:
+                        existing=hashlib.sha256()
+                        with target.open('rb') as archived:
+                            for block in iter(lambda:archived.read(1024*1024),b''):
+                                existing.update(block)
+                        if existing.hexdigest()!=sha:
                             raise RuntimeError('Existing object failed SHA-256 verification')
                     else:
                         os.replace(tmp,target)
@@ -139,8 +148,8 @@ class LocalFiles(Provider):
 
     def restore(self,source,archive_root,destination,snapshot_id=None):
         out=Path(destination).expanduser().resolve()
-        if out.exists() and any(out.iterdir()):
-            raise RuntimeError('Restore destination must be empty')
+        if out.exists() and (not out.is_dir() or out.is_symlink() or any(out.iterdir())):
+            raise RuntimeError('Restore destination must be an empty directory')
         base=Path(archive_root)/'Local'/source.identifier.replace('/','_')
         if not snapshot_id:
             snapshot_id=json.loads((base/'latest.json').read_text())['snapshot_id']
@@ -152,6 +161,8 @@ class LocalFiles(Provider):
             if rel.is_absolute() or '..' in rel.parts:
                 raise RuntimeError('Unsafe restore path')
             target=out/rel
+            if target.resolve().is_relative_to(Path(archive_root).resolve()):
+                raise RuntimeError('Restore destination overlaps the archive')
             target.parent.mkdir(parents=True,exist_ok=True)
             src=base/'objects'/'sha256'/entry['sha256'][:2]/entry['sha256']
             with src.open('rb') as reader,target.open('xb') as writer:
