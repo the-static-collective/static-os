@@ -126,9 +126,12 @@ def snapshot(root, org_id, space_id, token, transport=None):
             if page["type"] == "group":
                 continue
             pid = page["id"]
-            body = request("/spaces/" + space_id + "/revisions/" + rid + "/page/" + pid + "?format=markdown", token, transport)
+            body = request("/spaces/" + space_id + "/content/page/" + pid, token, transport)
             digest = store_json(stage / "documents" / (pid + ".json"), body)
             documents.append({"id": pid, "sha256": digest})
+        latest = request("/spaces/" + space_id + "/content", token, transport)
+        if latest.get("id") != rid:
+            raise RuntimeError("GitBook revision changed during capture; snapshot not committed")
         store_json(stage / "manifest.json",
                    {"schema": "living-ark.gitbook.v1", "organization": org_id,
                     "space": space_id, "revision": rid, "complete": True,
