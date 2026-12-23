@@ -11,6 +11,7 @@ import subprocess as sp
 import sys
 import ark_shards as shards
 import ark_registry
+import ark_gitbook
 from contextlib import contextmanager
 from urllib.parse import urlsplit
 
@@ -259,7 +260,7 @@ def save_report(root, stamp, rows, discovery):
         for d in discovery:
             if d['status'] != 'OK': w.writerow([d['provider']+' discovery','FAILED',d['note']])
         for r in rows:
-            w.writerow([r['repository'] if r['provider']=='GitHub' else 'gitlab:'+r['repository'],r['status'],r.get('note','')])
+            w.writerow([r['repository'] if r['provider']=='GitHub' else r['provider'].lower()+':'+r['repository'],r['status'],r.get('note','')])
     os.replace(tmp, csv_path)
     report = root/f'living-ark-{stamp}.json'
     tmp = report.with_suffix('.tmp')
@@ -317,6 +318,29 @@ def backup(root, extra=(), slice_spec=None):
             rows.append(row); save_report(root, stamp, rows, discovery)
             shards.note_results(root,[row])
             print(row['status'], provider, repo, flush=True)
+        # GitBook is opt-in and independent of Git mirror discovery/fetching.
+        # No token means no GitBook request, and existing Git backups remain intact.
+        gitbook_token = os.environ.get('GITBOOK_TOKEN')
+        if gitbook_token:
+            try:
+                gb_sources = ark_gitbook.discover(gitbook_token)
+                discovery.append({'provider':'GitBook','status':'OK','spaces':len(gb_sources)})
+                shards.catalog(root,[shards.key('GitBook',org+'/'+space) for org,space in gb_sources])
+                for org,space in gb_sources:
+                    repo=org+'/'+space
+                    if not shards.selected(shards.key('GitBook',repo),spec): continue
+                    try:
+                        result=ark_gitbook.snapshot(root,org,space,gitbook_token)
+                    except (OSError,RuntimeError,ValueError) as e:
+                        result={'status':'FAILED','note':type(e).__name__+': '+str(e)}
+                    result.update(provider='GitBook',repository=repo)
+                    rows.append(result)
+                    shards.note_results(root,[result])
+                    save_report(root,stamp,rows,discovery)
+                    print(result['status'],'GitBook',repo,flush=True)
+            except Exception as e:
+                discovery.append({'provider':'GitBook','status':'FAILED','note':type(e).__name__+': '+str(e)})
+                save_report(root,stamp,rows,discovery)
         report=json.loads((root/f'living-ark-{stamp}.json').read_text(encoding='utf-8'))
         receipt_id=ark_registry.queue(root,report)
         print('Local receipt queued: '+receipt_id,flush=True)
@@ -324,7 +348,7 @@ def backup(root, extra=(), slice_spec=None):
             try: print('Shared receipts synced:',ark_registry.sync(root),flush=True)
             except (OSError,RuntimeError,ValueError,sp.TimeoutExpired) as e: print('Receipt sync deferred:',e,flush=True)
         print(f'Updated {sum(r["status"]=="OK" for r in rows)} of {len(sources)} repositories. Report: {root}/living-ark-{stamp}.csv', flush=True)
-        return 0 if planned_total and all(r['status']=='OK' for r in rows+discovery) else 1
+        return 0 if (planned_total or any(d.get('provider')=='GitBook' and d.get('status')=='OK' for d in discovery)) and all(r['status']=='OK' for r in rows+discovery) else 1
 
 
 def main():
