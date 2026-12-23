@@ -33,7 +33,7 @@ def _path(value: str) -> str:
 
 
 def validate_recipe(recipe: dict) -> dict:
-    if not isinstance(recipe, dict) or set(recipe) != {'schema', 'name', 'artifact', 'sources'} or recipe['schema'] != SCHEMA:
+    if not isinstance(recipe, dict) or not {'schema', 'name', 'artifact', 'sources'} <= set(recipe) or set(recipe) - {'schema', 'name', 'artifact', 'sources', 'inert_materials'} or recipe['schema'] != SCHEMA:
         raise ValueError('INVALID_RECIPE_SCHEMA')
     shop.safe_name(recipe['name'])
     if recipe['artifact'] not in ('source-zip', 'python-zipapp'):
@@ -65,6 +65,31 @@ def validate_recipe(recipe: dict) -> dict:
             count += 1
             if count > MAX_FILES:
                 raise ValueError('TOO_MANY_FILES')
+    materials = recipe.get('inert_materials', [])
+    if not isinstance(materials, list) or len(materials) > 8:
+        raise ValueError('INVALID_INERT_MATERIALS')
+    material_total = 0
+    for material in materials:
+        if not isinstance(material, dict) or set(material) != {'target', 'sha256', 'content'}:
+            raise ValueError('INVALID_INERT_MATERIAL')
+        target = _path(material['target'])
+        if (not target.startswith('evidence/') or not target.endswith('.json')
+                or target.casefold() in destinations):
+            raise ValueError('INERT_MATERIAL_PATH_INVALID')
+        data = material['content']
+        digest = material['sha256']
+        if not isinstance(data, str) or not isinstance(digest, str):
+            raise ValueError('INVALID_INERT_MATERIAL')
+        material_total += len(data.encode('utf-8'))
+        if material_total > 160000:
+            raise ValueError('INERT_MATERIAL_TOO_LARGE')
+        if hashlib.sha256(data.encode('utf-8')).hexdigest() != digest:
+            raise ValueError('INERT_MATERIAL_HASH_MISMATCH')
+        try:
+            json.loads(data)
+        except ValueError as exc:
+            raise ValueError('INERT_MATERIAL_NOT_JSON') from exc
+        destinations.add(target.casefold())
     if recipe['artifact'] == 'python-zipapp' and '__main__.py' not in exact_targets:
         raise ValueError('MISSING_EXPLICIT_ENTRYPOINT')
     return recipe
@@ -109,6 +134,8 @@ def reconstruct(root: Path, recipe: dict, mirrors: dict[str, Path]) -> dict:
             staged[target] = data
             selected.append({'source': src, 'target': target, 'sha256': digest})
         pins.append({'id': source['id'], 'commit': source['commit'], 'files': selected})
+    for material in recipe.get('inert_materials', []):
+        staged[material['target']] = material['content'].encode('utf-8')
     manifest = {'schema': 'living-ark.carpseed-reconstruction.manifest/v0',
                 'recipe': recipe, 'sources': pins, 'execution': 'not run',
                 'authority': 'NONE', 'dependency_installation': 'none'}
