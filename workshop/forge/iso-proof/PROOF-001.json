@@ -15,7 +15,23 @@
   "guest_rematerialized_iso": {
     "bytes": 154578944,
     "sha256": "0c34c1d1775f63ae3505498ab7e9127b1d78d157a58ce7ccfd99e229cfe2c90f",
-    "extracted_from_installed_virtual_disk": true
+    "extracted_from_installed_virtual_disk": true,
+    "fresh_vm_boot": {
+      "markers": [
+        "STATIC_OS_BOOTED_001",
+        "STATIC_SOURCE_REPLAY_OK",
+        "STATIC_WORKSHOP_HTTP_OK",
+        "STATIC_WORKSHOP_TESTS_OK",
+        "STATIC_WINDOWSEED_BYTE_REBUILD_OK"
+      ],
+      "functional_test_counts": [
+        11,
+        7
+      ],
+      "no_hard_disk_attached": true,
+      "log_sha256": "789bd6f1a38e977c6748237c66994d122147eb9e3bc8b5e513db621083202d48",
+      "stopped_by_harness_after_shell_reached": true
+    }
   },
   "vm_install": {
     "markers": [
@@ -67,3 +83,4 @@
     "v2 boot and Workshop passed, ext4 mount lacked crc32c driver; v3 adds crc32c_generic"
   ]
 }
+
