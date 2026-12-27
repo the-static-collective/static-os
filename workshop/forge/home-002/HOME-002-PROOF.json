@@ -9,7 +9,7 @@
   "corrected_candidate_iso": {
     "bytes": 534818816,
     "sha256": "b11107c18b1d7da4ac8b45d327f2fc76c60b7b4e58f9ddeb0d765493503ba677",
-    "fresh_install_not_rerun": true,
+    "fresh_install_not_rerun": false,
     "corrected_init_sha256": "c67d413c1591e31861a0e6bc5495bde64a17be6d7c6c07fd3a30bb56f849c4f7"
   },
   "install": {
@@ -75,5 +75,53 @@
     "Full physical hardware, UEFI, and graphical platform hardening unverified",
     "No private archives pushed",
     "New recipe consolidated from executed build steps, standalone wrapper not rerun"
-  ]
+  ],
+  "fresh_install_retest": {
+    "status": "PASS",
+    "corrected_iso_sha256": "b11107c18b1d7da4ac8b45d327f2fc76c60b7b4e58f9ddeb0d765493503ba677",
+    "new_virtual_disk_only": true,
+    "network_adapter": false,
+    "physical_disk_attached": false,
+    "runs": {
+      "install": {
+        "markers": [
+          "rootfs.tar.gz: OK",
+          "STATIC_HOME_INSTALL_OK"
+        ],
+        "log_sha256": "22ff3dfc0f84685efc71bd99aa1d5ff39edfc74eff109c8f006b4c7039be7515",
+        "power_down": true,
+        "readonly_remount_held": false
+      },
+      "first": {
+        "markers": [
+          "STATIC_HOME_DISK_ROOT_MOUNTED",
+          "STATIC_HOME_PERSISTENT_MOUNT_OK",
+          "STATIC_HOME_XORG_OK",
+          "STATIC_HOME_SYNTHETIC_RESULT_KEPT",
+          "STATIC_HOME_GUI_READY",
+          "STATIC_HOME_GUI_NATIVE_WORKSHOP_OPENED",
+          "STATIC_HOME_GUI_RETURNED",
+          "STATIC_HOME_SHUTDOWN"
+        ],
+        "log_sha256": "ae1d9864920763ccbf2ec0785d8f3b3919af869b172838ac0b27d01599a8c41a",
+        "power_down": true,
+        "readonly_remount_held": true
+      },
+      "cold": {
+        "markers": [
+          "STATIC_HOME_DISK_ROOT_MOUNTED",
+          "STATIC_HOME_PERSISTENT_MOUNT_OK",
+          "STATIC_HOME_XORG_OK",
+          "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+          "STATIC_HOME_GUI_READY",
+          "STATIC_HOME_GUI_NATIVE_WORKSHOP_OPENED",
+          "STATIC_HOME_GUI_RETURNED",
+          "STATIC_HOME_SHUTDOWN"
+        ],
+        "log_sha256": "b5ad33ba152d9cc9eeacd0aa41a628e86703ffc5e8651045d51d05a60ed3d6ed",
+        "power_down": true,
+        "readonly_remount_held": true
+      }
+    }
+  }
 }

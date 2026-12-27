@@ -1,0 +1,10 @@
+{
+  "schema": "static.toolshed.home-parent/v1",
+  "commit": "90f23471820a7b819fbf85dabca0f10a24890486",
+  "sha256": {
+    "home.py": "5259316820f7554de11c0c2a32887117725e19cd4bb41faae5f9cc113bdb9857",
+    "porch.html": "86dab397b5a1004525dd7c3a02eacc17f94f3d3e47e26a34561180fcb9a08da0",
+    "start-home.sh": "b93431cf999b71cff7647561876adbe26d40eba2f8172377966f2229563df75b",
+    "init-home.sh": "c67d413c1591e31861a0e6bc5495bde64a17be6d7c6c07fd3a30bb56f849c4f7"
+  }
+}
