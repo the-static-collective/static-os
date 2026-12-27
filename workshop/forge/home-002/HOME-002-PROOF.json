@@ -1,0 +1,79 @@
+{
+  "schema": "static.os.home-002.proof/v1",
+  "prior_workshop_source": "80f326accc4e1c770db7ff7de5959f035a2d6780",
+  "prior_iso_proof_git": "3c98af06cd3d13fe8c65dfb9587e923933633d3a",
+  "original_diskroot_iso": {
+    "bytes": 534818816,
+    "sha256": "547744d64919dce79338658363a7f4085f42e2fc3a83b2b95a21003fb965c00b"
+  },
+  "corrected_candidate_iso": {
+    "bytes": 534818816,
+    "sha256": "b11107c18b1d7da4ac8b45d327f2fc76c60b7b4e58f9ddeb0d765493503ba677",
+    "fresh_install_not_rerun": true,
+    "corrected_init_sha256": "c67d413c1591e31861a0e6bc5495bde64a17be6d7c6c07fd3a30bb56f849c4f7"
+  },
+  "install": {
+    "markers": [
+      "STATIC_HOME_INSTALL_OK"
+    ],
+    "log_sha256": "54db0b61835fbabfa4928468a91ebbe5baf7a9f262e80c0bdc26ec28a3382227",
+    "power_down": true
+  },
+  "initial_boot": {
+    "markers": [
+      "STATIC_HOME_DISK_ROOT_MOUNTED",
+      "STATIC_HOME_BOOTED_002",
+      "STATIC_HOME_PERSISTENT_MOUNT_OK",
+      "STATIC_HOME_XORG_OK",
+      "STATIC_HOME_SYNTHETIC_RESULT_KEPT",
+      "STATIC_HOME_PORCH_READY 1",
+      "STATIC_HOME_HELD"
+    ],
+    "log_sha256": "2f5044b42277c3ca1bab880dd79293dc762a204de663574ccc4d99b1b542ea52",
+    "power_down": true
+  },
+  "cold_return": {
+    "markers": [
+      "STATIC_HOME_DISK_ROOT_MOUNTED",
+      "STATIC_HOME_BOOTED_002",
+      "STATIC_HOME_PERSISTENT_MOUNT_OK",
+      "STATIC_HOME_XORG_OK",
+      "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+      "STATIC_HOME_PORCH_READY 1",
+      "STATIC_HOME_HELD"
+    ],
+    "log_sha256": "ca97a5baffa911ee2452c2238b37a5d2a10c24f038ffd4a11bcd5377b624110e",
+    "power_down": true
+  },
+  "corrected_installed_boot": {
+    "markers": [
+      "STATIC_HOME_DISK_ROOT_MOUNTED",
+      "STATIC_HOME_BOOTED_002",
+      "STATIC_HOME_PERSISTENT_MOUNT_OK",
+      "STATIC_HOME_XORG_OK",
+      "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+      "STATIC_HOME_PORCH_READY 1",
+      "STATIC_HOME_GUI_READY",
+      "STATIC_HOME_GUI_NATIVE_WORKSHOP_OPENED",
+      "STATIC_HOME_GUI_RETURNED",
+      "STATIC_HOME_SHUTDOWN"
+    ],
+    "log_sha256": "12229d03d8bad37f367489e8d89bccaa6eaf8328a463f5d6b18bb45cf5651111",
+    "power_down": true,
+    "root_remount_readonly_held": true,
+    "sync_before_powerdown": true
+  },
+  "gui_resolution": "1280x800",
+  "gui_browser": "Firefox ESR 153.5.1",
+  "gui_packages": 266,
+  "synthetic_result_count": 1,
+  "network_adapter": false,
+  "physical_disk_attached": false,
+  "correction": "ASCII title and active-window probe; offline patch to stopped disposable test filesystem, preserving existing home. Corrected clean media then rebuilt.",
+  "boundaries": [
+    "Only fictional data used",
+    "Full physical hardware, UEFI, and graphical platform hardening unverified",
+    "No private archives pushed",
+    "New recipe consolidated from executed build steps, standalone wrapper not rerun"
+  ]
+}
