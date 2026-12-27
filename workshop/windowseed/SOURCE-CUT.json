@@ -1,0 +1,360 @@
+{
+  "schema": "static.workshop.source-cut/v1",
+  "source_archive_sha256": "a91c4f4cc73bb0533c3fa156718a2f27621bbfeb659700f89c992a0b99050161",
+  "included": [
+    {
+      "path": "GRAMMAR-GARDEN-002-START.md",
+      "sha256": "2ecb9df306fd49fc4e5083fb4c5f191b7007099ebd56b03fc7030e7b5da9f937"
+    },
+    {
+      "path": "OPEN-THE-BOOK-003.md",
+      "sha256": "86e765e79d4cd6318ee7679553a7ea401ecfea28004787c80b5f98d05a1517a2"
+    },
+    {
+      "path": "START-HERE.md",
+      "sha256": "9e81b998f039cebc265e04c85019b6a1354530be7bc568a0cba450cf3514944e"
+    },
+    {
+      "path": "WINDOWSEED.html",
+      "sha256": "a352184099a0d7195e4a7ab8bcfae7f7a288daf0e9d700aa73d46897b176053e"
+    },
+    {
+      "path": "acceptance-002-regression.txt",
+      "sha256": "7212e8e21944f7e83b4b47c5f4b82dcc6e0af8544b850ce461acb2d92fd435c7"
+    },
+    {
+      "path": "acceptance-003-advanced.cjs",
+      "sha256": "7c4e99b7b6dbbf67eeef0bc2575acb088f98be0d7c21cb7437e90ec573bc8c56"
+    },
+    {
+      "path": "acceptance-003-regression.txt",
+      "sha256": "7212e8e21944f7e83b4b47c5f4b82dcc6e0af8544b850ce461acb2d92fd435c7"
+    },
+    {
+      "path": "acceptance-receipt.txt",
+      "sha256": "7212e8e21944f7e83b4b47c5f4b82dcc6e0af8544b850ce461acb2d92fd435c7"
+    },
+    {
+      "path": "acceptance.cjs",
+      "sha256": "638ed7bb4bb144ff78446d32eea66a55936f4d31f9bed35315a84e80e0408ee4"
+    },
+    {
+      "path": "app.js",
+      "sha256": "7fb17ee50a8205588f2ec24ddcbfb78ae384cf4260c509c40021449ba826e81c"
+    },
+    {
+      "path": "baseline-002-preservation.json",
+      "sha256": "28c6398d22cca3db8a9bbb4041d5dd017e9a137aa87e60932d6161c434b35fee"
+    },
+    {
+      "path": "baseline-preservation.json",
+      "sha256": "2470dee83686721c0a035373d893e4a336ab21d634b03fe8bd55a7834ad43c14"
+    },
+    {
+      "path": "build.mjs",
+      "sha256": "d6a050f8cadf9fa6b49669f4dade6be9741ce501fec5285a8a3a3e7383627e4a"
+    },
+    {
+      "path": "core.js",
+      "sha256": "80c291d6db303979817a17f213d9dda3e5420b6ce6d63d3af12fa25c31e98ef2"
+    },
+    {
+      "path": "cross-medium-003-advanced.cjs",
+      "sha256": "c2e6974891513f98b0ecb03c7acc58621c83322123b711688c0202686affba74"
+    },
+    {
+      "path": "cross-medium-003-regression.json",
+      "sha256": "771f268e8ce9e93a5077618ab57aef0f53c61974728cc5067534e0a1d4e4430e"
+    },
+    {
+      "path": "cross-medium-003-regression.txt",
+      "sha256": "17e5b35cf28042197b2a2cb323e71cf4b77ce7e4f348bdad06bb4041c911cb1c"
+    },
+    {
+      "path": "cross-medium-receipt.json",
+      "sha256": "771f268e8ce9e93a5077618ab57aef0f53c61974728cc5067534e0a1d4e4430e"
+    },
+    {
+      "path": "cross-medium-receipt.txt",
+      "sha256": "17e5b35cf28042197b2a2cb323e71cf4b77ce7e4f348bdad06bb4041c911cb1c"
+    },
+    {
+      "path": "cross-medium.cjs",
+      "sha256": "860941a0ebf133314f7efdbda62417f0275b4b7bf1183b0de8b7f51807c5a4e5"
+    },
+    {
+      "path": "donors-002/CANNON-verify.mjs",
+      "sha256": "3d7826e14a27bb541b0342ef2e01e0bebc275cd6286ee285442b7c457ca979ae"
+    },
+    {
+      "path": "donors-002/GRAFT-visual-grammar-030.mjs",
+      "sha256": "dcbf1b9450d363e617aaec8e16e2a559162df1b89c05e3c2527c528c2dbba740"
+    },
+    {
+      "path": "donors-002/MEMENTO-distinction-runtime.mjs",
+      "sha256": "76ca9596314e621890a670aed780d00bd1a5918808e4414a368d6598d240fb02"
+    },
+    {
+      "path": "donors-002/MEMENTO-shared-tradition.mjs",
+      "sha256": "ac2c1112b2c2d91e1ecbb668abd2bfa21d31ffe4f46fdfd003d5e24236f4c8ae"
+    },
+    {
+      "path": "donors-002/MEMENTO-tradition-formation.mjs",
+      "sha256": "c9a9f6ba316f83928fc5fe8ca1bf9947e27ecd32283e3e53eb1480be9b62af76"
+    },
+    {
+      "path": "donors-002/MOTIF-grammar_invention.py",
+      "sha256": "aab53ddf270182ad072780e5ec3b81f7c40188a2f49e113d04b46200ff4b6852"
+    },
+    {
+      "path": "donors-002/manifest.json",
+      "sha256": "da66ed26936af457552938d67bc8649363bbed74d7709a3fb7b433f1d64c96a2"
+    },
+    {
+      "path": "donors-002/metaCARP-core.js",
+      "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac"
+    },
+    {
+      "path": "donors-002/reLATTE-quest-grammar.mjs",
+      "sha256": "3fefc289f9882ef6d35c6728c9cf17d8f93b4038a03a2237dee2946a79c8e50f"
+    },
+    {
+      "path": "export-specimens.cjs",
+      "sha256": "1200e9b3af5be6d6ec24eb6d4c5757e456a84d9df668c5dcd397fd04002fdf94"
+    },
+    {
+      "path": "garden-003-advanced.cjs",
+      "sha256": "b74cd54b6797a557b4bb1eb9505ad4aaacd79e9c77b69904da5ac2e5de3c3e7a"
+    },
+    {
+      "path": "garden-003-regression.json",
+      "sha256": "c559ce19ff3fd4f75a10aee87de26d32c07f0f397d509cb9cd15a08201df06ff"
+    },
+    {
+      "path": "garden-003-regression.txt",
+      "sha256": "0a354cb1939e15d0c7e778702b168658501025567b045a4258b68902d17f97f4"
+    },
+    {
+      "path": "garden-acceptance.json",
+      "sha256": "c559ce19ff3fd4f75a10aee87de26d32c07f0f397d509cb9cd15a08201df06ff"
+    },
+    {
+      "path": "garden-browser-receipt.txt",
+      "sha256": "0a354cb1939e15d0c7e778702b168658501025567b045a4258b68902d17f97f4"
+    },
+    {
+      "path": "garden-browser.cjs",
+      "sha256": "6a45c78f6157a64f1c6bfc9ae9d87ba198327260759bd2f1280bd4548fe38148"
+    },
+    {
+      "path": "garden-ui.js",
+      "sha256": "392a9f1331f5e8c9927671f7d372f3a8bbee8a8ebf3d5235950a69d60d1cb93d"
+    },
+    {
+      "path": "grammar-003-regression.txt",
+      "sha256": "8f4ccb873ff1571984d47d664776c69517213c32f6edbcf1b16cc66aad5d3a59"
+    },
+    {
+      "path": "grammar-contracts.json",
+      "sha256": "8299d373857a2aed40c99d2b1ef29672360c7302bbca3c79d2ab58394e274f46"
+    },
+    {
+      "path": "grammar-test.cjs",
+      "sha256": "4fcc54eb5df5f0bb09e58b9587ba8daecb9c0707cab867101d2c29bcef62695d"
+    },
+    {
+      "path": "grammar-unit-receipt.txt",
+      "sha256": "ecb640830401bb1e9078c2cc267192aeff06c8ab70849428648c97a7c622c8a9"
+    },
+    {
+      "path": "grammar.js",
+      "sha256": "4847c8588f7003f8376f35f58aff2c5320793f8350114eb95c62e6dfe0c113d4"
+    },
+    {
+      "path": "native-002-receipt.txt",
+      "sha256": "f250161292d77c682e311bebb382285acf5a211e1441055e6c537150768501a5"
+    },
+    {
+      "path": "native-003-regression.txt",
+      "sha256": "1fe9b4697d0bed85e5b3725151e7e415fe8c1f305a8f19af95c7b68461adcd9e"
+    },
+    {
+      "path": "native-receipt.txt",
+      "sha256": "9c989a82370c7833164cc0746b62bab111177d15b4f938203ac92f644dee0e23"
+    },
+    {
+      "path": "native-test.mjs",
+      "sha256": "ba97c2fe4d879d7fa7622b76f0dc770d868492774cefca90b787071182c3a649"
+    },
+    {
+      "path": "porch-acceptance.json",
+      "sha256": "dd660dd6e40ca21b59c263362910fad3c30fff881117e25cefe41bf318f0b6ce"
+    },
+    {
+      "path": "porch-browser.cjs",
+      "sha256": "dc3f3b4fb0475d9335050a03c89aee4504e5760e399968a1699ab87e00f9a55c"
+    },
+    {
+      "path": "porch-receipt.txt",
+      "sha256": "99ce58782f814bb40ff58d2212e45dc5d3b3c052f9546262232eb2d76abeff96"
+    },
+    {
+      "path": "porch.js",
+      "sha256": "4e9e360d68ef5788d2b565dc068bb46010996775966382c3c1ddce4d2801f358"
+    },
+    {
+      "path": "prior-001/START-HERE.md",
+      "sha256": "8cd4ae74d3f6e9036bda0c4ccd48a59318b2bb19099b93c0d8ad07d8b5d2f81b"
+    },
+    {
+      "path": "prior-001/WINDOWSEED.html",
+      "sha256": "39bb4ab127d0b3cb08f95a51e877084e30270e230a760e58d52ae8916f30ccdc"
+    },
+    {
+      "path": "prior-001/app.js",
+      "sha256": "adad7108f6146f15f323df56fa41910ca05f178b67781c7179e9169a5f7e49f5"
+    },
+    {
+      "path": "prior-001/build.mjs",
+      "sha256": "6138a6844da2914d455aefaeb9f98831638d1f7cce533184736bf6e5eb00c9ef"
+    },
+    {
+      "path": "prior-001/shell.html",
+      "sha256": "dd421f194471c1db22a383c83dc47210419805520959e846909b849e970049a4"
+    },
+    {
+      "path": "prior-002/START-HERE.md",
+      "sha256": "c67e6bb5374fe5fe187fc1099cb8877f015cc92bf84d26c845c289d659886983"
+    },
+    {
+      "path": "prior-002/WINDOWSEED.html",
+      "sha256": "528c33ebeb935aad9b9181e708d4d7e1d641faab5e9d7c04a09c466fb923a995"
+    },
+    {
+      "path": "prior-002/app.js",
+      "sha256": "9131ad795dfb77d5fd0c743092da32e48dcc3933cff5cbc95a122ebf1b31afd8"
+    },
+    {
+      "path": "prior-002/build.mjs",
+      "sha256": "6039cda2ba611a5cafaf68597c171c96afcb6aa40f242a9b42a59fd706272488"
+    },
+    {
+      "path": "prior-002/garden-ui.js",
+      "sha256": "0586737472cb018116d06716c2025916e7ce278a64422d81c928c6d73af3b3b3"
+    },
+    {
+      "path": "prior-002/shell.html",
+      "sha256": "700288553310c6c1a8683d2c6ec77b3660affafd290bd9c1f083e91e8831e6bf"
+    },
+    {
+      "path": "shell.html",
+      "sha256": "636aef6f5d1fa7295ce52b42f63bcb4c7ce5b1c8b2a4a96bed11f7d21873c141"
+    },
+    {
+      "path": "sources/idea-grove-playtable.test.ts",
+      "sha256": "6c7de6a3717c8d0a840370feeb8e20a68e74fef346e1dba77bf3d17c3fdd2a02"
+    },
+    {
+      "path": "sources/idea-grove-playtable.ts",
+      "sha256": "334cb748ac786a91e52b243030e00edd8db44c0a0b371b6b0541981ce97c787b"
+    },
+    {
+      "path": "sources/lemonPRESS-index.html",
+      "sha256": "6366c3507e719b28caa2204cbe7230bfbeca7400dca15a9ea382cebe85aad3ab"
+    },
+    {
+      "path": "sources/manifest.json",
+      "sha256": "d610c3b1b59076c704b5539fdd2b409058141bef9bfadd463a8215f7e0a816bf"
+    },
+    {
+      "path": "sources/memento-TRADITION_FORMATION.md",
+      "sha256": "71de3abe57c744dd621af262ae0b69bfc73c8140cc93e80b019505ebf51ca2ca"
+    },
+    {
+      "path": "sources/memento-tradition-formation.mjs",
+      "sha256": "c9a9f6ba316f83928fc5fe8ca1bf9947e27ecd32283e3e53eb1480be9b62af76"
+    },
+    {
+      "path": "specimens/echo.plan.json",
+      "sha256": "7479944f7a5f8f40550cb894b1f195233e51d040cb902f499e6b5401702d05ad"
+    },
+    {
+      "path": "specimens/echo.windowseed-game.json",
+      "sha256": "e35019862e79451355810a53cb5fc1e3feb4c0100453e59c28932522a1ed4bda"
+    },
+    {
+      "path": "specimens/nested.plan.json",
+      "sha256": "48dd726afe0966d0d6f341673494e02ab3f71cdde2ccb1f457f38b3e51a05b77"
+    },
+    {
+      "path": "specimens/nested.windowseed-game.json",
+      "sha256": "6d3343126456345a62537d295f5c3b97ab3a173b5b9d575bdef9d9cb128fb3f0"
+    },
+    {
+      "path": "specimens/unseen.plan.json",
+      "sha256": "e757be950bed89399e160f8fe11e1fe14ce97131b6639c8adeaadfb63b90e4b6"
+    },
+    {
+      "path": "specimens/unseen.windowseed-game.json",
+      "sha256": "4fe56b06eadaa946e687491420df613e103a3788afafcc3d0ef00c18436dea95"
+    },
+    {
+      "path": "specimens/word.plan.json",
+      "sha256": "de18c42f8eafda01e067bed01fe1c4a4e94ec91dc3bbec9b4ac5fe126d3d306d"
+    },
+    {
+      "path": "specimens/word.windowseed-game.json",
+      "sha256": "cb2e6473ceeb16f16fd8c3be5bbd63230e424eef34417d2a8ffbdca390091d64"
+    }
+  ],
+  "held": [
+    {
+      "path": "GRAMMAR-GARDEN-preview.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "GRAMMAR-QUARRY.md",
+      "reason": "private research shelf remains local"
+    },
+    {
+      "path": "IMAGE-ECHO-preview.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "WINDOWSEED-003-book.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "WINDOWSEED-003-mobile.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "WINDOWSEED-003-pass-the-book.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "WINDOWSEED-preview.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "grammar-quarry-observations.json",
+      "reason": "private research shelf remains local"
+    },
+    {
+      "path": "prior-001/GRAMMAR-QUARRY.md",
+      "reason": "private research shelf remains local"
+    },
+    {
+      "path": "regression-003-advanced.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "regression-003-book-tools.png",
+      "reason": "generated screenshot"
+    },
+    {
+      "path": "regression-003-cross-medium.png",
+      "reason": "generated screenshot"
+    }
+  ]
+}

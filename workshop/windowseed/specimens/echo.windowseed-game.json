@@ -1,0 +1,31 @@
+{
+  "schema": "windowseed.game/v0",
+  "title": "Image Echo",
+  "root": {
+    "kind": "sequence",
+    "children": [
+      {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "OFFER",
+        "type": "IMAGE",
+        "prompt": "Choose an image to offer."
+      },
+      {
+        "kind": "slot",
+        "role": "OTHER",
+        "op": "ASSOCIATE",
+        "type": "WORD",
+        "prompt": "Find a word in response to the image."
+      },
+      {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "TRANSFORM",
+        "type": "DRAWING",
+        "prompt": "Make, or preserve, a drawing in response."
+      }
+    ]
+  },
+  "library": []
+}

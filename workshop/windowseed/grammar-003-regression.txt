@@ -1,0 +1,20 @@
+(node:18) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 8 freshly pinned exact Git blobs (3.451218ms)
+✔ Word Garden, Image Echo and third game compile the same way (5.550308ms)
+✔ unseen parallel composition independent control, 001 has no structure (3.859206ms)
+✔ unanswered remains unanswered; private pack round trips (3.341301ms)
+✔ independent dispositions, wrong actor rejected, branch and rest return (8.079788ms)
+✔ variation freezes parent play; clean descendants omit original private material (1.004973ms)
+✔ freeze actual lowered score, reuse named dependency (2.294205ms)
+✔ unknown material holds original; cannot fake a typed image or unknown operation (1.292668ms)
+✔ cycles, bounds, extra private fields, bad type rejected (2.110306ms)
+✔ native metadata no effect authority; malformed history rejected (1.361413ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 296.820981

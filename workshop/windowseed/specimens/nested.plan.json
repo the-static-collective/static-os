@@ -1,0 +1,140 @@
+{
+  "schema": "windowseed.grammar/v0",
+  "authority": "none",
+  "nativeTicks": 8,
+  "slots": [
+    {
+      "id": "slot-001",
+      "at": 0,
+      "path": [
+        "node-1",
+        "node-2",
+        "node-3",
+        "node-4",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "OFFER",
+        "type": "PHRASE",
+        "prompt": "Offer a phrase without deciding what it means."
+      }
+    },
+    {
+      "id": "slot-002",
+      "at": 1,
+      "path": [
+        "node-1",
+        "node-2",
+        "node-3",
+        "node-5",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "OTHER",
+        "op": "ASSOCIATE",
+        "type": "PHRASE",
+        "prompt": "Offer the first association that comes to mind."
+      }
+    },
+    {
+      "id": "slot-003",
+      "at": 2,
+      "path": [
+        "node-1",
+        "node-2",
+        "node-3",
+        "node-4",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "OFFER",
+        "type": "PHRASE",
+        "prompt": "Offer a phrase without deciding what it means."
+      }
+    },
+    {
+      "id": "slot-004",
+      "at": 3,
+      "path": [
+        "node-1",
+        "node-2",
+        "node-3",
+        "node-5",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "OTHER",
+        "op": "ASSOCIATE",
+        "type": "PHRASE",
+        "prompt": "Offer the first association that comes to mind."
+      }
+    },
+    {
+      "id": "slot-005",
+      "at": 4,
+      "path": [
+        "node-6"
+      ],
+      "expr": {
+        "kind": "rest"
+      }
+    },
+    {
+      "id": "slot-006",
+      "at": 5,
+      "path": [
+        "node-7",
+        "node-8",
+        "node-9",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "OFFER",
+        "type": "IMAGE",
+        "prompt": "Choose an image to offer."
+      }
+    },
+    {
+      "id": "slot-007",
+      "at": 6,
+      "path": [
+        "node-7",
+        "node-8",
+        "node-10",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "OTHER",
+        "op": "ASSOCIATE",
+        "type": "WORD",
+        "prompt": "Find a word in response to the image."
+      }
+    },
+    {
+      "id": "slot-008",
+      "at": 7,
+      "path": [
+        "node-7",
+        "node-8",
+        "node-11",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "TRANSFORM",
+        "type": "DRAWING",
+        "prompt": "Make, or preserve, a drawing in response."
+      }
+    }
+  ]
+}

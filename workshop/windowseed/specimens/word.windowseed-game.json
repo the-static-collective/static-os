@@ -1,0 +1,28 @@
+{
+  "schema": "windowseed.game/v0",
+  "title": "Word Garden",
+  "root": {
+    "kind": "repeat",
+    "count": 2,
+    "body": {
+      "kind": "sequence",
+      "children": [
+        {
+          "kind": "slot",
+          "role": "SELF",
+          "op": "OFFER",
+          "type": "PHRASE",
+          "prompt": "Offer a phrase without deciding what it means."
+        },
+        {
+          "kind": "slot",
+          "role": "OTHER",
+          "op": "ASSOCIATE",
+          "type": "PHRASE",
+          "prompt": "Offer the first association that comes to mind."
+        }
+      ]
+    }
+  },
+  "library": []
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "synthetic": true,
+  "photo": "reencoded fixture",
+  "drawing": "pointer-created fixture",
+  "participantContributions": 3,
+  "wrongTypeRefused": true,
+  "missingMaterialRefused": true,
+  "networkRequests": 0,
+  "humanFieldUse": false
+}

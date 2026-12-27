@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "metaCARP",
+    "commit": "56641c03e36a57350a3eba1dfc24e3c4d0eb0d5c",
+    "path": "core.js",
+    "blob": "e17ade4eb6a661a64772cd9c7fc0707fd66e5bd0",
+    "expected": "e17ade4eb6a661a64772cd9c7fc0707fd66e5bd0"
+  },
+  {
+    "repo": "reLATTE",
+    "commit": "5275ca7a8af561e5c8f200d00f2952e1619aca13",
+    "path": "experiments/riff-raft-minecraft-004/quest-grammar.mjs",
+    "blob": "0e27d8a5993115e5a88525d508bddddafbbcbe9d",
+    "expected": "0e27d8a5993115e5a88525d508bddddafbbcbe9d"
+  },
+  {
+    "repo": "MEMENTO",
+    "commit": "fd308aec422dcdf66fdb2738942e1672dec0bd85",
+    "path": "experiments/understory-fractal-particular-001/shared-tradition.mjs",
+    "blob": "776c66632afefa4d4d73f6defd043d0b1e1f4582",
+    "expected": "776c66632afefa4d4d73f6defd043d0b1e1f4582"
+  },
+  {
+    "repo": "MEMENTO",
+    "commit": "fd308aec422dcdf66fdb2738942e1672dec0bd85",
+    "path": "experiments/understory-fractal-particular-001/tradition-formation.mjs",
+    "blob": "906f2873d1fa843e142c6dbac6013947c709a9e1",
+    "expected": null
+  },
+  {
+    "repo": "MEMENTO",
+    "commit": "fd308aec422dcdf66fdb2738942e1672dec0bd85",
+    "path": "experiments/understory-fractal-particular-001/distinction-runtime.mjs",
+    "blob": "802f808993f395b93f9b18cc1d9f43b320e178db",
+    "expected": null
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "a96d8ee9b00c37d84cd979339d5cbacd7d00f5a2",
+    "path": "experiments/geometry-009/grammar_invention.py",
+    "blob": "a84ead5ee3eeb8446e5f96a984fd9bf23b767b4b",
+    "expected": "a84ead5ee3eeb8446e5f96a984fd9bf23b767b4b"
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "0347c492c5e517788c0cbd87ee6f57aef3ce2a81",
+    "path": "src/visual-grammar-030.mjs",
+    "blob": "6a3731deaa6c715e5d32ffdcd36004cf01d54cdf",
+    "expected": "6a3731deaa6c715e5d32ffdcd36004cf01d54cdf"
+  },
+  {
+    "repo": "CANNON",
+    "commit": "03f8c012b3d6eb48ed821a2be25aa5fd6a48970c",
+    "path": "experiments/cannon-094/verify.mjs",
+    "blob": "bf544f446f30a48eb485f9c30dbe999883ec1c43",
+    "expected": "bf544f446f30a48eb485f9c30dbe999883ec1c43"
+  }
+]

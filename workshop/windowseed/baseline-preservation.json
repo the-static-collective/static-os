@@ -1,0 +1,95 @@
+{
+  "baselineZipSHA256": "4b35d1159470afb88f646d1ba69e939ffb069ebf69c80b654954dfc29b6396ba",
+  "members": [
+    {
+      "original": "WINDOWSEED-001/GRAMMAR-QUARRY.md",
+      "preservedAt": "prior-001/GRAMMAR-QUARRY.md",
+      "sha256": "0146e4c44992f8a74a7368e6dfe25bdf42b773f9f869acb0cddcdbf43ac78362"
+    },
+    {
+      "original": "WINDOWSEED-001/START-HERE.md",
+      "preservedAt": "prior-001/START-HERE.md",
+      "sha256": "8cd4ae74d3f6e9036bda0c4ccd48a59318b2bb19099b93c0d8ad07d8b5d2f81b"
+    },
+    {
+      "original": "WINDOWSEED-001/WINDOWSEED-preview.png",
+      "preservedAt": "WINDOWSEED-preview.png",
+      "sha256": "db16698ee4bad80b7f11dc1bc5c882d9ac060f1c6ad6a86e96d3505ba31f878b"
+    },
+    {
+      "original": "WINDOWSEED-001/WINDOWSEED.html",
+      "preservedAt": "prior-001/WINDOWSEED.html",
+      "sha256": "39bb4ab127d0b3cb08f95a51e877084e30270e230a760e58d52ae8916f30ccdc"
+    },
+    {
+      "original": "WINDOWSEED-001/acceptance-receipt.txt",
+      "preservedAt": "acceptance-receipt.txt",
+      "sha256": "7212e8e21944f7e83b4b47c5f4b82dcc6e0af8544b850ce461acb2d92fd435c7"
+    },
+    {
+      "original": "WINDOWSEED-001/acceptance.cjs",
+      "preservedAt": "acceptance.cjs",
+      "sha256": "638ed7bb4bb144ff78446d32eea66a55936f4d31f9bed35315a84e80e0408ee4"
+    },
+    {
+      "original": "WINDOWSEED-001/app.js",
+      "preservedAt": "prior-001/app.js",
+      "sha256": "adad7108f6146f15f323df56fa41910ca05f178b67781c7179e9169a5f7e49f5"
+    },
+    {
+      "original": "WINDOWSEED-001/build.mjs",
+      "preservedAt": "prior-001/build.mjs",
+      "sha256": "6138a6844da2914d455aefaeb9f98831638d1f7cce533184736bf6e5eb00c9ef"
+    },
+    {
+      "original": "WINDOWSEED-001/core.js",
+      "preservedAt": "core.js",
+      "sha256": "80c291d6db303979817a17f213d9dda3e5420b6ce6d63d3af12fa25c31e98ef2"
+    },
+    {
+      "original": "WINDOWSEED-001/native-receipt.txt",
+      "preservedAt": "native-receipt.txt",
+      "sha256": "9c989a82370c7833164cc0746b62bab111177d15b4f938203ac92f644dee0e23"
+    },
+    {
+      "original": "WINDOWSEED-001/native-test.mjs",
+      "preservedAt": "native-test.mjs",
+      "sha256": "ba97c2fe4d879d7fa7622b76f0dc770d868492774cefca90b787071182c3a649"
+    },
+    {
+      "original": "WINDOWSEED-001/shell.html",
+      "preservedAt": "prior-001/shell.html",
+      "sha256": "dd421f194471c1db22a383c83dc47210419805520959e846909b849e970049a4"
+    },
+    {
+      "original": "WINDOWSEED-001/sources/idea-grove-playtable.test.ts",
+      "preservedAt": "sources/idea-grove-playtable.test.ts",
+      "sha256": "6c7de6a3717c8d0a840370feeb8e20a68e74fef346e1dba77bf3d17c3fdd2a02"
+    },
+    {
+      "original": "WINDOWSEED-001/sources/idea-grove-playtable.ts",
+      "preservedAt": "sources/idea-grove-playtable.ts",
+      "sha256": "334cb748ac786a91e52b243030e00edd8db44c0a0b371b6b0541981ce97c787b"
+    },
+    {
+      "original": "WINDOWSEED-001/sources/lemonPRESS-index.html",
+      "preservedAt": "sources/lemonPRESS-index.html",
+      "sha256": "6366c3507e719b28caa2204cbe7230bfbeca7400dca15a9ea382cebe85aad3ab"
+    },
+    {
+      "original": "WINDOWSEED-001/sources/manifest.json",
+      "preservedAt": "sources/manifest.json",
+      "sha256": "d610c3b1b59076c704b5539fdd2b409058141bef9bfadd463a8215f7e0a816bf"
+    },
+    {
+      "original": "WINDOWSEED-001/sources/memento-TRADITION_FORMATION.md",
+      "preservedAt": "sources/memento-TRADITION_FORMATION.md",
+      "sha256": "71de3abe57c744dd621af262ae0b69bfc73c8140cc93e80b019505ebf51ca2ca"
+    },
+    {
+      "original": "WINDOWSEED-001/sources/memento-tradition-formation.mjs",
+      "preservedAt": "sources/memento-tradition-formation.mjs",
+      "sha256": "c9a9f6ba316f83928fc5fe8ca1bf9947e27ecd32283e3e53eb1480be9b62af76"
+    }
+  ]
+}

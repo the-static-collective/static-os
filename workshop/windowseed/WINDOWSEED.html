@@ -1,0 +1,1026 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src 'none'; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'"><title>WINDOWSEED · The book that hasn't happened yet</title>
+<style>
+:root{--ink:#35382c;--paper:#faf5e7;--moss:#354f3c;--muted:#766d58;--line:#d5c9ad;--gold:#c3a66a;--rose:#ead6d1;--blue:#d5e1e5;--sage:#dce4d1}*{box-sizing:border-box}body{margin:0;background:#e7e2d3;color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.5}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer;border:1px solid #a99d80;background:#f8f2e3;border-radius:4px;padding:.44rem .7rem;line-height:1.3}button:hover{background:#e7e5d4}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #a87932;outline-offset:2px}button.primary{background:var(--moss);color:#fff;border-color:var(--moss)}button.quiet{border:0;background:none;color:var(--moss);text-decoration:underline;text-underline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}input,textarea,select{border:1px solid #b8ae95;background:#fffdf6;border-radius:4px;padding:.5rem;width:100%}textarea{resize:vertical;min-height:6rem}label{display:block;font-size:.91rem;margin:.65rem 0 .2rem}small,.muted{color:var(--muted)}.eyebrow{font:700 .68rem system-ui,sans-serif;letter-spacing:.19em;text-transform:uppercase;color:var(--moss)}header{padding:1.3rem clamp(1rem,3vw,3rem) .8rem;background:#f6f2e5;border-bottom:1px solid var(--line)}.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.9rem,4vw,3rem);font-weight:normal;letter-spacing:-.04em}h2{font-weight:normal;font-size:1.7rem}h3{font-size:1.12rem}.top p{font-style:italic;color:var(--muted)}.tools{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center}.status{font: .8rem system-ui,sans-serif;color:var(--moss);min-height:1.25rem;margin-top:.6rem}.status.error{color:#973b36}.layout{padding:1.5rem clamp(.65rem,2vw,2rem) 2rem;max-width:1510px;margin:auto;display:grid;grid-template-columns:270px 1fr;gap:1.4rem}.side{background:#f5f0e3;border:1px solid var(--line);padding:1rem;border-radius:6px;align-self:start}.side hr{border:0;border-top:1px solid var(--line);margin:1rem 0}.side p{font-size:.95rem}.side .tools{margin:.55rem 0}.inv{background:#fff9e6;border:1px solid #dfcfa8;border-left:3px solid #bfa35e;padding:.7rem;margin:.6rem 0;box-shadow:0 2px 5px #5e4a2110;overflow-wrap:anywhere}.inv[data-status="declined"]{background:#ece8dd;border-left-color:#afa89a}.inv[data-status="accepted"]{background:#e7eadb;border-left-color:#6c8d61}.inv .tools{margin:.5rem 0 0}.inv button{font-size:.76rem;padding:.3rem .4rem}.bookhead{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin:0 0 .6rem}.bookhead h2{font-size:clamp(1.2rem,2.3vw,2rem);overflow-wrap:anywhere}.spread{display:grid;grid-template-columns:1fr 1fr;background:#554437;border:8px solid #554437;border-radius:10px;box-shadow:0 12px 28px #534b3f35;overflow:hidden}.page{min-width:0;min-height:720px;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#fffaf0 30%,#f7efdc 100%);isolation:isolate}.page:first-child{box-shadow:inset -13px 0 20px -17px #453323}.page:last-child{box-shadow:inset 13px 0 20px -17px #453323}.pagehead{padding:1.2rem 1.25rem .5rem;border-bottom:1px solid #d8cbb1;margin:0 .65rem}.pagehead h3{font-weight:normal;font-size:1.35rem}.pagehead p{font-style:italic;color:#897a59;font-size:.81rem}.paper{position:relative;height:610px;margin:0 .8rem;background:repeating-linear-gradient(0deg,transparent 0,transparent 28px,#9a89551a 29px,transparent 30px)}.paper.empty:before{content:attr(data-empty);position:absolute;top:38%;left:10%;right:10%;text-align:center;color:#a69c82;font-style:italic;font-size:1.02rem;pointer-events:none}.material{position:absolute;padding:.8rem .75rem .65rem;box-shadow:2px 4px 6px #3b32262b;border:1px solid #d5c8a2;min-height:55px;word-break:break-word;touch-action:none;transform-origin:center;cursor:grab;z-index:2}.material:focus{outline:2px solid #647c50}.material:active{cursor:grabbing;z-index:5}.material .who{font:.7rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.09em;color:#746953;margin-bottom:.25rem;display:flex;justify-content:space-between;gap:.3rem;align-items:center}.material .edit{padding:0 .35rem;font-size:.75rem;border:0;background:transparent;cursor:pointer}.material .body{white-space:pre-wrap;line-height:1.4;font-size:clamp(.89rem,1.2vw,1.12rem)}.material img{width:100%;max-height:245px;object-fit:contain;display:block;pointer-events:none}.material .link{font-size:.71rem;color:#6f7956;font-style:italic}.cream{background:#fff5d5}.rose{background:#ead6d1}.sage{background:#dce4d1}.blue{background:#d5e1e5}.plain{background:#fffdf7}.pagefoot{position:absolute;bottom:.6rem;left:1.5rem;right:1.5rem;display:flex;justify-content:space-between;align-items:center;color:#897a59;font-size:.85rem}.pagefoot button{font-size:.8rem}.bookfooter{margin:.8rem 0;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}dialog{max-width:min(620px,95vw);width:100%;padding:1.35rem;border:1px solid #ae9971;border-radius:6px;background:#fffaf0;color:var(--ink);max-height:90vh;overflow:auto;box-shadow:0 22px 55px #0003}dialog::backdrop{background:#302b237c}dialog .tools{margin-top:1rem}dialog header{background:none;padding:0 0 .5rem}dialog canvas{width:100%;height:auto;background:white;border:1px solid #b8ae95;touch-action:none;display:block}.row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.hidden,[hidden]{display:none!important}#landing{max-width:670px;margin:4vh auto;padding:clamp(1.2rem,4vw,3rem);background:#fff9ea;border:1px solid var(--line);box-shadow:0 8px 25px #55443722}#landing h2{font-size:2.4rem}#landing p{margin:.8rem 0}#landing form{margin-top:1rem}.notice{background:#e6e9d6;padding:.7rem;border-left:3px solid #7a915f;margin:.7rem 0;font-size:.9rem}.paperclip{font-size:1.4rem;color:#8a7853}.range{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.nav{white-space:nowrap}#jumpSeed{display:none}.demo-mark{font: .65rem system-ui,sans-serif;color:#946326;letter-spacing:.08em}.small{font-size:.82rem}
+@media(max-width:940px){#jumpSeed{display:inline-block}.layout{grid-template-columns:1fr}.side{order:2}.bookarea{order:1}.page{min-height:660px}.paper{height:550px}}@media(max-width:600px){.layout{padding:.65rem}.spread{grid-template-columns:1fr;border-width:5px}.page{min-height:650px}.page:first-child{border-bottom:4px solid #554437;box-shadow:none}.page:last-child{box-shadow:none}.paper{height:535px}.top .tools{font-size:.85rem}.material .body{font-size:1rem}}@media print{header,.side,.bookhead,.bookfooter,.pagefoot button,.edit,dialog{display:none!important}.layout{display:block;padding:0}.spread{box-shadow:none;border:0}.page{min-height:710px;break-inside:avoid}.paper{height:610px}.material{box-shadow:none}body{background:white}}
+#gardenDialog{max-width:min(1000px,96vw);padding:1.25rem}.garden-layout{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.garden-card{border:1px solid #d5c9ad;background:#fbf6e8;padding:.8rem;margin:.65rem 0}.garden-plan{display:flex;gap:.5rem;flex-wrap:wrap;margin:.5rem 0}.garden-chip{border:1px solid #bbae8c;background:#e9ecda;border-radius:4px;padding:.45rem;font-size:.85rem;max-width:100%;overflow-wrap:anywhere}.garden-card p{overflow-wrap:anywhere}.garden-wide{grid-column:1/-1}.garden-tab{display:flex;flex-wrap:wrap;gap:.5rem;margin:.7rem 0}.garden-tab button[aria-pressed=true]{background:var(--moss);color:white}.garden-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem}.garden-list{max-height:12rem;overflow:auto}.garden-event{padding:.45rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.garden-event small{display:block}.garden-ast{font: .72rem ui-monospace,monospace;max-height:200px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}#gardenDialog input,#gardenDialog select,#gardenDialog textarea{font-size:.95rem}#gardenDialog .tools{margin-top:.55rem}#gardenDialog h3{margin-top:.3rem}#gardenStatus{min-height:1.4rem;color:var(--moss)}@media(max-width:650px){.garden-layout{grid-template-columns:1fr}.garden-row{grid-template-columns:1fr}.garden-wide{grid-column:auto}#gardenDialog{max-height:92vh}} 
+.quiet-mode{grid-template-columns:1fr;max-width:1300px}.quiet-mode .side,.quiet-mode .advanced-only{display:none!important}.porch-strip{display:flex;gap:1.2rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border:1px solid var(--line);background:#faf5e7;border-radius:6px;margin:0 0 1rem}.porch-copy h3{font-size:1.4rem;font-weight:normal;margin:.15rem 0}.porch-copy p{font-size:.95rem;color:var(--muted)}.porch-actions{display:flex;gap:.45rem;flex-wrap:wrap;justify-content:flex-end}.porch-big{padding:.75rem .9rem;font-size:1rem}.porch-dialog{max-width:min(690px,95vw);padding:1.2rem 1.5rem;background:radial-gradient(ellipse at center,#fffdf4,#f6eedb)}.porch-dialog h2{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.14}.porch-dialog .lead{color:#7e7054;font-style:italic;margin:.6rem 0 1rem}.porch-menu{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.porch-option{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;min-height:110px;padding:1rem;text-align:left;background:#fff9e9;border:1px solid #baad8f;border-radius:6px;box-shadow:2px 3px 5px #6853320d;width:100%}.porch-option strong{font-size:1.15rem;font-weight:normal;color:#354f3c}.porch-option span{font-size:.88rem;color:#72664d}.porch-slip{position:relative;margin:1rem 0;padding:1.4rem;background:#ffefc9;border:1px solid #d9c191;box-shadow:2px 4px 8px #6c58382b;border-radius:2px;transform:rotate(-.5deg)}.porch-slip h3{font-size:1.55rem;font-weight:normal;line-height:1.35}.porch-slip .eyebrow{margin-bottom:.5rem}.porch-note{padding:.8rem 1rem;border-left:3px solid #778a61;background:#e9ebdb;margin:.7rem 0;white-space:pre-wrap;overflow-wrap:anywhere}.porch-bottom{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}.porch-bottom button{padding:.7rem 1rem}.porch-echo{display:block;max-width:100%;max-height:220px;object-fit:contain;margin:.5rem 0}.porch-history{max-height:180px;overflow:auto}.porch-history .porch-note{font-size:.95rem}.porch-dialog label{font-size:.95rem}.porch-dialog textarea{font-size:1.05rem;min-height:5rem}.porch-soft{margin-top:.8rem;color:var(--muted);font-size:.87rem}.porch-error{color:#973b36;font-size:.9rem;margin-top:.5rem}.porch-voice{font-size:1.1rem;font-weight:normal;color:var(--moss)}.porch-dialog .top{margin-bottom:.5rem}.porch-names{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.porch-close{font-size:.85rem}.porch-history summary{cursor:pointer;color:var(--moss)}@media(max-width:720px){.porch-strip{align-items:flex-start;flex-direction:column;padding:.85rem}.porch-actions{justify-content:flex-start}.porch-menu{grid-template-columns:1fr}.porch-option{min-height:0}.porch-dialog{padding:1rem}.porch-names{grid-template-columns:1fr}.porch-big{font-size:.95rem}.porch-copy h3{font-size:1.3rem}}@media print{.porch-strip{display:none!important}}
+</style></head><body>
+<header><div class="top"><div><div class="eyebrow">WINDOWSEED · 003</div><h1>The book that hasn't happened yet</h1><p>One book for possibility. One book for lived moments.</p></div><div class="tools"><button id="newBook">New book</button><button id="openBook">Open book</button><button id="exportBook" disabled>Save portable book</button><button id="printBook" disabled>Print spread</button><input id="bookFile" type="file" accept=".json,application/json" hidden></div></div><div id="status" role="status" class="status">Private, on this device. No internet needed.</div></header>
+<section id="landing"><div class="eyebrow">A book begins with room</div><h2>What shall we grow?</h2><p>Make a little volume for yourself, a friend, or a gathering. Nothing needs to happen to fill it.</p><form id="createForm"><label for="title">Name the book</label><input id="title" maxlength="100" required placeholder="e.g. Little things we find"><details class="porch-soft"><summary>Make the book your own</summary><div class="row"><div><label for="count">Number of spreads</label><select id="count"><option>1</option><option selected>4</option><option>8</option><option>12</option></select></div><div><label for="startSeed">Begin with a seed</label><select id="startSeed"></select></div></div></details><div class="tools" style="margin-top:1rem"><button class="primary">Open my blank book</button><button type="button" id="landingImport">Receive a seed</button><button type="button" id="landingDemo">Try a fictional sample</button><button type="button" id="backBook" hidden>Return to open book</button></div></form><p class="small muted">Browser storage is not a permanent backup. Keep a portable book file somewhere safe.</p></section>
+<div id="workspace" class="layout quiet-mode" hidden><aside class="side" id="seedShelf"><div class="eyebrow">Creative seed</div><h3 id="seedTitle"></h3><p id="seedRule"></p><div class="tools"><button class="primary" id="deal">Offer three invitations</button><button id="invent">Invent a seed</button><button id="chooseSeed">Change seed</button><button id="exportSeed">Share clean seed</button><button id="importSeed">Receive seed</button><input id="seedFile" type="file" accept=".json,application/json" hidden></div><hr><div class="eyebrow">Invitation slips · this spread</div><p class="small muted">An offer isn't an obligation. Accept, change, decline, or leave it alone.</p><div id="invitations"></div><button id="customInvite">+ Write an invitation</button><hr><div class="eyebrow">Voices</div><p id="voices"></p><button id="addVoice">+ Add a voice</button><p class="small muted" style="margin-top:.6rem">Choose the contributor each time. No invented responses.</p></aside>
+<main class="bookarea"><div class="bookhead"><h2 id="bookTitle"></h2><div class="tools nav"><button id="openGarden" class="quiet advanced-only">Grammar Garden</button><button id="jumpSeed" class="quiet advanced-only">Invitations ↓</button><button id="prev" aria-label="Previous spread">←</button><span id="pageNumber"></span><button id="next" aria-label="Next spread">→</button></div></div><section class="porch-strip" aria-label="Ways to begin"><div class="porch-copy"><div class="eyebrow">Open the book, not the machine</div><h3 id="porchGreeting">What feels good today?</h3><p id="porchResumeText">Make something together, keep a little moment, or leave it blank.</p></div><div class="porch-actions"><button id="porchPlay" class="primary porch-big">Let's play a little</button><button id="porchMoment" class="porch-big">Keep a moment</button><button id="porchInvite" class="porch-big">Write tomorrow</button><button id="bookToolsToggle" class="quiet" aria-expanded="false">More book tools</button></div></section><div class="spread"><section class="page"><div class="pagehead"><div class="eyebrow">Tomorrow on the window</div><h3>What could we try?</h3><p>Possibilities, unfinished words, invitations.</p></div><div id="tomorrow" class="paper" data-empty="Leave room for what hasn't happened yet."></div><div class="pagefoot"><button data-add="tomorrow">+ Place a material</button><span>Tomorrow</span></div></section><section class="page"><div class="pagehead"><div class="eyebrow">Today across your hand</div><h3>What did we encounter?</h3><p>What you choose to remember. Nothing is owed.</p></div><div id="today" class="paper" data-empty="An empty page can be a full day."></div><div class="pagefoot"><button data-add="today">+ Preserve a moment</button><span>Today</span></div></section></div><div class="bookfooter"><span>Drag a scrap to move it. Open its pencil to edit size, rotation, or color.</span><span id="countMaterials"></span></div></main></div>
+<dialog id="materialDialog"><form id="materialForm"><div class="eyebrow" id="materialSide"></div><h2 id="materialHeading">Place a material</h2><div class="row"><div><label for="kind">Material</label><select id="kind"><option value="note">Words / list / marginalia</option><option value="photo">Photograph</option><option value="drawing">Drawing</option></select></div><div><label for="voice">Whose contribution?</label><select id="voice"></select></div></div><label for="materialText">Words or caption</label><textarea id="materialText" maxlength="2000" placeholder="Write anything, leave the caption blank, or make a list."></textarea><div id="photoBox" hidden><label for="photo">Choose a photo (private; a reduced display copy is stored)</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp,image/gif"><small id="imageInfo"></small></div><div id="drawBox" hidden><label>Draw with your finger or mouse</label><canvas id="drawing" width="640" height="360"></canvas><button type="button" id="clearDrawing">Clear drawing</button></div><div id="encounterBox"><label for="invLink">Related invitation (optional)</label><select id="invLink"></select></div><label for="replyLink">Reply to a scrap (optional)</label><select id="replyLink"></select><div class="row"><div><label for="color">Paper</label><select id="color"><option>cream</option><option>rose</option><option>sage</option><option>blue</option><option>plain</option></select></div><div><label for="width">Width</label><input type="range" id="width" min="20" max="100" value="65"></div></div><div class="range"><div><label for="rotation">Rotation</label><input type="range" id="rotation" min="-180" max="180" value="0"></div><div><label for="posX">Across page</label><input type="range" id="posX" min="0" max="95" value="8"></div></div><label for="posY">Down page</label><input type="range" id="posY" min="0" max="95" value="5"><div class="tools"><button class="primary">Keep on page</button><button type="button" id="removeMaterial" hidden>Remove scrap</button><button type="button" data-close="materialDialog">Cancel</button></div><p class="small muted" id="materialError" role="alert"></p></form></dialog>
+<dialog id="seedDialog"><form id="seedForm"><div class="eyebrow">Not a memory export</div><h2>Make a creative seed</h2><p>Write only rules and invitations you want another person to receive. No private memories, names, or photographs are copied automatically.</p><label for="customTitle">Name</label><input id="customTitle" maxlength="100" required><label for="customRule">Rule (open to alteration)</label><textarea id="customRule" maxlength="800" required></textarea><label for="customPrompts">Two to twelve invitations, one per line</label><textarea id="customPrompts" required></textarea><div class="tools"><button class="primary">Keep this seed</button><button type="button" data-close="seedDialog">Cancel</button></div><p id="seedError" class="small muted"></p></form></dialog>
+<dialog id="choiceDialog"><h2>Choose another seed</h2><div id="choices"></div><div class="tools"><button data-close="choiceDialog">Cancel</button></div></dialog>
+<dialog id="receiveDialog"><h2>A seed has arrived</h2><h3 id="receivedTitle"></h3><p id="receivedRule"></p><ul id="receivedPrompts"></ul><p class="notice">Receiving is not accepting. Choose whether to start a fresh book from this seed, or use it in your current book.</p><div class="tools"><button id="receiveNew" class="primary">Start a new book</button><button id="receiveCurrent">Use in current book</button><button data-close="receiveDialog">Leave it</button></div></dialog>
+<dialog id="shareDialog"><h2>Share a clean seed</h2><p>Only the following title, rule, and invitations travel. Read them for private details before sharing. A recipient starts a different book.</p><pre id="sharePreview" style="white-space:pre-wrap;overflow-wrap:anywhere;background:#f2ecdd;padding:1rem;max-height:45vh;overflow:auto"></pre><div class="tools"><button id="downloadSeed" class="primary">Download only this seed</button><button data-close="shareDialog">Cancel</button></div></dialog>
+<dialog id="gardenDialog"><div class="eyebrow">An instrument inside the book</div><div class="top"><h2>Grammar Garden</h2><button id="closeGarden" class="quiet">Return to book</button></div><p>Invent play. No rule creates an experience on its own.</p><div class="garden-tab"><button id="gardenCompose" aria-pressed="true">Compose a game</button><button id="gardenPlay" aria-pressed="false">Play &amp; return</button><button id="gardenShelf" aria-pressed="false">Game shelf</button></div><p id="gardenStatus" role="status" class="small"></p>
+<section id="composePanel"><div class="garden-layout"><div><div class="eyebrow">01 / Materials &amp; moves</div><label for="gameTitle">Game name</label><input id="gameTitle" maxlength="100" placeholder="e.g. Weather alphabet"><div class="garden-row"><div><label for="gameRole">Whose turn?</label><select id="gameRole"></select></div><div><label for="gameOp">Creative move</label><select id="gameOp"></select></div><div><label for="gameType">Material</label><select id="gameType"></select></div></div><label for="gamePrompt">Invitation in your own words</label><textarea id="gamePrompt" maxlength="500" placeholder="What could the next person do?"></textarea><div class="tools"><button id="addGameSlot" class="primary">Add an open invitation</button><button id="addGameRest">Add a rest</button></div><label for="nestChoice">Nested game or frozen instrument</label><select id="nestChoice"></select><button id="addNested">Nest this game</button><div class="tools"><button id="loadWord">Word Garden</button><button id="loadEcho">Image Echo</button><button id="loadBoth">Nest both</button><button id="clearDraft">Clear draft</button></div></div><div><div class="eyebrow">02 / Composition</div><p class="small muted">Place moves in order or at the same time, then optionally repeat. A rest waits for a person to pass it.</p><div class="row"><div><label for="geometry">Geometry</label><select id="geometry"><option value="sequence">In order</option><option value="parallel">At the same time</option></select></div><div><label for="rounds">Repeat rounds</label><select id="rounds"><option>1</option><option>2</option><option>3</option><option>4</option></select></div></div><div id="draftNodes" class="garden-list"></div><div id="draftParent" class="small muted"></div><div class="tools"><button id="previewGame">Check structure</button><button id="keepGame" class="primary">Save new version</button></div><div id="gamePlan" class="garden-plan"></div><details><summary>Canonical expression · advanced</summary><textarea id="gameAst" class="garden-ast" rows="8" spellcheck="false"></textarea><button id="applyAst">Load declarative expression</button></details></div></div></section>
+<section id="playPanel" hidden><div class="garden-layout"><div><div class="eyebrow">Begin or return</div><label for="playVersion">Game version</label><select id="playVersion"></select><div class="row"><div><label for="firstActor">First voice</label><select id="firstActor"></select></div><div><label for="secondActor">Other voice</label><select id="secondActor"></select></div></div><button id="startPlay" class="primary">Open a new play</button><label for="runChoice">Past and open plays</label><select id="runChoice"></select><div class="garden-card" id="runInfo"></div><div id="joinControls"></div><div class="tools" id="runControls"></div></div><div><div class="eyebrow">Open invitations</div><div id="frontier"></div><div id="contributionForm" hidden><label for="playActor">Whose contribution?</label><select id="playActor"></select><label for="playText">Words or description</label><textarea id="playText" maxlength="2000"></textarea><label for="playMaterial">Existing scrapbook scrap (optional)</label><select id="playMaterial"></select><div class="tools"><button id="submitContribution" class="primary">Keep contribution</button><button id="unresolvedContribution">Keep as unresolved</button><button id="declineSlot">Decline invitation</button><button id="passRest">Pass / rest</button></div></div></div><div class="garden-wide"><div class="eyebrow">Distinct contributions &amp; choices</div><div id="playHistory" class="garden-list"></div></div></div></section>
+<section id="shelfPanel" hidden><div class="eyebrow">Definitions travel · lived history stays</div><div class="tools"><button id="importGame">Receive clean game</button><input id="gameFile" type="file" accept=".json,application/json" hidden></div><div id="versionShelf"></div><h3>Frozen instruments</h3><div id="frozenShelf"></div><h3>Unresolved received data</h3><div id="heldShelf"></div></section></dialog>
+<dialog id="gameShare"><h2 id="gameShareTitle">Share a clean game</h2><p id="gameShareExplanation">Only the definitions and their dependency closure travel. Review the wording for personal information.</p><pre id="gameShareBody" class="garden-ast"></pre><div class="tools"><button id="gameShareConfirm" class="primary">Download game</button><button id="gameShareCancel">Leave it</button></div></dialog>
+<dialog id="porchDialog" class="porch-dialog"><div class="top"><div class="eyebrow">WINDOWSEED · a little invitation</div><button id="porchClose" class="quiet porch-close">Back to the book</button></div><div id="porchBody"></div><input id="porchGameFile" type="file" accept=".json,application/json" hidden><p id="porchError" class="porch-error" role="alert"></p></dialog>
+<script>             
+                      
+                      
+                           
+
+                                                                                 
+
+                                
+             
+                
+               
+                              
+                        
+                         
+                                              
+                            
+ 
+
+                                   
+                 
+                
+                        
+                 
+
+                                     
+             
+               
+             
+                                      
+                
+                   
+                     
+                            
+                    
+                    
+ 
+
+                                
+                                    
+             
+               
+                   
+                              
+                         
+                                    
+                    
+                    
+                 
+ 
+
+                                      
+                                          
+             
+                 
+                 
+                      
+                 
+                                                  
+                          
+                    
+                 
+ 
+
+                                   
+                      
+                                     
+ 
+
+                                         
+             
+                
+                        
+ 
+
+                                 
+                     
+                
+ 
+
+function clean(value        , max = 600)         {
+  return value.replace(/\s+/g, " ").trim().slice(0, max);
+}
+
+function hash32(value        )         {
+  let hash = 0x811c9dc5;
+  for (const char of value) {
+    hash ^= char.codePointAt(0) ?? 0;
+    hash = Math.imul(hash, 0x01000193);
+  }
+  return hash >>> 0;
+}
+
+function rngFromSeed(seed        )               {
+  let state = hash32(seed) || 0x9e3779b9;
+  return () => {
+    state ^= state << 13;
+    state ^= state >>> 17;
+    state ^= state << 5;
+    return (state >>> 0) / 0x100000000;
+  };
+}
+
+function seededShuffle   (values     , seed        )      {
+  const result = [...values];
+  const random = rngFromSeed(seed);
+  for (let index = result.length - 1; index > 0; index -= 1) {
+    const target = Math.floor(random() * (index + 1));
+    [result[index], result[target]] = [result[target], result[index]];
+  }
+  return result;
+}
+
+function buildPlaytableCards({
+  focus,
+  activeIdeas = [],
+  authority,
+}   
+                                
+                                         
+                                         
+ )                  {
+  const cards                  = [];
+  const seen = new Set        ();
+
+  if (focus?.title) {
+    const id = focus.id ? "focus:" + focus.id : "focus:" + clean(focus.title, 120).toLowerCase();
+    cards.push({
+      id,
+      label: "Current focus",
+      text: clean(focus.title, 220),
+      origin: "focus",
+      scope: "workspace/focus",
+    });
+    seen.add(focus.id ?? focus.title);
+  }
+
+  for (const item of authority?.items ?? []) {
+    cards.push({
+      id: "authority:" + item.id,
+      label: item.scope,
+      text: clean(item.text),
+      origin: "story-authority",
+      scope: item.scope,
+      source: item.source ?? null,
+      authorityState: item.state,
+      promotion: item.promotion ?? null,
+    });
+  }
+
+  for (const idea of activeIdeas.slice(0, 12)) {
+    if (seen.has(idea.id) || seen.has(idea.title)) continue;
+    cards.push({
+      id: "idea:" + idea.id,
+      label: idea.level ? "Workspace " + idea.level : "Workspace idea",
+      text: clean(idea.title, 220),
+      origin: "workspace-idea",
+      scope: idea.level ? "workspace/" + idea.level : "workspace/idea",
+    });
+  }
+
+  return cards.slice(0, 20);
+}
+
+function classifyAdjacency(
+  from               ,
+  to               ,
+)                                                     {
+  if (from.source && to.source && from.source === to.source) {
+    return {
+      relationType: "same-source",
+      basis: "both cards declare the same source carrier",
+    };
+  }
+
+  if (from.scope && to.scope && from.scope === to.scope) {
+    return {
+      relationType: "same-scope",
+      basis: "both cards declare the same local scope",
+    };
+  }
+
+  if (
+    from.authorityState &&
+    to.authorityState &&
+    from.authorityState !== to.authorityState
+  ) {
+    return {
+      relationType: "authority-contrast",
+      basis:
+        "the cards currently carry different authority states; this does not rank or reconcile them",
+    };
+  }
+
+  return {
+    relationType: "madd-clown",
+    basis:
+      "the deal placed these cards beside one another; no stronger semantic relation has been earned",
+  };
+}
+
+function dealPlaytable(
+  cards                 ,
+  {
+    seed,
+    birthday,
+    count = 4,
+    pinId,
+  }   
+                 
+                     
+                   
+                          
+   ,
+)                {
+  if (!seed.trim()) throw new Error("Playtable seed must be non-empty.");
+  if (!birthday.trim() || Number.isNaN(Date.parse(birthday))) {
+    throw new Error("Playtable birthday must be an explicit parseable date-time.");
+  }
+  if (cards.length < 2) throw new Error("Playtable needs at least two cards.");
+
+  const unique = new Map(cards.map((card) => [card.id, card]));
+  if (unique.size !== cards.length) throw new Error("Playtable card ids must be unique.");
+
+  const safeCount = Math.max(2, Math.min(count, cards.length, 6));
+  const pinned = pinId ? unique.get(pinId) ?? null : null;
+  const rest = cards.filter((card) => card.id !== pinned?.id);
+  const shuffled = seededShuffle(rest, seed);
+  const selected = pinned
+    ? [pinned, ...shuffled.slice(0, safeCount - 1)]
+    : shuffled.slice(0, safeCount);
+
+  const adjacencies                       = selected.slice(0, -1).map((from, index) => {
+    const to = selected[index + 1];
+    const classification = classifyAdjacency(from, to);
+    return {
+      id: "playtable-edge-" + String(index + 1).padStart(3, "0"),
+      from: from.id,
+      to: to.id,
+      ...classification,
+      birthday,
+      status: "proposal",
+      evidenceClass: "proposal",
+      authority: "none",
+      admission: "none",
+    };
+  });
+
+  return {
+    schema: "paula.playtable-hand/v1",
+    id: "playtable-" + hash32(seed + "|" + birthday).toString(16).padStart(8, "0"),
+    seed,
+    birthday,
+    routeMode: "seeded-shuffle",
+    cards: selected,
+    adjacencies,
+    authority: "none",
+    admission: "none",
+    notice:
+      "This is a temporary creative arrangement. Adjacency is not sequence, ancestry, causation, canon, or acceptance.",
+  };
+}
+
+function createPlaytableActivation(
+  hand               ,
+  cardId        ,
+  activatedAt        ,
+  reason = "Paula marked this card as newly relevant from this Playtable hand.",
+)                      {
+  const card = hand.cards.find((candidate) => candidate.id === cardId);
+  if (!card) throw new Error("Activation card must belong to the Playtable hand.");
+  if (!activatedAt.trim() || Number.isNaN(Date.parse(activatedAt))) {
+    throw new Error("Activation time must be an explicit parseable date-time.");
+  }
+
+  return {
+    schema: "paula.playtable-activation/v1",
+    id:
+      "activation-" +
+      hash32(hand.id + "|" + cardId + "|" + activatedAt).toString(16).padStart(8, "0"),
+    handId: hand.id,
+    cardId,
+    activatedAt,
+    reason: clean(reason, 500),
+    priorAuthorityState: card.authorityState ?? null,
+    authorityChange: "none",
+    admission: "none",
+    notice:
+      "This records that the card became relevant again now. It does not rewrite its earlier state or promote it.",
+  };
+}
+
+function buildPlaytableBlock(context                          )         {
+  if (!context) return "";
+
+  const cardLines = context.hand.cards.map((card, index) => {
+    const authority = card.authorityState
+      ? " [" + card.authorityState.toUpperCase() + "]"
+      : "";
+    return (
+      String(index + 1) +
+      ". " +
+      card.label +
+      authority +
+      " — " +
+      clean(card.text, 500)
+    );
+  });
+
+  const edgeLines = context.hand.adjacencies.map(
+    (edge) =>
+      "- " +
+      edge.from +
+      " -> " +
+      edge.to +
+      " [" +
+      edge.relationType.toUpperCase() +
+      "] " +
+      edge.basis,
+  );
+
+  const activationLines = context.activations.map((activation) => {
+    const card = context.hand.cards.find((candidate) => candidate.id === activation.cardId);
+    return (
+      "- " +
+      (card?.text ?? activation.cardId) +
+      " woke up at " +
+      activation.activatedAt +
+      "; authority change=none"
+    );
+  });
+
+  return [
+    "PLAYTABLE — TEMPORARY ARRANGEMENT",
+    "hand: " + context.hand.id,
+    "birthday: " + context.hand.birthday,
+    "seed: " + context.hand.seed,
+    "notice: " + context.hand.notice,
+    "",
+    "CARDS",
+    ...cardLines,
+    "",
+    "ADJACENCY RECEIPTS",
+    ...edgeLines,
+    ...(activationLines.length ? ["", "ACTIVATIONS", ...activationLines] : []),
+    "",
+    "PLAYTABLE LAW",
+    "- ARRANGEMENT != SEQUENCE",
+    "- ADJACENCY != ANCESTRY",
+    "- SELECTION != CAUSE",
+    "- RECURRENCE != CANON",
+    "- ACTIVATED NOW != SECRETLY IMPORTANT THEN",
+    "- AI may explore the hand. Paula still decides what to keep, mutate, hold, or discard.",
+  ].join("\n");
+}
+
+function parsePlaytableContext(raw        )                          {
+  try {
+    const value = JSON.parse(raw)                    ;
+    if (
+      value?.hand?.schema !== "paula.playtable-hand/v1" ||
+      !Array.isArray(value.hand.cards) ||
+      value.hand.cards.length < 2 ||
+      !Array.isArray(value.hand.adjacencies) ||
+      !Array.isArray(value.activations)
+    ) {
+      return null;
+    }
+    return value;
+  } catch {
+    return null;
+  }
+}
+
+// metaCARP 001 — deterministic, bounded score compiler. No I/O.
+(function(root){
+const api=(function makeCore(){
+ const native=Object.freeze(["tone","visual","text"]);
+ const fail=(m)=>{throw new Error(m)};
+ const clone=x=>JSON.parse(JSON.stringify(x));
+ const int=(x,min,max,label)=>{if(!Number.isInteger(x)||x<min||x>max)fail(label);return x};
+ const name=x=>{if(typeof x!=="string"||!/^[a-z][a-z0-9-]{0,39}$/.test(x))fail("invalid instrument name");return x};
+ const string=(x,max,label)=>{if(typeof x!=="string"||x.length>max)fail(label);return x};
+ function compile(score,instruments={}){
+   if(!Array.isArray(score)||!score.length||score.length>128)fail("score must contain 1–128 steps");
+   const events=[];let cursor=0,visits=0;
+   function walk(steps,start,shift,stack){
+     if(!Array.isArray(steps)||!steps.length||steps.length>128||stack.length>8)fail("invalid or too-deep score");
+     let at=start;
+     for(const step of steps){
+       if(++visits>2048||!step||typeof step!=="object")fail("score expansion limit");
+       const duration=int(step.ticks,1,32,"invalid duration");
+       const repeat=int(step.repeat??1,1,16,"invalid repeat");
+       const transpose=int(step.transpose??0,-24,24,"invalid transpose");
+       if(!Array.isArray(step.voices)||step.voices.length>8)fail("invalid chord");
+       if(new Set(step.voices.map(v=>v.id)).size!==step.voices.length)fail("duplicate instrument in chord");
+       for(let i=0;i<repeat;i++){
+         let span=duration;
+         if(!step.voices.length)events.push({at,ticks:duration,kind:"rest",path:[...stack]});
+         for(const v of step.voices){
+           const id=name(v.id);
+           const path=[...stack,id];
+           if(id==="tone"){events.push({at,ticks:duration,kind:id,note:int(v.note+shift+transpose,24,96,"pitch outside playable range"),velocity:int(v.velocity??80,1,100,"invalid velocity"),path});}
+           else if(id==="visual"||id==="text"){events.push({at,ticks:duration,kind:id,cue:string(v.cue??"",4000,"cue too long"),path});}
+           else{
+             if(!Object.prototype.hasOwnProperty.call(instruments,id)||stack.includes(id))fail("unknown or recursive instrument: "+id);
+             span=Math.max(span,walk(instruments[id],at,shift+transpose,path)-at);
+           }
+         }
+         at+=span;
+         if(at>512||events.length>512)fail("performance exceeds 512 ticks/events");
+       }
+     }
+     return at;
+   }
+   cursor=walk(score,0,0,[]);
+   return {schema:"metacarp/plan/v1",ticks:cursor,events:events.sort((a,b)=>a.at-b.at),authority:{external:false,publication:false}};
+ }
+ function freeze(id,score,instruments={}){
+   name(id);if(native.includes(id)||Object.prototype.hasOwnProperty.call(instruments,id))fail("instrument name taken");
+   const next={...clone(instruments),[id]:clone(score)};
+   compile([{ticks:1,voices:[{id}]}],next);
+   return next;
+ }
+ function receipt(score,instruments,tempo,performed){
+   int(tempo,40,240,"invalid tempo");
+   const plan=compile(score,instruments);
+   return {schema:"metacarp/receipt/v1",tempo,score:clone(score),instruments:clone(instruments),plan,performed:clone(performed),authority:{external:false,publication:false}};
+ }
+ return {compile,freeze,receipt};
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.MetaCARP=api;
+})(typeof globalThis!=="undefined"?globalThis:this);
+
+ const W = (() => {
+ const VERSION='windowseed.book/v1', SEED='windowseed.seed/v1';
+ const MAX=3500000, str=(x,n)=>typeof x==='string'&&x.length<=n, non=(x,n)=>str(x,n)&&!!x.trim(), obj=x=>x&&typeof x==='object'&&!Array.isArray(x), exact=(x,ks)=>obj(x)&&Object.keys(x).sort().join('|')===ks.slice().sort().join('|'), integer=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
+ const uuid=()=>globalThis.crypto?.randomUUID?.()||'id-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+ const clone=x=>JSON.parse(JSON.stringify(x));
+ const fail=m=>{throw Error(m)};
+ const date=x=>str(x,40)&&Number.isFinite(Date.parse(x));
+ const colors=['cream','rose','sage','blue','plain'];
+ const seed=(title,rule,prompts)=>({schema:SEED,title,rule,prompts});
+ const seeds=[
+ seed('Word Garden','One person writes a phrase. Another writes the first thing that comes to mind. Keep branching, or stop whenever you like.',[
+ 'Write a word that feels like the weather inside you. Invite someone to answer with the first word that comes to mind.',
+ 'Choose an ordinary object. Give it two unusual names, then compare them.',
+ 'Begin a list called “Things that almost sound like each other.” Let a reply become a list of its own.',
+ 'Trade a word in another language, a sound, or a made-up word. Invent a meaning together.',
+ 'Leave a phrase unfinished and offer the other person the rest of the page.',
+ 'Pick two words from your conversation and invent a third that belongs to neither alone.']),
+ seed('The Common Table','Share an edible thing or a conversation about food; no shopping or cooking required.',[
+ 'Ask about a food that reminds someone of home. If invited, record a detail.',
+ 'Invent a name for a snack made from what is already available.',
+ 'Draw a tiny menu for a meal you could share someday.',
+ 'Trade two memories of the same kind of food. Let the differences stand.',
+ 'Leave a place on the page for someone else’s recipe.']),
+ seed('The Places We Return To','Encounter familiar places or old images anew, with permission.',[
+ 'Choose a view you can see now. Notice one thing you have overlooked.',
+ 'Look at an old photograph you are allowed to share. Ask what lies outside the frame.',
+ 'Each draw a place from memory without correcting the other.',
+ 'Make a tiny map to somewhere you would enjoy returning together.',
+ 'Give a familiar corner a new name.']),
+ seed('Things Made by Hand','Find available and permitted materials. Make, mend, or imagine something small.',[
+ 'Choose two ordinary materials. Imagine something small they could become together.',
+ 'Teach someone one move you know how to do.',
+ 'Draw a useful little object before trying to make it.',
+ 'Make something for another person only if they want it.',
+ 'Name an object you could repair, and one thing to learn first.']),
+ seed('The Unwritten Page','Invent a form of play, or leave the page entirely empty.',[
+ 'Write one rule for a game that lasts only five minutes.',
+ 'Give someone an empty rectangle to fill however they want.',
+ 'Invent a greeting for a day that has no special name.',
+ 'Write an invitation without specifying any outcome.',
+ 'Make a rule that gives everyone permission to change the rules.'])
+ ];
+ function validateSeed(s){
+ if(!exact(s,['schema','title','rule','prompts'])||s.schema!==SEED||!non(s.title,100)||!non(s.rule,800)||!Array.isArray(s.prompts)||s.prompts.length<2||s.prompts.length>12||!s.prompts.every(p=>non(p,600)))fail('This is not a clean WINDOWSEED seed (title, rule and 2–12 invitations only).');
+ return clone(s);
+ }
+ function createBook(title,count,game=seeds[0]){
+ if(!non(title,100)||!integer(count,1,12))fail('Name your book and choose 1–12 spreads.');
+ return {schema:VERSION,id:uuid(),title,created:new Date().toISOString(),count,seed:validateSeed(game),voices:[{id:uuid(),name:'Me'},{id:uuid(),name:'Guest'}],invitations:[],materials:[]};
+ }
+ function deal(book,spread,nonce=uuid(),at=new Date().toISOString()){
+ if(!integer(spread,0,book.count-1))fail('Unknown spread');
+ const cards=book.seed.prompts.map((p,i)=>({id:'prompt-'+i,label:book.seed.title,text:p,scope:'creative-invitation',origin:'workspace-idea'}));
+ const hand=dealPlaytable(cards,{seed:nonce,birthday:at,count:3});
+ return hand.cards.map(c=>({id:uuid(),spread,original:c.text,text:c.text,game:book.seed.title,rule:book.seed.rule,status:'offered',deal:hand.id,at}));
+ }
+ function addInvitation(book,spread,text){
+ if(!non(text,600))fail('Write an invitation first.');
+ return {id:uuid(),spread,original:text,text,game:'Your invitation',rule:'Open to change.',status:'offered',deal:'human',at:new Date().toISOString()};
+ }
+ function makeMaterial(book,spread,side,kind,voice,text,image='',invitation=null){
+ if(!integer(spread,0,book.count-1)||!['tomorrow','today'].includes(side)||!['note','photo','drawing'].includes(kind)||!book.voices.some(v=>v.id===voice)||!str(text,2000)||(!text.trim()&&kind==='note')||kind!=='note'&&!validImage(image)||kind==='note'&&image!=='')fail('Add a valid material.');
+ if(invitation!==null&&!(side==='today'&&book.invitations.some(i=>i.id===invitation&&i.status==='accepted')))fail('Choose an accepted invitation, or leave the encounter independent.');
+ const n=book.materials.filter(m=>m.spread===spread&&m.side===side).length;
+ return {id:uuid(),spread,side,kind,voice,text,image,invitation,replyTo:null,at:new Date().toISOString(),x:8+(n%3)*13,y:5+(n%5)*15,w:kind==='note'?65:49,rotation:0,color:kind==='note'?'cream':'plain'};
+ }
+ function validImage(s){return str(s,800000)&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(s)}
+ function validateBook(b){
+ if(!exact(b,['schema','id','title','created','count','seed','voices','invitations','materials'])||b.schema!==VERSION||!non(b.id,100)||!non(b.title,100)||!date(b.created)||!integer(b.count,1,12))fail('Invalid book header.');
+ validateSeed(b.seed);
+ if(!Array.isArray(b.voices)||!integer(b.voices.length,1,12)||!b.voices.every(v=>exact(v,['id','name'])&&non(v.id,100)&&non(v.name,60))||new Set(b.voices.map(v=>v.id)).size!==b.voices.length)fail('Invalid voices.');
+ if(!Array.isArray(b.invitations)||b.invitations.length>300||!b.invitations.every(i=>exact(i,['id','spread','original','text','game','rule','status','deal','at'])&&non(i.id,100)&&integer(i.spread,0,b.count-1)&&non(i.original,600)&&non(i.text,600)&&non(i.game,100)&&non(i.rule,800)&&['offered','accepted','declined'].includes(i.status)&&non(i.deal,150)&&date(i.at))||new Set(b.invitations.map(i=>i.id)).size!==b.invitations.length)fail('Invalid invitations.');
+ if(!Array.isArray(b.materials)||b.materials.length>500||!b.materials.every(m=>exact(m,['id','spread','side','kind','voice','text','image','invitation','replyTo','at','x','y','w','rotation','color'])&&non(m.id,100)&&integer(m.spread,0,b.count-1)&&['tomorrow','today'].includes(m.side)&&['note','photo','drawing'].includes(m.kind)&&b.voices.some(v=>v.id===m.voice)&&str(m.text,2000)&&(m.kind==='note'?m.image===''&&!!m.text.trim():validImage(m.image))&&(m.invitation===null||m.side==='today'&&b.invitations.some(i=>i.id===m.invitation))&&(m.replyTo===null||m.replyTo!==m.id&&b.materials.some(p=>p.id===m.replyTo&&p.spread===m.spread&&p.side===m.side))&&date(m.at)&&integer(m.x,0,95)&&integer(m.y,0,95)&&integer(m.w,20,100)&&integer(m.rotation,-180,180)&&colors.includes(m.color))||new Set(b.materials.map(m=>m.id)).size!==b.materials.length)fail('Invalid page material.');
+ if(JSON.stringify(b).length>MAX)fail('This volume is too large for the local shelf. Export it before starting a new one.');
+ return clone(b);
+ }
+ return {VERSION,SEED,MAX,colors,seeds,uuid,clone,validateSeed,createBook,deal,addInvitation,makeMaterial,validateBook};
+})();
+
+// WINDOWSEED Grammar Garden 002. Native metaCARP handles bounded composition;
+// this adapter interprets its text cues as invitations, never as occurrences.
+const Garden=(()=>{
+ const SCHEMA='windowseed.game/v0', STATE='windowseed.garden/v0', EVENT='windowseed.play-event/v0', PACK='windowseed.book-and-garden/v0';
+ const MAX_NODES=120,MAX_SLOTS=64,MAX_DEFS=24,MAX_EVENTS=400,MAX_RUNS=40;
+ const TYPES=['WORD','PHRASE','IMAGE','DRAWING','SOUND','OBJECT','MEMORY','QUESTION','EXPERIENCE','GAME','SCORE','UNKNOWN'];
+ const OPS={
+  OFFER:TYPES,ANSWER:TYPES,ASSOCIATE:['WORD','PHRASE','QUESTION','DRAWING','UNKNOWN'],TRANSFORM:['WORD','PHRASE','DRAWING','IMAGE','SOUND','OBJECT','UNKNOWN'],COMBINE:TYPES,CONTRAST:TYPES,NAME:['WORD','PHRASE','UNKNOWN'],INVITE:['QUESTION','PHRASE','GAME','UNKNOWN'],RETURN:TYPES
+ };
+ const ROLES=['SELF','OTHER','EITHER'];
+ const fail=m=>{throw Error(m)}, req=(x,m)=>{if(!x)fail(m)}, obj=x=>x&&typeof x==='object'&&!Array.isArray(x), exact=(x,keys)=>obj(x)&&Object.keys(x).sort().join('|')===keys.slice().sort().join('|'),
+ str=(x,max)=>typeof x==='string'&&x.length<=max, non=(x,max)=>str(x,max)&&!!x.trim(), n=(x,min,max)=>Number.isInteger(x)&&x>=min&&x<=max,
+ name=x=>typeof x==='string'&&/^[a-z][a-z0-9-]{0,39}$/.test(x), validId=x=>non(x,100), copy=x=>JSON.parse(JSON.stringify(x)), id=()=>W.uuid(), now=()=>new Date().toISOString(),
+ canon=x=>Array.isArray(x)?x.map(canon):obj(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canon(x[k])])):x,
+ canonical=x=>JSON.stringify(canon(x)), validDate=x=>str(x,40)&&Number.isFinite(Date.parse(x));
+ const slot=(role,op,type,prompt)=>({kind:'slot',role,op,type,prompt}), seq=(...children)=>({kind:'sequence',children}), par=(...children)=>({kind:'parallel',children}),
+ ref=name=>({kind:'ref',name}), repeat=(count,body)=>({kind:'repeat',count,body}), rest=()=>({kind:'rest'});
+ const make=(title,root,library=[])=>({schema:SCHEMA,title,root,library});
+ const word=make('Word Garden',repeat(2,seq(slot('SELF','OFFER','PHRASE','Offer a phrase without deciding what it means.'),slot('OTHER','ASSOCIATE','PHRASE','Offer the first association that comes to mind.'))));
+ const echo=make('Image Echo',seq(slot('SELF','OFFER','IMAGE','Choose an image to offer.'),slot('OTHER','ASSOCIATE','WORD','Find a word in response to the image.'),slot('SELF','TRANSFORM','DRAWING','Make, or preserve, a drawing in response.')));
+ const combined=make('A word becomes a picture',seq(ref('word-garden'),rest(),ref('image-echo')),[{name:'word-garden',root:word.root},{name:'image-echo',root:echo.root}]);
+ function validate(game){
+  req(exact(game,['schema','title','root','library'])&&game.schema===SCHEMA&&non(game.title,100)&&Array.isArray(game.library)&&game.library.length<=MAX_DEFS,'Invalid game contract.');
+  req(JSON.stringify(game).length<=45000,'Game text exceeds 45,000 characters.');
+  const lookup=new Map();for(const d of game.library){req(exact(d,['name','root'])&&name(d.name)&&!lookup.has(d.name),'Invalid or duplicate named instrument.');lookup.set(d.name,d.root)}
+  let nodes=0;
+  function inspect(x,depth){
+   req(++nodes<=MAX_NODES&&depth<=8&&obj(x),'Too many nodes or too deep.');
+   switch(x.kind){
+    case 'slot': req(exact(x,['kind','role','op','type','prompt'])&&ROLES.includes(x.role)&&Object.hasOwn(OPS,x.op)&&OPS[x.op].includes(x.type)&&non(x.prompt,500),'Unsupported operation, role, material or invitation.');break;
+    case 'rest':req(exact(x,['kind']),'Invalid rest.');break;
+    case 'sequence':case 'parallel':req(exact(x,['kind','children'])&&Array.isArray(x.children)&&n(x.children.length,1,8),'Composition needs 1–8 children.');x.children.forEach(c=>inspect(c,depth+1));break;
+    case 'repeat':req(exact(x,['kind','count','body'])&&n(x.count,1,4),'Repeat must be 1–4.');inspect(x.body,depth+1);break;
+    case 'ref':req(exact(x,['kind','name'])&&name(x.name)&&lookup.has(x.name),'Unknown named instrument.');break;
+    default:fail('Unknown executable expression; hold as data.');
+   }
+  }
+  inspect(game.root,0);for(const d of game.library)inspect(d.root,0);
+  const used=new Set();let visits=0;
+  function walk(x,stack,depth){
+   req(++visits<=2048&&depth<=12,'Expanded nesting limit.');if(x.kind==='ref'){req(!stack.includes(x.name),'Circular named instrument.');used.add(x.name);walk(lookup.get(x.name),stack.concat(x.name),depth+1)}
+   if(x.children)x.children.forEach(c=>walk(c,stack,depth+1));if(x.body)walk(x.body,stack,depth+1)
+  }
+  walk(game.root,[],0);for(const [key,root] of lookup)walk(root,[key],0);
+  // Reject unreachable definitions: the clean carrier contains only its dependency closure.
+  const reachable=new Set();function visit(x){if(x.kind==='ref'&&!reachable.has(x.name)){reachable.add(x.name);visit(lookup.get(x.name))}if(x.children)x.children.forEach(visit);if(x.body)visit(x.body)}
+  visit(game.root);req(reachable.size===lookup.size,'Unused dependency must be removed.');
+  return copy(game);
+ }
+ function lower(game){
+  const g=validate(game), library=new Map(g.library.map(d=>[d.name,d.root])), instr={}, named=new Map();let index=0;
+  const newName=()=> 'node-'+(++index);
+  // Native compiler receives actual bounded nested scores. Every branch is a unique
+  // named instrument; same-time slots are distinct and retain native ancestry paths.
+  function makeInstrument(node){
+   if(node.kind==='ref'){
+    if(named.has(node.name))return named.get(node.name);
+    const key=newName();named.set(node.name,key);instr[key]=score(library.get(node.name));return key;
+   }
+   const key=newName();instr[key]=score(node);return key;
+  }
+  const step=(voices,repeat=1)=>({ticks:1,repeat,voices});
+  function score(node){
+   if(node.kind==='slot')return [step([{id:'text',cue:JSON.stringify(node)}])];
+   if(node.kind==='rest')return [step([])];
+   if(node.kind==='repeat')return [step([{id:makeInstrument(node.body)}],node.count)];
+   if(node.kind==='ref')return [step([{id:makeInstrument(node)}])];
+   // Wrap repeated references in distinct instruments in parallel chords.
+   const children=node.children.map(child=>{const key=newName();instr[key]=score(child);return {id:key}});
+   return node.kind==='parallel'?[step(children)]:children.map(c=>step([c]));
+  }
+  const root=score(g.root);return {root,instr};
+ }
+ function compile(game){
+  const {root,instr}=lower(game);const native=MetaCARP.compile(root,instr);
+  req(native.events.length>0&&native.events.length<=MAX_SLOTS&&native.ticks<=128,'Too many expanded invitations or rests.');
+  return {schema:'windowseed.grammar/v0',authority:'none',nativeTicks:native.ticks,slots:native.events.map((x,i)=>({id:'slot-'+String(i+1).padStart(3,'0'),at:x.at,path:x.path,expr:x.kind==='rest'?rest():JSON.parse(x.cue)}))};
+ }
+ function closure(root,library){
+  const all=new Map(library.map(x=>[x.name,x.root])), seen=new Set();
+  function walk(x){if(x.kind==='ref'&&!seen.has(x.name)){req(all.has(x.name),'Missing nested game.');seen.add(x.name);walk(all.get(x.name))}if(x.children)x.children.forEach(walk);if(x.body)walk(x.body)}
+  walk(root);return library.filter(x=>seen.has(x.name)).map(copy)
+ }
+ function freeze(game,instrumentName){
+  const valid=validate(game);req(name(instrumentName)&&!valid.library.some(x=>x.name===instrumentName),'Choose an unused lowercase instrument name.');
+  const lowered=lower(valid);const named='frozen-'+instrumentName;
+  req(named.length<=40,'Frozen name is too long.');
+  const native=MetaCARP.freeze(named,lowered.root,lowered.instr);
+  const check=MetaCARP.compile([{ticks:1,voices:[{id:named}]}],native);
+  req(check.events.length===compile(valid).slots.length,'Native frozen composition diverged.');
+  const result={name:instrumentName,root:copy(valid.root),library:copy(valid.library)};
+  compile(make(valid.title,ref(instrumentName),[...result.library,{name:instrumentName,root:result.root}]));
+  return result;
+ }
+ function newGarden(book){return {schema:STATE,bookId:book.id,versions:[],frozen:[],runs:[],held:[]}}
+ function addVersion(s,game,parent=null){
+  compile(game);req(s.versions.length<60,'Version shelf full.');if(parent)req(s.versions.some(v=>v.id===parent),'Unknown parent version.');
+  const v={id:id(),parent,game:copy(game),at:now()};s.versions.push(v);return v;
+ }
+ function addFrozen(s,versionId,instrumentName,author){
+  req(validId(author)&&s.frozen.length<MAX_DEFS,'Choose an author or reduce the shelf.');const v=s.versions.find(x=>x.id===versionId);req(v,'Unknown source version.');req(!s.frozen.some(x=>x.name===instrumentName),'Name already frozen.');
+  const f={...freeze(v.game,instrumentName),source:versionId,author,at:now()};s.frozen.push(f);return f;
+ }
+ function startRun(s,version,actors,branch=null){
+  const v=s.versions.find(x=>x.id===version);req(v&&s.runs.length<MAX_RUNS,'Version missing or run shelf full.');
+  req(exact(actors,['SELF','OTHER'])&&validId(actors.SELF)&&validId(actors.OTHER)&&actors.SELF!==actors.OTHER,'Choose two distinct voices.');
+  if(branch){const main=s.runs.find(r=>r.id===branch.run);req(main&&main.version===version&&main.events.some(e=>e.id===branch.event&&e.action==='contribute'),'Branch must connect to a preserved contribution in this version.')}
+  const run={id:id(),version,actors:copy(actors),branch:branch?copy(branch):null,events:[]};s.runs.push(run);return run;
+ }
+ const consuming=['contribute','decline','pass'];
+ function project(s,run,book){
+  const v=s.versions.find(x=>x.id===run.version);req(v,'Run version absent.');const plan=compile(v.game);const actors=copy(run.actors),consumed=new Set(),dispositions={},eventsSeen=new Set();let paused=false,stopped=false;
+  const frontier=()=>{if(stopped||paused)return [];const pending=plan.slots.filter(m=>!consumed.has(m.id));return pending.length?pending.filter(m=>m.at===pending[0].at):[]};
+  const voiceExists=actor=>book.voices.some(a=>a.id===actor);
+  req(voiceExists(actors.SELF)&&voiceExists(actors.OTHER)&&actors.SELF!==actors.OTHER,'Missing run voice.');
+  for(const e of run.events){
+   req(exact(e,['schema','id','version','actor','action','slot','content','material','at'])&&e.schema===EVENT&&validId(e.id)&&!eventsSeen.has(e.id)&&e.version===run.version&&[actors.SELF,actors.OTHER].includes(e.actor)&&validDate(e.at)&&str(e.content,2000)&&(e.material===null||validId(e.material)),'Invalid play event.');
+   eventsSeen.add(e.id);req(!stopped,'Stopped runs cannot advance.');
+   if(e.action==='join'||e.action==='leave'){req(e.slot===null&&e.material===null&&e.content==='','Invalid disposition.');dispositions[e.actor]=e.action==='join'?'accepted':'declined';continue}
+   if(['swap','pause','resume','stop'].includes(e.action)){
+    req(e.slot===null&&e.material===null&&e.content==='','Invalid control event.');
+    req(dispositions[e.actor]==='accepted','Voice has not accepted the game.');
+    if(e.action==='swap'){[actors.SELF,actors.OTHER]=[actors.OTHER,actors.SELF]}
+    if(e.action==='pause'){req(!paused,'Already resting.');paused=true}
+    if(e.action==='resume'){req(paused,'Not resting.');paused=false}
+    if(e.action==='stop')stopped=true;continue;
+   }
+   const match=frontier().find(x=>x.id===e.slot);req(match,'Slot not open.');const expr=match.expr;
+   const allowed=expr.kind==='rest'?[actors.SELF,actors.OTHER]:expr.role==='EITHER'?[actors.SELF,actors.OTHER]:[actors[expr.role]];
+   req(allowed.includes(e.actor),'This invitation is for another voice.');
+   if(e.action==='decline'||e.action==='pass'){req(e.content===''&&e.material===null,'Disposition cannot invent a contribution.');consumed.add(e.slot);continue}
+   req(dispositions[e.actor]==='accepted','Voice must separately accept before contributing.');
+   if(e.action==='unresolved'){req(non(e.content,2000)||e.material!==null,'Keep an original description or scrap.');continue}
+   req(e.action==='contribute'&&expr.kind==='slot','Only a human contribution consumes an expression.');
+   if(expr.type==='IMAGE'||expr.type==='DRAWING'){
+    req(e.material!==null,'Choose a corresponding scrapbook material.');
+    const material=book.materials.find(m=>m.id===e.material);
+    // A later removed scrap stays a historical reference; when adding we check actual kind.
+    if(material)req(material.kind===(expr.type==='IMAGE'?'photo':'drawing')&&material.voice===e.actor,'Material does not match type or voice.');
+   }else if(expr.type==='UNKNOWN'||expr.type==='SOUND'||expr.type==='OBJECT'){fail('This material type is preserved as unresolved in 002.')}
+   else req(non(e.content,2000)&&e.material===null,'Text contribution required; use unresolved for other material.');
+   consumed.add(e.slot);
+  }
+  return {plan,frontier:frontier(),actors,dispositions,paused,stopped,complete:consumed.size===plan.slots.length,consumed:consumed.size};
+ }
+ function append(s,runId,book,data){
+  const r=s.runs.find(x=>x.id===runId);req(r&&s.runs.reduce((v,x)=>v+x.events.length,0)<MAX_EVENTS,'Run missing or event shelf full.');
+  if(data.material!==null&&data.material!==undefined)req(book.materials.some(m=>m.id===data.material),'Scrap missing.');
+  const e={schema:EVENT,id:id(),version:r.version,actor:data.actor,action:data.action,slot:data.slot??null,content:data.content??'',material:data.material??null,at:now()};r.events.push(e);
+  try{project(s,r,book)}catch(err){r.events.pop();throw err}return e;
+ }
+ function validateState(s,book){
+  req(exact(s,['schema','bookId','versions','frozen','runs','held'])&&s.schema===STATE&&s.bookId===book.id&&Array.isArray(s.versions)&&s.versions.length<=60&&Array.isArray(s.frozen)&&s.frozen.length<=MAX_DEFS&&Array.isArray(s.runs)&&s.runs.length<=MAX_RUNS&&Array.isArray(s.held)&&s.held.length<=10,'Invalid private garden.');
+  const versions=new Set();for(const v of s.versions){req(exact(v,['id','parent','game','at'])&&validId(v.id)&&!versions.has(v.id)&&(v.parent===null||versions.has(v.parent))&&validDate(v.at),'Invalid immutable version history.');compile(v.game);versions.add(v.id)}
+  const frozenNames=new Set();for(const f of s.frozen){req(exact(f,['name','root','library','source','author','at'])&&name(f.name)&&!frozenNames.has(f.name)&&versions.has(f.source)&&book.voices.some(v=>v.id===f.author)&&validDate(f.at),'Invalid frozen instrument.');const source=s.versions.find(x=>x.id===f.source);req(canonical({root:f.root,library:f.library})===canonical({root:source.game.root,library:source.game.library}),'Frozen body altered.');compile(make('Frozen check',ref(f.name),[...f.library,{name:f.name,root:f.root}]));frozenNames.add(f.name)}
+  const runs=new Set();let count=0;for(const r of s.runs){req(exact(r,['id','version','actors','branch','events'])&&validId(r.id)&&!runs.has(r.id)&&versions.has(r.version)&&exact(r.actors,['SELF','OTHER'])&&Array.isArray(r.events),'Invalid run.');if(r.branch!==null){req(exact(r.branch,['run','event'])&&runs.has(r.branch.run)&&s.runs.find(x=>x.id===r.branch.run).version===r.version&&s.runs.find(x=>x.id===r.branch.run).events.some(e=>e.id===r.branch.event&&e.action==='contribute'),'Invalid branch ancestry.')}count+=r.events.length;req(count<=MAX_EVENTS,'Too many events.');project(s,r,book);runs.add(r.id)}
+  req(s.held.every(h=>exact(h,['title','raw','reason','at'])&&non(h.title,120)&&str(h.raw,45000)&&non(h.reason,600)&&validDate(h.at)),'Invalid held data.');
+  req(JSON.stringify(s).length<=700000,'Garden is too large for local storage. Export a private book backup.');return copy(s);
+ }
+ function pack(book,state){return {schema:PACK,book:W.validateBook(book),garden:validateState(state,book)}}
+ function unpack(x){if(x?.schema!==PACK)return {book:W.validateBook(x),garden:null};req(exact(x,['schema','book','garden']),'Invalid portable 002 book.');const b=W.validateBook(x.book);return {book:b,garden:validateState(x.garden,b)}}
+ return {SCHEMA,STATE,EVENT,PACK,TYPES,OPS,ROLES,MAX_SLOTS,slot,seq,par,ref,repeat,rest,make,word,echo,combined,validate,compile,closure,freeze,newGarden,addVersion,addFrozen,startRun,project,append,validateState,pack,unpack,canonical,copy};
+})();
+
+ (() => {
+ const $=id=>document.getElementById(id), el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+ const KEY='windowseed-001.active-book.v1', VIEW='windowseed-001.spread.v1';
+ let book=null,spread=0,pendingSeed=null,editing=null,activeSide='today',photoData='',drawingDirty=false,drawOld='',drawingReady=false,photoTicket=0;
+ function status(text,error=false){$('status').textContent=text;$('status').classList.toggle('error',error)}
+ function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(book));localStorage.setItem(VIEW,String(spread));status('Saved on this device · portable backup recommended.');return true}
+  catch(e){status('Browser could not save this volume. Your open book is still here. Download a portable book now.',true);return false}
+ }
+ function commit(b){book=W.validateBook(b);save();render()}
+ function change(fn){try{const b=W.clone(book);fn(b);commit(b);return true}catch(e){status(e.message,true);return false}}
+ function opt(s,v,t){const o=el('option',t);o.value=v;s.append(o)}
+ function fillSelect(s,items){s.replaceChildren();for(const [v,t] of items)opt(s,v,t)}
+ function button(t,fn,cls){const b=el('button',t,cls);b.type='button';b.addEventListener('click',fn);return b}
+ function download(data,name){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+ function filename(title){return title.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'windowseed'}
+ function exportBook(){if(book){try{download(window.GardenDesk?.exportBook(book)??W.validateBook(book),filename(book.title)+'.windowseed-book.json')}catch(e){status(e.message,true)}}}
+ function confirmReplace(){return !book||confirm('Replace the currently open local book? Save a portable book first if you want to keep it.')}
+ function openNew(seed=null){if(!confirmReplace())return;pendingSeed=seed;if(seed){fillSelect($('startSeed'),[['received',seed.title],...W.seeds.map((s,i)=>[String(i),s.title])]);$('startSeed').value='received'}else fillSelect($('startSeed'),W.seeds.map((s,i)=>[String(i),s.title]));$('title').value='';$('backBook').hidden=!book;$('workspace').hidden=true;$('landing').hidden=false;$('title').focus();status('Name a new volume. The previous book remains saved until you create this one.')}
+ function makeBook(title,count,seed){spread=0;commit(W.createBook(title,count,seed));pendingSeed=null}
+ function openDialog(id){$(id).showModal()}
+ function closeDialog(id){$(id).close()}
+ function render(){
+  if(!book)return;
+  spread=Math.max(0,Math.min(book.count-1,spread));
+  $('landing').hidden=true;$('workspace').hidden=false;$('exportBook').disabled=$('printBook').disabled=false;
+  $('bookTitle').textContent=book.title;$('seedTitle').textContent=book.seed.title;$('seedRule').textContent=book.seed.rule;$('pageNumber').textContent=(spread+1)+' / '+book.count;$('prev').disabled=spread===0;$('next').disabled=spread===book.count-1;$('voices').textContent=book.voices.map(v=>v.name).join(' · ');
+  $('invitations').replaceChildren();
+  for(const i of book.invitations.filter(i=>i.spread===spread)){
+   const d=el('div',undefined,'inv');d.dataset.status=i.status;d.dataset.invitation=i.id;
+   d.append(el('div',i.status==='offered'?'OFFERED':i.status==='accepted'?'ACCEPTED · INVITATION':'DECLINED · NO PENALTY','eyebrow'),el('p',i.text));
+   const tools=el('div',undefined,'tools');
+   if(i.status!=='accepted')tools.append(button('Accept',()=>change(b=>b.invitations.find(x=>x.id===i.id).status='accepted')));
+   tools.append(button('Alter',()=>{const t=prompt('Change this invitation. The original remains in your book.',i.text);if(t&&t.trim()&&t.length<=600)change(b=>{const a=b.invitations.find(x=>x.id===i.id);a.text=t;a.status='offered'})}),button('Pin to tomorrow',()=>{openMaterial('tomorrow',null,i.text)}));
+   if(i.status!=='declined')tools.append(button('Decline',()=>change(b=>b.invitations.find(x=>x.id===i.id).status='declined')));
+   if(i.status==='accepted')tools.append(button('Preserve something',()=>openMaterial('today',null,'',i.id)));
+   d.append(tools);$('invitations').append(d);
+  }
+  for(const side of ['tomorrow','today']){
+   const paper=$(side);paper.replaceChildren();const materials=book.materials.filter(m=>m.spread===spread&&m.side===side);paper.classList.toggle('empty',!materials.length);
+   for(const m of materials){
+    const d=el('article',undefined,'material '+m.color);d.tabIndex=0;d.dataset.material=m.id;d.style.left=m.x+'%';d.style.top=m.y+'%';d.style.width=m.w+'%';d.style.transform='rotate('+m.rotation+'deg)';
+    const who=el('div',undefined,'who');who.append(el('span',book.voices.find(v=>v.id===m.voice).name));const pencil=button('✎',()=>openMaterial(side,m),'edit');pencil.setAttribute('aria-label','Edit scrap');who.append(pencil);d.append(who);
+    if(m.kind!=='note'){const img=el('img');img.src=m.image;img.alt=m.text||m.kind;d.append(img)}
+    if(m.text)d.append(el('div',m.text,'body'));
+    if(m.invitation)d.append(el('div','↳ A response to an invitation','link'));
+    if(m.replyTo){const p=book.materials.find(x=>x.id===m.replyTo);if(p)d.append(el('div','↳ Reply to '+book.voices.find(v=>v.id===p.voice).name+': '+p.text.slice(0,42),'link'))}
+    d.addEventListener('keydown',e=>{if(e.target!==d)return;if(e.key==='Enter'){e.preventDefault();openMaterial(side,m)}else if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();change(b=>{let a=b.materials.find(x=>x.id===m.id);a.x=Math.max(0,Math.min(95,a.x+(e.key==='ArrowRight'?2:e.key==='ArrowLeft'?-2:0)));a.y=Math.max(0,Math.min(95,a.y+(e.key==='ArrowDown'?2:e.key==='ArrowUp'?-2:0)))});document.querySelector('[data-material="'+CSS.escape(m.id)+'"]')?.focus()}});
+    d.addEventListener('pointerdown',e=>{
+     if(e.target.closest('button')||e.button!==0)return;
+     const bounds=paper.getBoundingClientRect(),start={x:e.clientX,y:e.clientY,mx:m.x,my:m.y};let moved=false,x=m.x,y=m.y;
+     d.setPointerCapture(e.pointerId);
+     const move=e=>{let dx=e.clientX-start.x,dy=e.clientY-start.y;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;if(!moved)return;x=Math.round(Math.max(0,Math.min(95,start.mx+100*dx/bounds.width)));y=Math.round(Math.max(0,Math.min(95,start.my+100*dy/bounds.height)));d.style.left=x+'%';d.style.top=y+'%'};
+     const done=e=>{d.removeEventListener('pointermove',move);d.removeEventListener('pointerup',done);d.removeEventListener('pointercancel',cancel);if(moved)change(b=>{const a=b.materials.find(x=>x.id===m.id);a.x=x;a.y=y})};
+     const cancel=()=>{d.removeEventListener('pointermove',move);d.removeEventListener('pointerup',done);d.removeEventListener('pointercancel',cancel);d.style.left=m.x+'%';d.style.top=m.y+'%'};
+     d.addEventListener('pointermove',move);d.addEventListener('pointerup',done);d.addEventListener('pointercancel',cancel);
+    });paper.append(d)
+   }
+  }
+  $('countMaterials').textContent=book.materials.filter(m=>m.spread===spread).length+' materials · blank space belongs here too';window.GardenDesk?.bookChanged(book);
+ }
+ fillSelect($('startSeed'),W.seeds.map((s,i)=>[String(i),s.title]));
+ try{const raw=localStorage.getItem(KEY);if(raw){book=W.validateBook(JSON.parse(raw));spread=Number(localStorage.getItem(VIEW))||0;render();status('Your book is back. Everything saved locally is here.')}}catch(e){status('Could not reopen the local book. Open a portable backup if you have one.',true)}
+ $('createForm').addEventListener('submit',e=>{e.preventDefault();try{makeBook($('title').value.trim(),Number($('count').value),$('startSeed').value==='received'?pendingSeed:W.seeds[Number($('startSeed').value)])}catch(e){status(e.message,true)}});
+ $('jumpSeed').onclick=()=>$('seedShelf').scrollIntoView({behavior:'smooth'});$('backBook').onclick=()=>{render();status('Returned to the open book.')};$('newBook').onclick=()=>openNew();$('openBook').onclick=()=>$('bookFile').click();$('exportBook').onclick=exportBook;$('printBook').onclick=()=>window.print();
+ $('bookFile').onchange=async()=>{try{const f=$('bookFile').files[0];if(!f)return;if(f.size>9e6)throw Error('Book file is too large.');const parsed=JSON.parse(await f.text());const loaded=typeof Garden!=='undefined'?Garden.unpack(parsed):{book:W.validateBook(parsed),garden:null};if(confirmReplace()){spread=0;commit(loaded.book);if(loaded.garden)window.GardenDesk?.restore(loaded.garden,loaded.book)}}catch(e){status(e.message,true)}finally{$('bookFile').value=''}};
+ $('prev').onclick=()=>{spread--;save();render()};$('next').onclick=()=>{spread++;save();render()};
+ $('deal').onclick=()=>change(b=>b.invitations.push(...W.deal(b,spread)));
+ $('customInvite').onclick=()=>{const t=prompt('Write an invitation. Anyone may change or decline it.');if(t&&t.trim())change(b=>b.invitations.push(W.addInvitation(b,spread,t.trim())))};
+ $('addVoice').onclick=()=>{const name=prompt('Name or nickname of the contributor. Use only what they want recorded.');if(name&&name.trim()&&name.length<=60)change(b=>b.voices.push({id:W.uuid(),name:name.trim()}))};
+ $('invent').onclick=()=>{$('customTitle').value='';$('customRule').value='';$('customPrompts').value='';$('seedError').textContent='';openDialog('seedDialog')};
+ $('seedForm').onsubmit=e=>{e.preventDefault();try{const s=W.validateSeed({schema:W.SEED,title:$('customTitle').value.trim(),rule:$('customRule').value.trim(),prompts:$('customPrompts').value.split(/\n/).map(x=>x.trim()).filter(Boolean)});if(change(b=>b.seed=s))closeDialog('seedDialog')}catch(e){$('seedError').textContent=e.message}};
+ $('chooseSeed').onclick=()=>{$('choices').replaceChildren(...W.seeds.map(s=>{const d=el('div',undefined,'inv');d.append(el('h3',s.title),el('p',s.rule),button('Use seed',()=>{if(change(b=>b.seed=W.clone(s)))closeDialog('choiceDialog')}));return d}));openDialog('choiceDialog')};
+ $('exportSeed').onclick=()=>{$('sharePreview').textContent=JSON.stringify(W.validateSeed(book.seed),null,2);openDialog('shareDialog')};$('downloadSeed').onclick=()=>{download(W.validateSeed(book.seed),filename(book.seed.title)+'.windowseed-seed.json');closeDialog('shareDialog')};
+ $('importSeed').onclick=$('landingImport').onclick=()=>$('seedFile').click();
+ $('seedFile').onchange=async()=>{try{const f=$('seedFile').files[0];if(!f)return;if(f.size>30000)throw Error('Seed file is too large.');pendingSeed=W.validateSeed(JSON.parse(await f.text()));$('receivedTitle').textContent=pendingSeed.title;$('receivedRule').textContent=pendingSeed.rule;$('receivedPrompts').replaceChildren(...pendingSeed.prompts.map(t=>el('li',t)));$('receiveCurrent').hidden=!book;openDialog('receiveDialog')}catch(e){status(e.message,true)}finally{$('seedFile').value=''}};
+ $('receiveNew').onclick=()=>{const s=pendingSeed;closeDialog('receiveDialog');openNew(s)};$('receiveCurrent').onclick=()=>{if(book&&change(b=>b.seed=W.clone(pendingSeed)))closeDialog('receiveDialog')};
+ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeDialog(b.dataset.close));document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>openMaterial(b.dataset.add));
+ function clearCanvas(){const c=$('drawing'),ctx=c.getContext('2d');ctx.fillStyle='#fffaf0';ctx.fillRect(0,0,c.width,c.height);drawingDirty=false;drawOld='';drawingReady=true}
+ function loadCanvas(data){clearCanvas();if(data){drawingReady=false;const im=new Image();im.onload=()=>{if(drawOld===data){$('drawing').getContext('2d').drawImage(im,0,0,640,360);drawingReady=true}};drawOld=data;im.src=data}}
+ const canvas=$('drawing'),ctx=canvas.getContext('2d');let drawing=false;
+ function point(e){const r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height]}
+ canvas.onpointerdown=e=>{if(!drawingReady)return;drawing=true;canvas.setPointerCapture(e.pointerId);ctx.strokeStyle='#385340';ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(...point(e));ctx.lineTo(...point(e));ctx.stroke();drawingDirty=true};
+ canvas.onpointermove=e=>{if(drawing){ctx.lineTo(...point(e));ctx.stroke()}};canvas.onpointerup=canvas.onpointercancel=()=>drawing=false;$('clearDrawing').onclick=clearCanvas;
+ function kindChange(){const k=$('kind').value;$('photoBox').hidden=k!=='photo';$('drawBox').hidden=k!=='drawing'}
+ $('kind').onchange=kindChange;
+ function openMaterial(side,m=null,text='',invitation=null){
+  editing=m?.id??null;activeSide=side;photoTicket++;photoData=m?.kind==='photo'?m.image:'';$('materialError').textContent='';$('photo').value='';$('imageInfo').textContent=photoData?'Stored display copy retained.':'';drawingDirty=false;loadCanvas(m?.kind==='drawing'?m.image:'');
+  $('materialSide').textContent=side==='today'?'Today · encountered':'Tomorrow · prospective';$('materialHeading').textContent=m?'Edit your scrap':side==='today'?'Preserve a moment':'Place a material';$('kind').value=m?.kind??'note';$('kind').disabled=!!m;kindChange();$('materialText').value=m?.text??text;
+  fillSelect($('voice'),book.voices.map(v=>[v.id,v.name]));$('voice').value=m?.voice??book.voices[0].id;
+  $('encounterBox').hidden=side!=='today';fillSelect($('invLink'),[['','Independent encounter'],...book.invitations.filter(i=>i.status==='accepted'||i.id===m?.invitation).map(i=>[i.id,i.text.slice(0,90)])]);$('invLink').value=m?.invitation??invitation??'';
+  fillSelect($('replyLink'),[['','No reply link'],...book.materials.filter(x=>x.spread===spread&&x.side===side&&x.id!==editing).map(x=>[x.id,book.voices.find(v=>v.id===x.voice).name+': '+(x.text||x.kind).slice(0,70)])]);$('replyLink').value=m?.replyTo??'';
+  const n=book.materials.filter(x=>x.spread===spread&&x.side===side).length;
+  $('width').value=m?.w??65;$('rotation').value=m?.rotation??0;$('posX').value=m?.x??8+(n%3)*13;$('posY').value=m?.y??5+(n%5)*15;$('color').value=m?.color??(side==='today'?'sage':'cream');$('removeMaterial').hidden=!m;openDialog('materialDialog')
+ }
+ $('photo').onchange=async()=>{const ticket=++photoTicket;const f=$('photo').files[0];if(!f)return;photoData='';$('imageInfo').textContent='Preparing private display copy…';try{if(f.size>25e6)throw Error('Choose an image smaller than 25 MB.');if(!['image/jpeg','image/png','image/webp','image/gif'].includes(f.type))throw Error('Choose a JPEG, PNG, WebP or GIF photo.');const bm=await createImageBitmap(f);const factor=Math.min(1,950/Math.max(bm.width,bm.height));const c=document.createElement('canvas');c.width=Math.max(1,Math.round(bm.width*factor));c.height=Math.max(1,Math.round(bm.height*factor));const x=c.getContext('2d');x.fillStyle='#fffaf0';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0,c.width,c.height);bm.close();if(ticket!==photoTicket)return;photoData=c.toDataURL('image/jpeg',.75);if(photoData.length>800000)throw Error('Display copy too large. Choose another photo.');$('imageInfo').textContent='Ready · resized, metadata removed; original unchanged.'}catch(e){if(ticket!==photoTicket)return;photoData='';$('imageInfo').textContent=e.message}};
+ $('materialForm').onsubmit=e=>{e.preventDefault();
+  try{const kind=$('kind').value,text=$('materialText').value,voice=$('voice').value,old=book.materials.find(m=>m.id===editing);
+   const picture=kind==='photo'?photoData:kind==='drawing'?(drawingDirty?canvas.toDataURL('image/png'):drawOld):'';
+   const link=activeSide==='today'?$('invLink').value||null:null;
+   if(!picture&&kind!=='note')throw Error('Choose a photo or draw something first.');
+   if(kind==='note'&&!text.trim())throw Error('Write something first, or leave the page blank.');
+   change(b=>{
+    let m=old?b.materials.find(x=>x.id===editing):W.makeMaterial(b,spread,activeSide,kind,voice,text,picture,link);
+    Object.assign(m,{voice,text,image:picture,invitation:link,replyTo:$('replyLink').value||null,w:Number($('width').value),rotation:Number($('rotation').value),x:Number($('posX').value),y:Number($('posY').value),color:$('color').value});
+    if(!old)b.materials.push(m)
+   })&&closeDialog('materialDialog')
+  }catch(e){$('materialError').textContent=e.message}
+ };
+ $('removeMaterial').onclick=()=>{if(editing&&confirm('Remove this scrap from the book? This does not modify any original photo.')){if(change(b=>{b.materials=b.materials.filter(m=>m.id!==editing);b.materials.forEach(m=>{if(m.replyTo===editing)m.replyTo=null})}))closeDialog('materialDialog')}};
+ $('landingDemo').onclick=()=>{if(book&&!confirmReplace())return;const b=W.createBook('A little fictional afternoon',4,W.seeds[0]);b.voices[0].name='Mira';b.voices[1].name='Sol';b.invitations=W.deal(b,0,'fictional-window-001','2026-12-27T12:00:00Z');b.invitations[0].status='accepted';
+  const a=W.makeMaterial(b,0,'tomorrow','note',b.voices[0].id,'A word for the weather inside?');a.x=7;a.y=8;a.rotation=-4;a.color='cream';b.materials.push(a);
+  const c=W.makeMaterial(b,0,'tomorrow','note',b.voices[1].id,'What if we make a small dictionary of things nobody has named?');c.x=28;c.y=48;c.w=65;c.rotation=3;c.color='rose';b.materials.push(c);
+  const d=W.makeMaterial(b,0,'today','note',b.voices[0].id,'mosslight\n\nThe green color a window gets after rain.','',b.invitations[0].id);d.x=9;d.y=12;d.rotation=-3;d.color='sage';b.materials.push(d);
+  const f=W.makeMaterial(b,0,'today','note',b.voices[1].id,'puddlemoon\n\nA little piece of sky you can step around.');f.x=26;f.y=51;f.rotation=4;f.color='blue';f.replyTo=d.id;b.materials.push(f);spread=0;commit(b);status('Fictional sample only · not a record of real life. Saved on this device.')};
+window.WSBook={current:()=>book,spread:()=>spread,status,download,addVoice:name=>{if(typeof name!=='string'||!name.trim()||name.length>60)return false;return change(b=>b.voices.push({id:W.uuid(),name:name.trim()}))},openScrap:(text,actor,side='today',kind='note')=>{openMaterial(side,null,text);if(actor)$('voice').value=actor;$('kind').value=kind;kindChange();}};
+})();
+
+(()=>{
+ const $=id=>document.getElementById(id), E=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+ const B=(text,fn,cls)=>{const b=E('button',text,cls);b.type='button';b.onclick=fn;return b};
+ const S=(s,options,value)=>{s.replaceChildren(...options.map(([v,t])=>{const o=E('option',t);o.value=v;return o}));if(value!==undefined&&options.some(x=>x[0]===value))s.value=value};
+ const key=id=>'windowseed-002.garden.'+id;
+ let state=null,book=null,blocking=false,currentTab='compose',nodes=[],libs=[],parent=null,runId=null,slotId=null,share=null,received=null;
+ const msg=(m,err=false)=>{$('gardenStatus').textContent=m;$('gardenStatus').style.color=err?'#973b36':'#354f3c'};
+ function save(){try{localStorage.setItem(key(book.id),JSON.stringify(state));return true}catch(e){msg('Local garden save failed. Keep this window open and download a portable book backup now.',true);WSBook.status('Garden save failed. Download a portable book backup.',true);return false}}
+ function transaction(fn,success){if(blocking){msg('Unreadable local garden: restore a portable 002 book before editing.',true);return false}try{const next=Garden.copy(state);const result=fn(next);state=Garden.validateState(next,book);const durable=save();render();if(durable&&success)msg(typeof success==='function'?success(result):success);return result??true}catch(e){msg(e.message,true);return false}}
+ function ensure(b){if(!b)return;if(book?.id===b.id){book=b;return}book=b;blocking=false;runId=null;slotId=null;try{const raw=localStorage.getItem(key(book.id));state=raw?Garden.validateState(JSON.parse(raw),book):Garden.newGarden(book)}catch(e){state=Garden.newGarden(book);blocking=true;WSBook.status('Saved garden could not be read. Restore a portable 002 book before editing.',true)}resetDraft(false)}
+ window.GardenDesk={bookChanged(b){ensure(b);if($('gardenDialog').open)render()},exportBook(b){ensure(b);if(blocking)throw Error('Garden cannot be read. Restore a 002 backup before exporting.');return state.versions.length||state.runs.length||state.held.length?Garden.pack(b,state):W.validateBook(b)},restore(s,b){book=b;state=Garden.validateState(s,b);blocking=false;runId=state.runs.at(-1)?.id??null;slotId=null;save();render();WSBook.status('Private book and garden restored. No remote access.') }};
+ Object.assign(window.GardenDesk,{
+  snapshot(){ensure(WSBook.current());if(blocking)throw Error('Your earlier play could not be read. Open a saved portable book before changing it.');return {book:Garden.copy(book),garden:Garden.copy(state)}},
+  begin(game,actors){ensure(WSBook.current());const out=transaction(s=>{const clean=Garden.validate(game);Garden.compile(clean);let v=s.versions.find(x=>Garden.canonical(x.game)===Garden.canonical(clean));if(!v)v=Garden.addVersion(s,clean);return Garden.startRun(s,v.id,actors)},'Play opened. Both voices can choose for themselves.');if(!out)throw Error($('gardenStatus').textContent);runId=out.id;return Garden.copy(out)},
+  beginVersion(version,actors){ensure(WSBook.current());const out=transaction(s=>Garden.startRun(s,version,actors),'Play opened.');if(!out)throw Error($('gardenStatus').textContent);runId=out.id;return Garden.copy(out)},
+  record(run,change){ensure(WSBook.current());const out=transaction(s=>Garden.append(s,run,book,change),'Participant choice recorded.');if(!out)throw Error($('gardenStatus').textContent);return Garden.copy(out)},
+  preview(game){return Garden.compile(game)},
+  receive(game){ensure(WSBook.current());const out=transaction(s=>Garden.addVersion(s,game),'Game definition received only.');if(!out)throw Error($('gardenStatus').textContent);return Garden.copy(out)},
+  holdReceived(title,raw,reason){ensure(WSBook.current());const out=transaction(s=>{if(s.held.length>=10||raw.length>45000)throw Error('Held shelf is full or the text is too large.');s.held.push({title:title.slice(0,120),raw,reason:reason.slice(0,600),at:new Date().toISOString()});return true},'Received data held. It has not become a rule.');if(!out)throw Error($('gardenStatus').textContent);return true},
+  openAdvanced(){ensure(WSBook.current());$('gardenDialog').showModal();setTab(currentTab)}
+ });
+ function setTab(t){currentTab=t;for(const name of ['compose','play','shelf']){$(name+'Panel').hidden=t!==name;$('garden'+name[0].toUpperCase()+name.slice(1)).setAttribute('aria-pressed',String(t===name))}render()}
+ $('gardenCompose').onclick=()=>setTab('compose');$('gardenPlay').onclick=()=>setTab('play');$('gardenShelf').onclick=()=>setTab('shelf');
+ $('openGarden').onclick=()=>{ensure(WSBook.current());$('gardenDialog').showModal();setTab(currentTab);msg(blocking?'Restore a readable private 002 book before editing.':'Choose a move, leave a slot open, or nest something you made.',blocking)};
+ $('closeGarden').onclick=()=>$('gardenDialog').close();
+ const roleLabels={SELF:'First voice',OTHER:'Other voice',EITHER:'Either voice'};
+ S($('gameRole'),Garden.ROLES.map(v=>[v,roleLabels[v]]));S($('gameOp'),Object.keys(Garden.OPS).map(x=>[x,x]));function types(){S($('gameType'),Garden.OPS[$('gameOp').value].map(x=>[x,x]));if($('gameOp').value==='OFFER')$('gameType').value='PHRASE'}$('gameOp').onchange=types;types();
+ function resetDraft(draw=true){nodes=[];libs=[];parent=null;$('gameTitle').value='';$('gamePrompt').value='';$('geometry').value='sequence';$('rounds').value='1';$('gamePlan').replaceChildren();$('gameAst').value='';if(draw)renderDraft()}
+ function loadDraft(game,version=null){Garden.compile(game);parent=version;libs=Garden.copy(game.library);$('gameTitle').value=game.title;let root=Garden.copy(game.root);$('rounds').value=root.kind==='repeat'?String(root.count):'1';if(root.kind==='repeat')root=root.body;if(root.kind==='sequence'||root.kind==='parallel'){$('geometry').value=root.kind;nodes=root.children}else{$('geometry').value='sequence';nodes=[root]}renderDraft();preview(false)}
+ function makeDraft(){let root=$('geometry').value==='parallel'?Garden.par(...nodes):Garden.seq(...nodes);if(Number($('rounds').value)>1)root=Garden.repeat(Number($('rounds').value),root);return Garden.make($('gameTitle').value.trim(),root,Garden.closure(root,libs))}
+ function label(x){return x.kind==='slot'?roleLabels[x.role]+' · '+x.op+' '+x.type+' · '+x.prompt:x.kind==='ref'?'Nest · '+x.name:x.kind==='rest'?'Rest · wait or pass':x.kind==='repeat'?'Repeat '+x.count+' × '+label(x.body):x.kind+' ('+x.children.length+' moves)'}
+ function renderDraft(){
+  $('draftNodes').replaceChildren(...nodes.map((node,i)=>{const d=E('div',undefined,'garden-card');d.append(E('p',String(i+1)+'. '+label(node)),B('↑',()=>{if(i>0){[nodes[i],nodes[i-1]]=[nodes[i-1],nodes[i]];renderDraft()}}),B('↓',()=>{if(i<nodes.length-1){[nodes[i],nodes[i+1]]=[nodes[i+1],nodes[i]];renderDraft()}}),B('Remove',()=>{nodes.splice(i,1);renderDraft()}));return d}));
+  $('draftParent').textContent=parent?'New variation · earlier play stays bound to the parent version.':'New game definition';
+  $('gamePlan').replaceChildren();
+  const choices=[['word','Word Garden (specimen)'],['echo','Image Echo (specimen)'],...state?.versions?.map(v=>['v:'+v.id,v.game.title+' · version '+v.id.slice(0,6)])??[],...state?.frozen?.map(f=>['f:'+f.name,'Frozen · '+f.name])??[]];S($('nestChoice'),choices,$('nestChoice').value);
+  try{$('gameAst').value=JSON.stringify(makeDraft(),null,2)}catch(e){$('gameAst').value=''}
+ }
+ function preview(show=true){try{const game=makeDraft(),plan=Garden.compile(game);$('gameAst').value=JSON.stringify(game,null,2);$('gamePlan').replaceChildren(...plan.slots.map(x=>E('span','t'+x.at+' · '+label(x.expr),'garden-chip')));if(show)msg(plan.slots.length+' open slots / rests · no contributions generated. Native metaCARP compiled the structure.');return game}catch(e){if(show)msg(e.message,true);return null}}
+ $('addGameSlot').onclick=()=>{if(nodes.length>=8)return msg('This group supports eight moves. Nest a game to combine more.',true);const p=$('gamePrompt').value.trim();if(!p)return msg('Write the invitation first.',true);nodes.push(Garden.slot($('gameRole').value,$('gameOp').value,$('gameType').value,p));$('gamePrompt').value='';renderDraft()};
+ $('addGameRest').onclick=()=>{if(nodes.length<8){nodes.push(Garden.rest());renderDraft()}else msg('This group is full.',true)};
+ $('loadWord').onclick=()=>loadDraft(Garden.word);$('loadEcho').onclick=()=>loadDraft(Garden.echo);$('loadBoth').onclick=()=>loadDraft(Garden.combined);$('clearDraft').onclick=()=>resetDraft();
+ for(const k of ['geometry','rounds','gameTitle'])$(k).onchange=()=>renderDraft();
+ function addLib(entry){const a=libs.find(x=>x.name===entry.name);if(a&&Garden.canonical(a.root)!==Garden.canonical(entry.root))throw Error('A dependency name conflicts. Choose a different instrument.');if(!a)libs.push(Garden.copy(entry))}
+ $('addNested').onclick=()=>{try{if(nodes.length>=8)throw Error('This group is full.');const s=$('nestChoice').value;let game,name;
+  if(s==='word'){game=Garden.word;name='word-garden'}else if(s==='echo'){game=Garden.echo;name='image-echo'}else if(s.startsWith('v:')){let v=state.versions.find(x=>x.id===s.slice(2));game=v.game;name='game-'+v.id.replace(/[^a-z0-9]/gi,'').slice(0,30).toLowerCase()}else if(s.startsWith('f:')){const f=state.frozen.find(x=>x.name===s.slice(2));game=Garden.make(f.name,f.root,f.library);name=f.name}else throw Error('Choose a named composition.');
+  const previous=Garden.copy(libs);try{game.library.forEach(addLib);addLib({name,root:game.root})}catch(e){libs=previous;throw e}nodes.push(Garden.ref(name));renderDraft()
+ }catch(e){msg(e.message,true)}};
+ $('applyAst').onclick=()=>{try{const raw=$('gameAst').value;if(raw.length>45000)throw Error('Expression too large.');loadDraft(JSON.parse(raw),parent);msg('Validated declarative expression loaded.')}catch(e){msg(e.message,true)}};
+ $('previewGame').onclick=()=>preview();
+ $('keepGame').onclick=()=>{const game=preview();if(!game)return;const result=transaction(s=>Garden.addVersion(s,game,parent),'New version saved. Existing play is unchanged.');if(result){parent=result.id;setTab('shelf')}};
+ function renderShelf(){
+  $('versionShelf').replaceChildren(...state.versions.map((v,i)=>{const d=E('div',undefined,'garden-card');d.append(E('h3',v.game.title+' · v'+(i+1)),E('p',v.parent?'Variation of '+(state.versions.findIndex(p=>p.id===v.parent)+1):'Original local version','small muted'),E('p',Garden.compile(v.game).slots.length+' open slots / rests · definition only','small'));
+   const buttons=E('div',undefined,'tools');buttons.append(B('Play',()=>{setTab('play');$('playVersion').value=v.id}),B('Propose variation',()=>{loadDraft(v.game,v.id);setTab('compose');msg('Edit the new version; the previous play remains unchanged.')}),B('Freeze as instrument',()=>{const name=prompt('Name this reusable operation (lowercase, hyphens, 1–33 characters).');if(!name)return;const author=prompt('Choose the voice number: '+book.voices.map((a,i)=>(i+1)+': '+a.name).join(', '));const a=book.voices[Number(author)-1];if(!a)return msg('Choose an explicit author.',true);transaction(s=>Garden.addFrozen(s,v.id,name.trim(),a.id),'Reusable named instrument frozen. No automatic tradition claim.')}),B('Share clean game',()=>showShare(v.game,false)));d.append(buttons);return d}));
+  if(!state.versions.length)$('versionShelf').append(E('p','No games saved yet. Compose a game first.','muted'));
+  $('frozenShelf').replaceChildren(...state.frozen.map(f=>{const d=E('div',undefined,'garden-card');d.append(E('h3',f.name),E('p','Frozen from a particular game version. Ready to nest; not a learned or verified tradition.'),B('Nest in draft',()=>{setTab('compose');$('nestChoice').value='f:'+f.name;$('addNested').click()}));return d}));
+  $('heldShelf').replaceChildren(...state.held.map(h=>{const d=E('div',undefined,'garden-card');d.append(E('p',h.title+' · '+h.reason),E('pre',h.raw,'garden-ast'));return d}));
+ }
+ function showShare(game,isIncoming){Garden.compile(game);share=isIncoming?null:Garden.copy(game);received=isIncoming?Garden.copy(game):null;$('gameShareTitle').textContent=isIncoming?'A game has arrived':'Share a clean game';$('gameShareExplanation').textContent=isIncoming?'Receiving does not activate or play this game. Choose to keep its definition in your own shelf, or leave it.':'Only the definitions and their dependency closure travel. Review the wording for personal information.';$('gameShareBody').textContent=JSON.stringify(game,null,2);$('gameShareConfirm').textContent=isIncoming?'Receive definition only':'Download game';$('gameShare').showModal()}
+ $('gameShareCancel').onclick=()=>$('gameShare').close();$('gameShareConfirm').onclick=()=>{if(received){if(transaction(s=>Garden.addVersion(s,received),'Definition received. No participant has joined or played.'))$('gameShare').close()}else if(share){let name=share.title.replace(/[^a-z0-9]+/gi,'-').slice(0,60)||'game';WSBook.download(share,name+'.windowseed-game.json');$('gameShare').close()}};
+ $('importGame').onclick=()=>$('gameFile').click();$('gameFile').onchange=async()=>{const f=$('gameFile').files[0];try{if(!f)return;if(f.size>65000)throw Error('Game file is over the import limit.');let raw=await f.text();try{showShare(JSON.parse(raw),true)}catch(e){if(raw.length<=45000&&confirm('This does not validate as an executable game. Preserve the original text privately as held data?'))transaction(s=>{if(s.held.length>=10)throw Error('Held shelf full.');s.held.push({title:f.name.slice(0,120),raw,reason:e.message.slice(0,600),at:new Date().toISOString()})},'Unsupported input held as text, never executed.');else msg('Game held: '+e.message,true)}}catch(e){msg(e.message,true)}finally{$('gameFile').value=''}};
+ const voiceName=id=>book.voices.find(v=>v.id===id)?.name??'Unknown voice';
+ function renderPlay(){
+  S($('playVersion'),state.versions.map((v,i)=>[v.id,v.game.title+' · v'+(i+1)]),$('playVersion').value);
+  const voices=book.voices.map(v=>[v.id,v.name]);S($('firstActor'),voices,$('firstActor').value||voices[0]?.[0]);S($('secondActor'),voices,$('secondActor').value||voices[1]?.[0]);if($('secondActor').value===$('firstActor').value&&voices.length>1)$('secondActor').value=voices.find(x=>x[0]!==$('firstActor').value)[0];
+  if(!runId||!state.runs.some(r=>r.id===runId))runId=state.runs.at(-1)?.id??null;
+  S($('runChoice'),state.runs.map((r,i)=>[r.id,state.versions.find(v=>v.id===r.version).game.title+' · play '+(i+1)+(r.branch?' · branch':'')]),runId);
+  for(const x of ['runInfo','joinControls','runControls','frontier','playHistory'])$(x).replaceChildren();$('contributionForm').hidden=true;
+  let r=state.runs.find(x=>x.id===runId);if(!r){$('runInfo').textContent='No play yet. Open a saved game when you feel like it.';return}
+  const p=Garden.project(state,r,book),v=state.versions.find(x=>x.id===r.version);
+  $('runInfo').append(E('h3',v.game.title),E('p',p.stopped?'Stopped voluntarily.':p.complete?'All invitations disposed of; no claim about a lived experience.':p.paused?'Resting. The open invitations remain.':p.consumed+' / '+p.plan.slots.length+' slots disposed of.'),E('p','First: '+voiceName(p.actors.SELF)+' · Other: '+voiceName(p.actors.OTHER),'small muted'),E('p',r.branch?'Branch of an earlier contribution.':'Independent play.','small'));
+  if(!p.stopped){
+   for(const actor of [p.actors.SELF,p.actors.OTHER]){const line=E('div',undefined,'garden-card');line.append(E('p',voiceName(actor)+' · '+(p.dispositions[actor]??'undecided')),B('Accept for '+voiceName(actor),()=>act('join',actor)),B('Decline for '+voiceName(actor),()=>act('leave',actor)));$('joinControls').append(line)}
+   const accepted=[p.actors.SELF,p.actors.OTHER].filter(a=>p.dispositions[a]==='accepted');if(accepted.length){let controlActor=accepted.includes($('playActor').value)?$('playActor').value:accepted[0];$('runControls').append(E('span','As '+voiceName(controlActor)+':','small'),B('Exchange roles',()=>act('swap',controlActor)),B(p.paused?'Return from rest':'Rest for now',()=>act(p.paused?'resume':'pause',controlActor)),B('Stop play',()=>act('stop',controlActor)))}
+  }
+  if(!p.frontier.some(x=>x.id===slotId))slotId=p.frontier[0]?.id??null;
+  for(const x of p.frontier){const e=E('div',undefined,'garden-card');e.append(E('h3',x.expr.kind==='rest'?'A little rest':label(x.expr)),E('p','Open · nothing has happened yet','small muted'),B(slotId===x.id?'Selected':'Choose slot',()=>{slotId=x.id;renderPlay()},slotId===x.id?'primary':''));$('frontier').append(e)}
+  if(!p.frontier.length)$('frontier').append(E('p',p.paused?'The game will be here when you return.':p.stopped?'You stopped. Nothing is owed.':'No open slots.', 'muted'));
+  const selected=p.frontier.find(x=>x.id===slotId);
+  if(selected){$('contributionForm').hidden=false;const x=selected.expr,allowed=x.kind==='rest'||x.role==='EITHER'?[p.actors.SELF,p.actors.OTHER]:[p.actors[x.role]];S($('playActor'),allowed.map(a=>[a,voiceName(a)]),$('playActor').value);fillMaterials();$('submitContribution').disabled=x.kind==='rest';$('unresolvedContribution').disabled=x.kind==='rest';$('playText').placeholder='A contribution, not a generated response.'}
+  for(const e of r.events){const d=E('div',undefined,'garden-event');d.append(E('strong',voiceName(e.actor)+' · '+e.action),E('small',e.slot??'game choice'));if(e.content)d.append(E('p',e.content));if(e.material){const m=book.materials.find(x=>x.id===e.material);d.append(E('p',m?'Linked scrap · '+m.kind+' · '+m.text:'Linked scrap no longer present in this book.','small muted'))}
+   if(e.action==='contribute'){if(e.content)d.append(B('Place words in book',()=>{$('gardenDialog').close();WSBook.openScrap(e.content,e.actor)}));d.append(B('Branch from here',()=>{const out=transaction(s=>Garden.startRun(s,r.version,p.actors,{run:r.id,event:e.id}),'New independent branch; previous play preserved.');if(out){runId=out.id;slotId=null;renderPlay()}}))}
+   $('playHistory').append(d)
+  }
+ }
+ function fillMaterials(){const actor=$('playActor').value;S($('playMaterial'),[['','No linked scrap'],...book.materials.filter(m=>m.voice===actor).map(m=>[m.id,m.kind+' · '+(m.text||'untitled').slice(0,60)])],$('playMaterial').value)}
+ $('playActor').onchange=fillMaterials;$('runChoice').onchange=()=>{runId=$('runChoice').value;slotId=null;renderPlay()};$('startPlay').onclick=()=>{const out=transaction(s=>Garden.startRun(s,$('playVersion').value,{SELF:$('firstActor').value,OTHER:$('secondActor').value}),'Play opened. The two voices can decide independently.');if(out){runId=out.id;slotId=null;renderPlay()}};
+ function act(action,actor,slot=null,content='',material=null){const r=transaction(s=>Garden.append(s,runId,book,{action,actor,slot,content,material}),action==='unresolved'?'Original material retained as unresolved. Slot remains open.':'Recorded a participant choice.');if(r){$('playText').value='';$('playMaterial').value='';renderPlay()}}
+ $('submitContribution').onclick=()=>act('contribute',$('playActor').value,slotId,$('playText').value,$('playMaterial').value||null);
+ $('unresolvedContribution').onclick=()=>act('unresolved',$('playActor').value,slotId,$('playText').value,$('playMaterial').value||null);
+ $('declineSlot').onclick=()=>act('decline',$('playActor').value,slotId);$('passRest').onclick=()=>act('pass',$('playActor').value,slotId);
+ function render(){if(!state)return;if(currentTab==='compose')renderDraft();else if(currentTab==='shelf')renderShelf();else renderPlay()}
+ ensure(WSBook.current());
+})();
+
+// WINDOWSEED 003 — a quiet access layer. No second grammar, event log, or book format.
+(()=>{
+ const $=id=>document.getElementById(id), E=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x};
+ const B=(text,fn,cls,id)=>{const x=E('button',text,cls);x.type='button';if(id)x.id=id;x.onclick=()=>{try{error('');fn()}catch(e){error(e.message)}};return x};
+ const error=t=>{$('porchError').textContent=t};
+ const root=$('porchBody'),dialog=$('porchDialog');
+ let runId=null,slotId=null,actorId=null,bookId=null,setupGame=null,setupVersion=null,lastEvent=null;
+ const plainTypes={PHRASE:'Write a phrase',WORD:'Write a word',QUESTION:'Ask a question',IMAGE:'Show a photograph',DRAWING:'Draw something',MEMORY:'Tell a memory',EXPERIENCE:'Describe a moment',UNKNOWN:'Bring something unexpected'};
+ const get=()=>GardenDesk.snapshot();
+ function resetBody(title,lead){root.replaceChildren(E('h2',title));if(lead)root.append(E('p',lead,'lead'));error('')}
+ function row(...elements){const d=E('div',undefined,'porch-bottom');d.append(...elements);return d}
+ function card(title,subtitle,fn,id){const x=B('',fn,'porch-option',id);x.append(E('strong',title),E('span',subtitle));return x}
+ function opts(id,options,initial){const sel=E('select');sel.id=id;for(const [v,t] of options){const o=E('option',t);o.value=v;sel.append(o)}if(initial!==undefined)sel.value=initial;return sel}
+ function labeled(id,title,field){const d=E('div');let label=E('label',title);label.htmlFor=id;d.append(label,field);return d}
+ function voiceName(book,id){return book.voices.find(x=>x.id===id)?.name||'Unknown voice'}
+ function open(){if(!dialog.open)dialog.showModal()}
+ function close(){if(dialog.open)dialog.close()}
+ function findRun(s,id){return s.garden.runs.find(r=>r.id===id)}
+ function openRun(s){return s.garden.runs.slice().reverse().find(r=>{const p=Garden.project(s.garden,r,s.book);return !p.stopped&&!p.complete})}
+ function refresh(){
+  const b=WSBook.current();if(!b)return;
+  if(bookId!==b.id){bookId=b.id;runId=null;slotId=null;actorId=null;lastEvent=null}
+  try{let s=get(),r=openRun(s);$('porchPlay').textContent=r?'Return to our game':'Let’s play a little';$('porchGreeting').textContent=r?'There’s a little game waiting.':'What feels good today?';$('porchResumeText').textContent=r?'Pick up where you left off, or leave the page quiet.':'Make something together, keep a little moment, or leave it blank.'}catch(e){$('porchPlay').textContent='Open our book';$('porchResumeText').textContent='A saved game needs attention. Your scrapbook remains available.'}
+ }
+ const oldChanged=GardenDesk.bookChanged;GardenDesk.bookChanged=b=>{oldChanged(b);refresh()};
+ const oldRestore=GardenDesk.restore;GardenDesk.restore=(s,b)=>{oldRestore(s,b);refresh()};
+ $('bookToolsToggle').onclick=()=>{const hide=$('workspace').classList.toggle('quiet-mode');$('bookToolsToggle').textContent=hide?'More book tools':'Hide book tools';$('bookToolsToggle').setAttribute('aria-expanded',String(!hide))};
+ $('porchClose').onclick=()=>{close();refresh()};
+ $('porchPlay').onclick=()=>{try{open();const s=get();const r=openRun(s);if(r){runId=r.id;slotId=null;actorId=null;showTurn()}else menu()}catch(e){error(e.message)}};
+ function momentMenu(side){
+  open();resetBody(side==='today'?'What would you like to keep?':'What might tomorrow hold?',side==='today'?'Only what you want. Nothing needs to be recorded.':'A thought, an invitation, or something that has not happened yet.');
+  const box=E('div',undefined,'porch-menu');for(const [title,description,kind] of [['A few words','A thought, conversation, list or private joke.','note'],['A photograph','Choose one you already have permission to keep.','photo'],['A little drawing','A sketch, a shape, a mark.','drawing']])box.append(card(title,description,()=>{close();WSBook.openScrap('',null,side,kind)},'moment-'+kind));
+  root.append(box,row(B('Leave the page empty',close,'quiet')));
+ }
+ $('porchMoment').onclick=()=>momentMenu('today');$('porchInvite').onclick=()=>momentMenu('tomorrow');
+ function menu(){
+  open();const s=get();resetBody('What shall we play?','There is no right answer. Pick something that feels inviting.');
+  const box=E('div',undefined,'porch-menu');box.append(card('Trade words','One person begins. The other answers with the first thing that comes to mind.',()=>setup(Garden.word),'chooseWords'),card('A picture becomes a word','Share a photograph, find a word, and answer with a drawing.',()=>setup(Garden.echo),'choosePictures'),card('Make up our own game','Two little invitations. Give them a name, then see where they lead.',ownGame,'chooseOwn'),card('Just sit here','A quiet page, without rules or tasks.',()=>{close();refresh()},'chooseQuiet'));root.append(box,row(B('Someone gave us a game',()=>$('porchGameFile').click(),'quiet','porchReceive')));
+  if(s.garden.versions.length){const details=E('details');details.append(E('summary','Games we’ve already made'));const list=E('div',undefined,'porch-menu');for(const v of s.garden.versions)list.append(card(v.game.title,'Open a fresh play from this saved game.',()=>setup(v.game,v.id)));details.append(list);root.append(details)}
+  if(s.garden.runs.length){const d=E('details');d.append(E('summary','Earlier games and unfinished moments'));for(const r of s.garden.runs.slice().reverse()){const v=s.garden.versions.find(x=>x.id===r.version);const p=Garden.project(s.garden,r,s.book);d.append(row(B(v.game.title+' · '+(p.stopped?'stopped':p.complete?'finished':p.paused?'resting':'waiting'),()=>{runId=r.id;slotId=null;actorId=null;showTurn()})))}root.append(d)}
+ }
+ $('porchGameFile').onchange=async()=>{
+  const f=$('porchGameFile').files[0];if(!f)return;
+  try{if(f.size>65000)throw Error('This game file is too large.');const raw=await f.text();
+   try{const game=Garden.validate(JSON.parse(raw)),plan=GardenDesk.preview(game);resetBody('Someone left a game for us.','Choose whether to keep the invitation. No one has agreed to play it yet.');root.append(E('h3',game.title));const slips=E('div',undefined,'porch-note');for(const x of plan.slots)slips.append(E('p',x.expr.kind==='rest'?'A quiet rest.':x.expr.prompt));root.append(slips,row(B('Keep this game',()=>{const v=GardenDesk.receive(game);setup(v.game,v.id)},'primary','porchKeepGame'),B('Leave it',menu,'quiet')))}
+   catch(e){resetBody('This game is still a mystery.','We do not know how to play this yet. You can keep the original words without turning them into an executable rule.');root.append(E('p',e.message,'porch-soft'),row(B('Keep the unopened note',()=>{GardenDesk.holdReceived(f.name,raw,e.message);menu()},'','porchHoldGame'),B('Leave it',menu,'quiet')))}
+  }catch(e){error(e.message)}finally{$('porchGameFile').value=''}
+ };
+ function ownGame(){
+  resetBody('Make a little game','Write two things you would enjoy offering each other. Leave the exact responses up to the people who play.');
+  const title=E('input');title.id='ownTitle';title.maxLength=100;title.placeholder='A name for this game';
+  const p1=E('textarea');p1.id='ownPrompt1';p1.maxLength=500;p1.placeholder='First, you could…';
+  const p2=E('textarea');p2.id='ownPrompt2';p2.maxLength=500;p2.placeholder='Then, the other person could…';
+  const a=opts('ownMaterial1',Object.entries(plainTypes),'PHRASE'),b=opts('ownMaterial2',Object.entries(plainTypes),'PHRASE');
+  root.append(labeled('ownTitle','What shall we call it?',title),labeled(a.id,'The first person might',a),labeled(p1.id,'Their invitation',p1),labeled(b.id,'The other person might',b),labeled(p2.id,'Their invitation',p2));
+  const more=E('details');more.append(E('summary','A little twist'));const times=opts('ownRounds',[['1','Once'],['2','Twice'],['3','Three times'],['4','Four times']],'1'),simultaneous=opts('ownGeometry',[['sequence','One after the other'],['parallel','Both at once']],'sequence');more.append(labeled(times.id,'How often?',times),labeled(simultaneous.id,'How do we take turns?',simultaneous));root.append(more);
+  root.append(row(B('Let’s try it',()=>{const name=title.value.trim(),one=p1.value.trim(),two=p2.value.trim();if(!name||!one||!two)throw Error('Give the game a name and two invitations.');const first=Garden.slot('SELF','OFFER',a.value,one),second=Garden.slot('OTHER','ANSWER',b.value,two);let expr=simultaneous.value==='parallel'?Garden.par(first,second):Garden.seq(first,second);if(Number(times.value)>1)expr=Garden.repeat(Number(times.value),expr);const game=Garden.make(name,expr);GardenDesk.preview(game);setup(game)},'primary','ownContinue'),B('Back',menu,'quiet')));
+ }
+ function setup(game,version=null,previous=null){
+  setupGame=Garden.copy(game);setupVersion=version;
+  const {book}=get();resetBody(game.title,'Who is here? Each person will decide whether to join when their invitation arrives.');
+  const names=book.voices.map(v=>[v.id,v.name]),a=opts('porchFirst',names,previous?.SELF??names[0]?.[0]),b=opts('porchOther',names,previous?.OTHER??names[1]?.[0]);
+  const pair=E('div',undefined,'porch-names');pair.append(labeled(a.id,'First person',a),labeled(b.id,'Other person',b));root.append(pair);
+  root.append(row(B('Add a name',()=>{const name=prompt('What would this person like to be called in the book?');if(name&&name.trim()){if(!WSBook.addVoice(name))throw Error('Could not add that name.');setup(game,version,{SELF:a.value,OTHER:b.value})}},'quiet'),B('Open our game',()=>{if(a.value===b.value)throw Error('Choose two different voices.');const r=setupVersion?GardenDesk.beginVersion(setupVersion,{SELF:a.value,OTHER:b.value}):GardenDesk.begin(setupGame,{SELF:a.value,OTHER:b.value});runId=r.id;slotId=null;actorId=null;lastEvent=null;refresh();showTurn()},'primary','porchBegin'),B('Back',menu,'quiet')));
+ }
+ function act(action,actor,slot=null,content='',material=null){const e=GardenDesk.record(runId,{action,actor,slot,content,material});if(action==='contribute')lastEvent=e.id;refresh();showTurn();return e}
+ function history(s,r){
+  const contrib=r.events.filter(e=>e.action==='contribute'||e.action==='unresolved');if(!contrib.length)return;
+  const d=E('details',undefined,'porch-history');d.append(E('summary','Our words and moments ('+contrib.length+')'));
+  for(const e of contrib){const line=E('div',undefined,'porch-note');line.append(E('div',voiceName(s.book,e.actor)+(e.action==='unresolved'?' · left open':''),'eyebrow'));if(e.content)line.append(E('p',e.content));if(e.material){const m=s.book.materials.find(m=>m.id===e.material);line.append(E('p',m?m.kind+' · '+(m.text||'already on a page'):'Earlier scrap no longer here.'))}if(e.action==='contribute'&&e.content)line.append(B('Put these words in the book',()=>{close();WSBook.openScrap(e.content,e.actor,'today','note')},'quiet'));d.append(line)}root.append(d)
+ }
+ function showTurn(){
+  const s=get(),r=findRun(s,runId);if(!r)return menu();const v=s.garden.versions.find(x=>x.id===r.version),p=Garden.project(s.garden,r,s.book);
+  if(p.stopped||p.complete){resetBody(p.stopped?'A good place to stop.':'That was our little game.','Keep what you like. Leave the rest. The book is still yours.');history(s,r);root.append(row(B('Another little game',menu,'primary'),B('Share just the game',()=>share(v.game),'quiet'),B('Back to the book',()=>{close();refresh()},'quiet')));return}
+  if(p.paused){resetBody('A little rest','Nothing is lost while you wait.');const accepted=[p.actors.SELF,p.actors.OTHER].filter(x=>p.dispositions[x]==='accepted');if(accepted.length){const choice=opts('restVoice',accepted.map(x=>[x,voiceName(s.book,x)]));root.append(labeled('restVoice','Who is returning?',choice),row(B('Come back to it',()=>act('resume',choice.value),'primary','porchResume')))}root.append(row(B('Leave it for later',()=>{close();refresh()},'quiet'),B('Choose another game',menu,'quiet')));history(s,r);return}
+  if(!p.frontier.some(x=>x.id===slotId)){slotId=p.frontier[0]?.id??null;actorId=null}
+  const current=p.frontier.find(x=>x.id===slotId);if(!current){resetBody('An open page','No invitation is asking for anything right now.');root.append(row(B('Back to book',close,'primary')));return}
+  const expr=current.expr,allowed=expr.kind==='rest'||expr.role==='EITHER'?[p.actors.SELF,p.actors.OTHER]:[p.actors[expr.role]];
+  if(!allowed.includes(actorId))actorId=allowed.length===1?allowed[0]:null;
+  resetBody(v.game.title,'A little invitation, not an assignment.');
+  if(p.frontier.length>1){const alternatives=opts('openInvites',p.frontier.map(x=>[x.id,x.expr.kind==='rest'?'A little rest':x.expr.prompt]),slotId);alternatives.onchange=()=>{slotId=alternatives.value;actorId=null;showTurn()};root.append(labeled('openInvites','Two things are open; choose either.',alternatives))}
+  const slip=E('div',undefined,'porch-slip');slip.append(E('div',actorId?'A little note for '+voiceName(s.book,actorId):'A note for either person','eyebrow'),E('h3',expr.kind==='rest'?'Make room for a little quiet.':expr.prompt));root.append(slip);
+  if(!actorId){root.append(E('p','Who feels like taking this one?','porch-voice'),row(...allowed.map(x=>B(voiceName(s.book,x),()=>{actorId=x;showTurn()},'primary'))));history(s,r);return}
+  const who=voiceName(s.book,actorId);
+  const previous=r.events.slice().reverse().find(e=>e.action==='contribute');
+  if(previous){const note=E('div',undefined,'porch-note');note.append(E('div',voiceName(s.book,previous.actor)+' offered','eyebrow'));
+   if(previous.material){const m=s.book.materials.find(x=>x.id===previous.material);if(m?.image){const image=E('img');image.src=m.image;image.alt=m.text||m.kind+' from the book';image.className='porch-echo';note.append(image)}else note.append(E('p','An earlier scrap is no longer on this page.','small muted'))}
+   if(previous.content){note.append(E('p',previous.content),B('Put those words on a page',()=>{close();WSBook.openScrap(previous.content,previous.actor,'today','note')},'quiet','porchPinLast'))}root.append(note)
+  }
+  if(p.dispositions[actorId]!=='accepted'){
+   root.append(E('p',who+', would you like to play?','porch-voice'),row(B('Yes, I’m in',()=>act('join',actorId),'primary','porchJoin'),B('Not this one',()=>{if(p.dispositions[actorId]!=='declined')GardenDesk.record(runId,{actor:actorId,action:'leave'});act('decline',actorId,slotId)},'','porchNo'),B('Leave it for later',()=>{close();refresh()},'quiet')))
+  }else if(expr.kind==='rest'){
+   root.append(row(B('Take a breath',()=>act('pause',actorId),'primary','porchRest'),B('Ready for the next thing',()=>act('pass',actorId,slotId),'','porchNextRest')))
+  }else{
+   const type=expr.type,photo=type==='IMAGE'||type==='DRAWING',unsupported=['UNKNOWN','SOUND','OBJECT'].includes(type),text=E('textarea');text.id='porchResponse';text.maxLength=2000;text.placeholder=photo?'A few words if you like…':unsupported?'Describe whatever you found…':'Write whatever comes to mind…';let material;
+   if(photo){
+    const kind=type==='IMAGE'?'photo':'drawing',matches=s.book.materials.filter(m=>m.kind===kind&&m.voice===actorId);
+    material=opts('porchMaterial',[['','Choose a '+kind+' already in the book'],...matches.map(m=>[m.id,m.text||'Untitled '+kind])],'');root.append(labeled(material.id,'Choose something of yours',material));
+    root.append(row(B(type==='IMAGE'?'Add a photograph to the book':'Make a drawing in the book',()=>{const activeActor=actorId,activeKind=kind;close();$('materialDialog').addEventListener('close',()=>{open();showTurn()},{once:true});WSBook.openScrap('',activeActor,'today',activeKind)},'primary','porchAddScrap')))
+   }
+   root.append(labeled(text.id,photo?'An optional caption':unsupported?'What did you bring?':who+' · your words',text));
+   root.append(row(B(unsupported?'Keep it open':'That’s my contribution',()=>{if(photo&&!material.value)throw Error('Choose a '+(type==='IMAGE'?'photo':'drawing')+' first, or leave it for later.');if(!photo&&!text.value.trim())throw Error('Write something, or leave it blank.');act(unsupported?'unresolved':'contribute',actorId,slotId,text.value,photo?material.value:null)},'primary','porchSubmit'),B('Pass this one',()=>act('pass',actorId,slotId),'','porchPass'),B('Something different',()=>{if(!text.value.trim()&&!(photo&&material.value))throw Error('Describe what you wish to keep, without having to classify it.');act('unresolved',actorId,slotId,text.value,photo?material.value||null:null)},'quiet','porchUnknown')));
+  }
+  const more=E('details',undefined,'porch-soft');more.append(E('summary','More choices'));
+  if(p.dispositions[actorId]==='accepted')more.append(row(B('Rest for now',()=>act('pause',actorId),'','porchPause'),B('Switch places',()=>{const a=actorId;actorId=null;act('swap',a)},''),B('Stop this game',()=>{if(confirm('Stop this play? Its earlier moments will stay.'))act('stop',actorId)},'')));
+  more.append(row(B('Choose another game',menu,'quiet'),B('Share just the game',()=>share(v.game),'quiet'),B('Back to the book',()=>{close();refresh()},'quiet')));root.append(more);history(s,r)
+ }
+ function share(game){
+  resetBody('Give someone the game','The rule can travel without your book, photographs, words, or who played.');
+  const p=GardenDesk.preview(game),box=E('div',undefined,'porch-note');for(const slot of p.slots){box.append(E('p',slot.expr.kind==='rest'?'A quiet rest.':slot.expr.prompt))}root.append(E('h3',game.title),box,E('p','Review the wording you put into the game. Only the invitations and named rules will travel.','porch-soft'),row(B('Download just the game',()=>{WSBook.download(Garden.validate(game),game.title.replace(/[^a-z0-9]+/gi,'-').slice(0,60)+'.windowseed-game.json');showTurn()},'primary','porchShare'),B('Back',showTurn,'quiet')));
+ }
+ refresh();
+})();
+
+</script></body></html>

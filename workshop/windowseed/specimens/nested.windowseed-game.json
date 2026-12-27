@@ -1,0 +1,77 @@
+{
+  "schema": "windowseed.game/v0",
+  "title": "A word becomes a picture",
+  "root": {
+    "kind": "sequence",
+    "children": [
+      {
+        "kind": "ref",
+        "name": "word-garden"
+      },
+      {
+        "kind": "rest"
+      },
+      {
+        "kind": "ref",
+        "name": "image-echo"
+      }
+    ]
+  },
+  "library": [
+    {
+      "name": "word-garden",
+      "root": {
+        "kind": "repeat",
+        "count": 2,
+        "body": {
+          "kind": "sequence",
+          "children": [
+            {
+              "kind": "slot",
+              "role": "SELF",
+              "op": "OFFER",
+              "type": "PHRASE",
+              "prompt": "Offer a phrase without deciding what it means."
+            },
+            {
+              "kind": "slot",
+              "role": "OTHER",
+              "op": "ASSOCIATE",
+              "type": "PHRASE",
+              "prompt": "Offer the first association that comes to mind."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "image-echo",
+      "root": {
+        "kind": "sequence",
+        "children": [
+          {
+            "kind": "slot",
+            "role": "SELF",
+            "op": "OFFER",
+            "type": "IMAGE",
+            "prompt": "Choose an image to offer."
+          },
+          {
+            "kind": "slot",
+            "role": "OTHER",
+            "op": "ASSOCIATE",
+            "type": "WORD",
+            "prompt": "Find a word in response to the image."
+          },
+          {
+            "kind": "slot",
+            "role": "SELF",
+            "op": "TRANSFORM",
+            "type": "DRAWING",
+            "prompt": "Make, or preserve, a drawing in response."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "baselineZipSHA256": "bb6558a630f8913e1e0794abfa370fc7c6e2a1e074a0476dabdbbe602298c9f1",
+  "members": [
+    {
+      "original": "WINDOWSEED-002/GRAMMAR-GARDEN-002-START.md",
+      "preservedAt": "GRAMMAR-GARDEN-002-START.md",
+      "sha256": "2ecb9df306fd49fc4e5083fb4c5f191b7007099ebd56b03fc7030e7b5da9f937"
+    },
+    {
+      "original": "WINDOWSEED-002/GRAMMAR-GARDEN-preview.png",
+      "preservedAt": "GRAMMAR-GARDEN-preview.png",
+      "sha256": "d26e6523c3ec639a47fb8beb9b6601ec5636273e68b2fb928d3efd538db5d5f9"
+    },
+    {
+      "original": "WINDOWSEED-002/GRAMMAR-QUARRY.md",
+      "preservedAt": "GRAMMAR-QUARRY.md",
+      "sha256": "6e969ba70281cad5e63e049e768a8e3509caed495e227deb9f27e8a2a7362927"
+    },
+    {
+      "original": "WINDOWSEED-002/IMAGE-ECHO-preview.png",
+      "preservedAt": "IMAGE-ECHO-preview.png",
+      "sha256": "b1531f64899742e65538fffc9455ac3b2318ec65037cdd70eecab688ab47f4a3"
+    },
+    {
+      "original": "WINDOWSEED-002/START-HERE.md",
+      "preservedAt": "prior-002/START-HERE.md",
+      "sha256": "c67e6bb5374fe5fe187fc1099cb8877f015cc92bf84d26c845c289d659886983"
+    },
+    {
+      "original": "WINDOWSEED-002/WINDOWSEED-preview.png",
+      "preservedAt": "WINDOWSEED-preview.png",
+      "sha256": "db16698ee4bad80b7f11dc1bc5c882d9ac060f1c6ad6a86e96d3505ba31f878b"
+    },
+    {
+      "original": "WINDOWSEED-002/WINDOWSEED.html",
+      "preservedAt": "prior-002/WINDOWSEED.html",
+      "sha256": "528c33ebeb935aad9b9181e708d4d7e1d641faab5e9d7c04a09c466fb923a995"
+    },
+    {
+      "original": "WINDOWSEED-002/acceptance-002-regression.txt",
+      "preservedAt": "acceptance-002-regression.txt",
+      "sha256": "7212e8e21944f7e83b4b47c5f4b82dcc6e0af8544b850ce461acb2d92fd435c7"
+    },
+    {
+      "original": "WINDOWSEED-002/acceptance-receipt.txt",
+      "preservedAt": "acceptance-receipt.txt",
+      "sha256": "7212e8e21944f7e83b4b47c5f4b82dcc6e0af8544b850ce461acb2d92fd435c7"
+    },
+    {
+      "original": "WINDOWSEED-002/acceptance.cjs",
+      "preservedAt": "acceptance.cjs",
+      "sha256": "638ed7bb4bb144ff78446d32eea66a55936f4d31f9bed35315a84e80e0408ee4"
+    },
+    {
+      "original": "WINDOWSEED-002/app.js",
+      "preservedAt": "prior-002/app.js",
+      "sha256": "9131ad795dfb77d5fd0c743092da32e48dcc3933cff5cbc95a122ebf1b31afd8"
+    },
+    {
+      "original": "WINDOWSEED-002/baseline-preservation.json",
+      "preservedAt": "baseline-preservation.json",
+      "sha256": "2470dee83686721c0a035373d893e4a336ab21d634b03fe8bd55a7834ad43c14"
+    },
+    {
+      "original": "WINDOWSEED-002/build.mjs",
+      "preservedAt": "prior-002/build.mjs",
+      "sha256": "6039cda2ba611a5cafaf68597c171c96afcb6aa40f242a9b42a59fd706272488"
+    },
+    {
+      "original": "WINDOWSEED-002/core.js",
+      "preservedAt": "core.js",
+      "sha256": "80c291d6db303979817a17f213d9dda3e5420b6ce6d63d3af12fa25c31e98ef2"
+    },
+    {
+      "original": "WINDOWSEED-002/cross-medium-receipt.json",
+      "preservedAt": "cross-medium-receipt.json",
+      "sha256": "771f268e8ce9e93a5077618ab57aef0f53c61974728cc5067534e0a1d4e4430e"
+    },
+    {
+      "original": "WINDOWSEED-002/cross-medium-receipt.txt",
+      "preservedAt": "cross-medium-receipt.txt",
+      "sha256": "17e5b35cf28042197b2a2cb323e71cf4b77ce7e4f348bdad06bb4041c911cb1c"
+    },
+    {
+      "original": "WINDOWSEED-002/cross-medium.cjs",
+      "preservedAt": "cross-medium.cjs",
+      "sha256": "860941a0ebf133314f7efdbda62417f0275b4b7bf1183b0de8b7f51807c5a4e5"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/CANNON-verify.mjs",
+      "preservedAt": "donors-002/CANNON-verify.mjs",
+      "sha256": "3d7826e14a27bb541b0342ef2e01e0bebc275cd6286ee285442b7c457ca979ae"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/GRAFT-visual-grammar-030.mjs",
+      "preservedAt": "donors-002/GRAFT-visual-grammar-030.mjs",
+      "sha256": "dcbf1b9450d363e617aaec8e16e2a559162df1b89c05e3c2527c528c2dbba740"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/MEMENTO-distinction-runtime.mjs",
+      "preservedAt": "donors-002/MEMENTO-distinction-runtime.mjs",
+      "sha256": "76ca9596314e621890a670aed780d00bd1a5918808e4414a368d6598d240fb02"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/MEMENTO-shared-tradition.mjs",
+      "preservedAt": "donors-002/MEMENTO-shared-tradition.mjs",
+      "sha256": "ac2c1112b2c2d91e1ecbb668abd2bfa21d31ffe4f46fdfd003d5e24236f4c8ae"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/MEMENTO-tradition-formation.mjs",
+      "preservedAt": "donors-002/MEMENTO-tradition-formation.mjs",
+      "sha256": "c9a9f6ba316f83928fc5fe8ca1bf9947e27ecd32283e3e53eb1480be9b62af76"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/MOTIF-grammar_invention.py",
+      "preservedAt": "donors-002/MOTIF-grammar_invention.py",
+      "sha256": "aab53ddf270182ad072780e5ec3b81f7c40188a2f49e113d04b46200ff4b6852"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/manifest.json",
+      "preservedAt": "donors-002/manifest.json",
+      "sha256": "da66ed26936af457552938d67bc8649363bbed74d7709a3fb7b433f1d64c96a2"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/metaCARP-core.js",
+      "preservedAt": "donors-002/metaCARP-core.js",
+      "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac"
+    },
+    {
+      "original": "WINDOWSEED-002/donors-002/reLATTE-quest-grammar.mjs",
+      "preservedAt": "donors-002/reLATTE-quest-grammar.mjs",
+      "sha256": "3fefc289f9882ef6d35c6728c9cf17d8f93b4038a03a2237dee2946a79c8e50f"
+    },
+    {
+      "original": "WINDOWSEED-002/export-specimens.cjs",
+      "preservedAt": "export-specimens.cjs",
+      "sha256": "1200e9b3af5be6d6ec24eb6d4c5757e456a84d9df668c5dcd397fd04002fdf94"
+    },
+    {
+      "original": "WINDOWSEED-002/garden-acceptance.json",
+      "preservedAt": "garden-acceptance.json",
+      "sha256": "c559ce19ff3fd4f75a10aee87de26d32c07f0f397d509cb9cd15a08201df06ff"
+    },
+    {
+      "original": "WINDOWSEED-002/garden-browser-receipt.txt",
+      "preservedAt": "garden-browser-receipt.txt",
+      "sha256": "0a354cb1939e15d0c7e778702b168658501025567b045a4258b68902d17f97f4"
+    },
+    {
+      "original": "WINDOWSEED-002/garden-browser.cjs",
+      "preservedAt": "garden-browser.cjs",
+      "sha256": "6a45c78f6157a64f1c6bfc9ae9d87ba198327260759bd2f1280bd4548fe38148"
+    },
+    {
+      "original": "WINDOWSEED-002/garden-ui.js",
+      "preservedAt": "prior-002/garden-ui.js",
+      "sha256": "0586737472cb018116d06716c2025916e7ce278a64422d81c928c6d73af3b3b3"
+    },
+    {
+      "original": "WINDOWSEED-002/grammar-contracts.json",
+      "preservedAt": "grammar-contracts.json",
+      "sha256": "8299d373857a2aed40c99d2b1ef29672360c7302bbca3c79d2ab58394e274f46"
+    },
+    {
+      "original": "WINDOWSEED-002/grammar-quarry-observations.json",
+      "preservedAt": "grammar-quarry-observations.json",
+      "sha256": "7d05e061f79d0e82e610ca9b9547b4b03908b65afa83606fd7ec3f403ff3df8a"
+    },
+    {
+      "original": "WINDOWSEED-002/grammar-test.cjs",
+      "preservedAt": "grammar-test.cjs",
+      "sha256": "4fcc54eb5df5f0bb09e58b9587ba8daecb9c0707cab867101d2c29bcef62695d"
+    },
+    {
+      "original": "WINDOWSEED-002/grammar-unit-receipt.txt",
+      "preservedAt": "grammar-unit-receipt.txt",
+      "sha256": "ecb640830401bb1e9078c2cc267192aeff06c8ab70849428648c97a7c622c8a9"
+    },
+    {
+      "original": "WINDOWSEED-002/grammar.js",
+      "preservedAt": "grammar.js",
+      "sha256": "4847c8588f7003f8376f35f58aff2c5320793f8350114eb95c62e6dfe0c113d4"
+    },
+    {
+      "original": "WINDOWSEED-002/native-002-receipt.txt",
+      "preservedAt": "native-002-receipt.txt",
+      "sha256": "f250161292d77c682e311bebb382285acf5a211e1441055e6c537150768501a5"
+    },
+    {
+      "original": "WINDOWSEED-002/native-receipt.txt",
+      "preservedAt": "native-receipt.txt",
+      "sha256": "9c989a82370c7833164cc0746b62bab111177d15b4f938203ac92f644dee0e23"
+    },
+    {
+      "original": "WINDOWSEED-002/native-test.mjs",
+      "preservedAt": "native-test.mjs",
+      "sha256": "ba97c2fe4d879d7fa7622b76f0dc770d868492774cefca90b787071182c3a649"
+    },
+    {
+      "original": "WINDOWSEED-002/prior-001/GRAMMAR-QUARRY.md",
+      "preservedAt": "prior-001/GRAMMAR-QUARRY.md",
+      "sha256": "0146e4c44992f8a74a7368e6dfe25bdf42b773f9f869acb0cddcdbf43ac78362"
+    },
+    {
+      "original": "WINDOWSEED-002/prior-001/START-HERE.md",
+      "preservedAt": "prior-001/START-HERE.md",
+      "sha256": "8cd4ae74d3f6e9036bda0c4ccd48a59318b2bb19099b93c0d8ad07d8b5d2f81b"
+    },
+    {
+      "original": "WINDOWSEED-002/prior-001/WINDOWSEED.html",
+      "preservedAt": "prior-001/WINDOWSEED.html",
+      "sha256": "39bb4ab127d0b3cb08f95a51e877084e30270e230a760e58d52ae8916f30ccdc"
+    },
+    {
+      "original": "WINDOWSEED-002/prior-001/app.js",
+      "preservedAt": "prior-001/app.js",
+      "sha256": "adad7108f6146f15f323df56fa41910ca05f178b67781c7179e9169a5f7e49f5"
+    },
+    {
+      "original": "WINDOWSEED-002/prior-001/build.mjs",
+      "preservedAt": "prior-001/build.mjs",
+      "sha256": "6138a6844da2914d455aefaeb9f98831638d1f7cce533184736bf6e5eb00c9ef"
+    },
+    {
+      "original": "WINDOWSEED-002/prior-001/shell.html",
+      "preservedAt": "prior-001/shell.html",
+      "sha256": "dd421f194471c1db22a383c83dc47210419805520959e846909b849e970049a4"
+    },
+    {
+      "original": "WINDOWSEED-002/shell.html",
+      "preservedAt": "prior-002/shell.html",
+      "sha256": "700288553310c6c1a8683d2c6ec77b3660affafd290bd9c1f083e91e8831e6bf"
+    },
+    {
+      "original": "WINDOWSEED-002/sources/idea-grove-playtable.test.ts",
+      "preservedAt": "sources/idea-grove-playtable.test.ts",
+      "sha256": "6c7de6a3717c8d0a840370feeb8e20a68e74fef346e1dba77bf3d17c3fdd2a02"
+    },
+    {
+      "original": "WINDOWSEED-002/sources/idea-grove-playtable.ts",
+      "preservedAt": "sources/idea-grove-playtable.ts",
+      "sha256": "334cb748ac786a91e52b243030e00edd8db44c0a0b371b6b0541981ce97c787b"
+    },
+    {
+      "original": "WINDOWSEED-002/sources/lemonPRESS-index.html",
+      "preservedAt": "sources/lemonPRESS-index.html",
+      "sha256": "6366c3507e719b28caa2204cbe7230bfbeca7400dca15a9ea382cebe85aad3ab"
+    },
+    {
+      "original": "WINDOWSEED-002/sources/manifest.json",
+      "preservedAt": "sources/manifest.json",
+      "sha256": "d610c3b1b59076c704b5539fdd2b409058141bef9bfadd463a8215f7e0a816bf"
+    },
+    {
+      "original": "WINDOWSEED-002/sources/memento-TRADITION_FORMATION.md",
+      "preservedAt": "sources/memento-TRADITION_FORMATION.md",
+      "sha256": "71de3abe57c744dd621af262ae0b69bfc73c8140cc93e80b019505ebf51ca2ca"
+    },
+    {
+      "original": "WINDOWSEED-002/sources/memento-tradition-formation.mjs",
+      "preservedAt": "sources/memento-tradition-formation.mjs",
+      "sha256": "c9a9f6ba316f83928fc5fe8ca1bf9947e27ecd32283e3e53eb1480be9b62af76"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/echo.plan.json",
+      "preservedAt": "specimens/echo.plan.json",
+      "sha256": "7479944f7a5f8f40550cb894b1f195233e51d040cb902f499e6b5401702d05ad"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/echo.windowseed-game.json",
+      "preservedAt": "specimens/echo.windowseed-game.json",
+      "sha256": "e35019862e79451355810a53cb5fc1e3feb4c0100453e59c28932522a1ed4bda"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/nested.plan.json",
+      "preservedAt": "specimens/nested.plan.json",
+      "sha256": "48dd726afe0966d0d6f341673494e02ab3f71cdde2ccb1f457f38b3e51a05b77"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/nested.windowseed-game.json",
+      "preservedAt": "specimens/nested.windowseed-game.json",
+      "sha256": "6d3343126456345a62537d295f5c3b97ab3a173b5b9d575bdef9d9cb128fb3f0"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/unseen.plan.json",
+      "preservedAt": "specimens/unseen.plan.json",
+      "sha256": "e757be950bed89399e160f8fe11e1fe14ce97131b6639c8adeaadfb63b90e4b6"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/unseen.windowseed-game.json",
+      "preservedAt": "specimens/unseen.windowseed-game.json",
+      "sha256": "4fe56b06eadaa946e687491420df613e103a3788afafcc3d0ef00c18436dea95"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/word.plan.json",
+      "preservedAt": "specimens/word.plan.json",
+      "sha256": "de18c42f8eafda01e067bed01fe1c4a4e94ec91dc3bbec9b4ac5fe126d3d306d"
+    },
+    {
+      "original": "WINDOWSEED-002/specimens/word.windowseed-game.json",
+      "preservedAt": "specimens/word.windowseed-game.json",
+      "sha256": "cb2e6473ceeb16f16fd8c3be5bbd63230e424eef34417d2a8ffbdca390091d64"
+    }
+  ]
+}

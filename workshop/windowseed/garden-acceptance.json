@@ -1,0 +1,57 @@
+{
+  "specimen": "synthetic",
+  "humanFieldUse": false,
+  "networkRequests": 0,
+  "steps": [
+    {
+      "name": "same visible composition interpreter: Word Garden, Image Echo, nested specimen",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "previously unseen structure authored through controls, not new code",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "independent actors, refusal, rest-return, unresolved original, explicit scrapbook placement and branch",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "immutable variation and actual frozen named instrument nested in a new game",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "cold local return preserves opening, parent versions, history and branch",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "clean game received in independent book, voluntarily played a different history",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "unknown executable input retained as private held data, not run",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "portable 002 restoration",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "responsive garden and book",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "name": "zero page errors and zero HTTP requests with offline Chromium",
+      "status": "PASS",
+      "detail": {}
+    }
+  ]
+}
