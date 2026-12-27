@@ -26,7 +26,7 @@ def stage(repo,out,revision,checks=None):
    if n not in names:raise ValueError('Source cut missing '+n)
  if checks is not None:
   import importlib.util
-  spec=importlib.util.spec_from_file_location('runtime_checks',Path(__file__).with_name('restore-checks.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+  spec=importlib.util.spec_from_file_location('runtime_checks',P(__file__).with_name('restore-checks.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
   b=checks.read_bytes()
   if digest(b)!=m.EXPECTED:raise ValueError('Wrong local runtime checks')
   arts['runtime-checks.zip']=b
