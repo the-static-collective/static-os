@@ -1,0 +1,69 @@
+{
+  "schema": "static.os.iso-proof/v1",
+  "source_stage_commit": "80f326accc4e1c770db7ff7de5959f035a2d6780",
+  "kernel": "6.12.117+deb13-amd64",
+  "python": "3.13.5",
+  "node": "24.24.0",
+  "qemu": "10.0.13",
+  "network_adapter": false,
+  "physical_disk_attached": false,
+  "firmware": "SeaBIOS",
+  "iso": {
+    "bytes": 154578944,
+    "sha256": "899a903b939230a3baeb29e8707c8f952a65774bb04d7bc066a19096d8ba9515"
+  },
+  "guest_rematerialized_iso": {
+    "bytes": 154578944,
+    "sha256": "0c34c1d1775f63ae3505498ab7e9127b1d78d157a58ce7ccfd99e229cfe2c90f",
+    "extracted_from_installed_virtual_disk": true
+  },
+  "vm_install": {
+    "markers": [
+      "STATIC_OS_BOOTED_001",
+      "STATIC_SOURCE_REPLAY_OK",
+      "STATIC_WORKSHOP_HTTP_OK",
+      "STATIC_WORKSHOP_TESTS_OK",
+      "STATIC_WINDOWSEED_BYTE_REBUILD_OK",
+      "STATIC_ISO_REMATERIALIZED_OK",
+      "STATIC_INSTALL_TO_VIRTUAL_DISK_OK"
+    ],
+    "functional_test_counts": [
+      11,
+      7
+    ],
+    "power_down": true,
+    "log_sha256": "2223dc99fc786254eedc8f367740adb746a1709837fee37bc88db1e4accfd2a6"
+  },
+  "vm_cold_boot_without_cd": {
+    "markers": [
+      "STATIC_OS_BOOTED_001",
+      "STATIC_SOURCE_REPLAY_OK",
+      "STATIC_WORKSHOP_HTTP_OK",
+      "STATIC_WORKSHOP_TESTS_OK",
+      "STATIC_WINDOWSEED_BYTE_REBUILD_OK",
+      "STATIC_INSTALLED_COLD_RETURN_OK"
+    ],
+    "functional_test_counts": [
+      11,
+      7
+    ],
+    "power_down": true,
+    "log_sha256": "e831e1496dc5f40800fe142a07ae2cc0761df6291dab96184c3e23404b9fbb0b"
+  },
+  "rootless_recipe_replay": {
+    "result": "IMAGE_BUILT",
+    "sha256": "6eb95dc0f50fccb79fe4cddff4aa6b9fd08de3bb65397e3bbf3b73e1efd4f121",
+    "separately_boot_tested": false
+  },
+  "nonclaims": [
+    "Full graphical Debian live-build image",
+    "UEFI or hardware installation",
+    "Persistent application state beyond the synthetic disk marker",
+    "Rebuilding the Linux kernel or arbitrary tools from source",
+    "Guest ISO byte identity with original"
+  ],
+  "earlier_failed_attempts": [
+    "v1 failed to load ldlinux.c32",
+    "v2 boot and Workshop passed, ext4 mount lacked crc32c driver; v3 adds crc32c_generic"
+  ]
+}
