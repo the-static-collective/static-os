@@ -1,0 +1,15 @@
+{
+  "schema": "static.toolshed.furnish-parent/v1",
+  "commit": "54e3a82efb97ceb3b1ddaa3aff7a55f55abd5dce",
+  "sha256": {
+    "home.py": "b75ca83d798ca188c80905fff6ec2e3bbff42b1742c65023f36aa3eabbd625bc",
+    "porch.html": "dc07052b160683a114c7085048b8aa94c2456b9ebb0cc68e34fb76377052a808",
+    "start-home.sh": "ae1ade6bcc578c182aa485121dcb2061ee96bea712048089a27c8f4a64f1d089"
+  },
+  "platform_sha256": {
+    "toolshed.py": "3174e550b64d524753253a84b84f5bffb5d696f2e55e58e16838c0dbea9d5fe8",
+    "browser-proof.py": "46b7bd99f33422a59ef691bd039df0c3d30f7e363e1a9e5b561d579f15f8bdc8",
+    "manager.js": "2ffa9cde249487f91260c97d0a582a2a7a9f1d2529b92f5d8e356b9f4689718e",
+    "manager.html": "d52d8f16e4116094ae3be1b1f4d68521a77c44c39460ee6e0a9c0b279b59be40"
+  }
+}
