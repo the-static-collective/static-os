@@ -1,0 +1,20 @@
+{
+  "schema": "static-workshop.instrument-manifest/v1",
+  "instruments": [
+    {
+      "name": "clean-track-keys",
+      "description": "Normalize and deduplicate audio filenames into lowercase underscore-separated track keys",
+      "input": "text",
+      "output": "text",
+      "route": [
+        "line-trim",
+        "line-audio",
+        "line-basename",
+        "line-stem",
+        "line-lower",
+        "line-underscores",
+        "line-unique"
+      ]
+    }
+  ]
+}

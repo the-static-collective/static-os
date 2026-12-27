@@ -1,0 +1,84 @@
+import {collectionIntent,mountCollection} from '/collection-ui.mjs';
+import {inspectUsefulDelta} from '/jarvis-useful-delta.mjs';
+const $=id=>document.getElementById(id),root=$('response'),input=$('need');
+const key=location.hash.slice(1)||sessionStorage.getItem('workshop-session')||'';
+if(location.hash){sessionStorage.setItem('workshop-session',key);history.replaceState(null,'',location.pathname)}
+let epoch=0,goal='',choice=null,ownExample=null,age=null,approved=null,pace='balanced';
+const el=(tag,txt,cls)=>{const x=document.createElement(tag);if(txt!==undefined)x.textContent=txt;if(cls)x.className=cls;return x};
+const add=(p,t,x,c)=>{const n=el(t,x,c);p.append(n);return n};
+const notify=(s,error=false)=>{$('desk-status').textContent=s;$('desk-status').classList.toggle('warn',error)};
+async function api(op,args={}){const r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json','X-Workshop-Key':key},body:JSON.stringify({op,args})}),v=await r.json();if(!r.ok)throw Error(v.error||'Local operation unavailable');return v}
+function btn(p,label,fn,primary=false){let b=add(p,'button',label,primary?'primary':'');b.type='button';b.onclick=async()=>{const e=epoch;try{await fn()}catch(err){if(e===epoch)notify(err.message,true)}};return b}
+function reset(label,title,body){root.replaceChildren();notify('');add(root,'span',label,'decision');add(root,'h2',title);if(body)add(root,'p',body)}
+function openSchool(g){sessionStorage.setItem('workshop-prefill',g);location.href='/school'}
+function download(filename,content,type='text/plain'){const a=el('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+const routes={search:['Find something we already built','Search the local source library and past research.'],school:['Make a little tool','Teach the computer with before-and-after examples.'],definition:['Work out what done looks like','Compare concrete outcomes, then prepare a practical local checklist.']};
+function routeButton(box,id,remembered=false){const r=routes[id],b=btn(box,'',async()=>{await chooseRoute(id)});b.append(el('strong',(remembered?'You chose this before · ':'')+r[0]),el('span',r[1]));}
+function routeMenu(remembered=null,message=null){reset('I need a direction','Which would help?',message||'I don’t know which kind of work you want yet. Pick the next useful step; no code needed.');let box=add(root,'div',undefined,'choice-grid');const keys=Object.keys(routes);if(remembered&&keys.includes(remembered))routeButton(box,remembered,true);for(let id of keys)if(id!==remembered)routeButton(box,id);add(root,'p','You can change your words any time.','quiet')}
+function rememberButton(p,id,g){btn(p,'Remember this meaning for next time',async()=>{await api('dialogue_feedback',{goal:g,route:id,confirmed:true});notify('Remembered this exact wording as a preferred route. It never grants execution permission.')})}
+async function chooseRoute(id){++epoch;const g=goal;if(id==='school'){reset('Teach each other','Let’s make a small tool.','A line of text, a list or a filename can be a good starting point. The school will test its rule on new examples.');btn(root,'Open the lesson',()=>openSchool(g),true);rememberButton(root,id,g);return}if(id==='search'){await search(g);return}choice=null;ownExample=null;age=null;approved=null;await definition()}
+function fileSummary(host){
+ const pre=host.querySelector('pre');if(!pre)return;
+ const summary=el('div');const detail=el('details');detail.append(el('summary','Technical receipt'),pre);host.append(summary,detail);detail.hidden=true;
+ const update=()=>{summary.replaceChildren();if(pre.hidden||!pre.textContent){detail.hidden=true;return}let r;try{r=JSON.parse(pre.textContent)}catch{return}
+ detail.hidden=false;
+ if(Array.isArray(r.duplicates)){add(summary,'h3',r.duplicates.length?'Exact copies found':'No exact copies found');for(const group of r.duplicates.slice(0,100)){let box=add(summary,'div',undefined,'route');for(const name of group)add(box,'p',name)}if(r.duplicates.length>100)add(summary,'p','Download the full result to see all groups.','quiet')}
+ if(Number.isInteger(r.count))add(summary,'h3',r.count+' matching files');
+ if(r.comparison){add(summary,'h3','Folder differences');for(const [k,label] of [['missingFromPrimary','Missing from first'],['onlyInPrimary','Only in first'],['changed','Changed'],['unchanged','Unchanged']]){let files=r.comparison[k]||[];add(summary,'p',label+': '+files.length);if(k!=='unchanged')for(const name of files.slice(0,30))add(summary,'p',name,'quiet')}}
+ if(!r.duplicates&&!r.comparison&&r.count===undefined&&Array.isArray(r.inventory)){add(summary,'h3',r.inventory.length+' files checked');for(const f of r.inventory.slice(0,12))add(summary,'p',f.path,'quiet')}
+ add(summary,'p','Your original files have not been changed.','quiet')
+ };
+ const observer=new MutationObserver(()=>{if(!host.isConnected){observer.disconnect();return}update()});observer.observe(pre,{attributes:true,attributeFilter:['hidden'],childList:true,characterData:true,subtree:true});
+}
+async function begin(){const e=++epoch;goal=input.value.trim();choice=null;ownExample=null;age=null;approved=null;root.replaceChildren();if(!goal){notify('Tell me one thing you need.',true);return}notify('Checking the local workshop…');const g=goal;const [known,mem]=await Promise.all([api('school_state',{goal:g}),api('dialogue_state',{goal:g})]);if(e!==epoch)return;pace=mem.pace;$('pace').value=pace;
+ if(known.lesson){reset('Already learned','I remember this.','Your confirmed recipe was checked again. No need to teach the same thing twice.');btn(root,'Use the remembered lesson',()=>openSchool(g),true);btn(root,'I meant something different',()=>routeMenu());return}
+ const collection=collectionIntent(g);
+ if(collection){let learned=await api('collection_memory',{goal:g});if(e!==epoch)return;let target=collection==='ambiguous'&&learned.meaning?learned.meaning.choice:collection;reset('Collection workshop','Let’s check your collection.');mountCollection(root,{goal:g,initial:target,remembered:collection==='ambiguous'&&!!learned.meaning,api,pace,onOther:()=>{++epoch;routeMenu()},onNotice:notify});return}
+ const plan=LivingLexicon.infer(g);
+ // Keyword hits alone are insufficient: direct check needs explicit collection context.
+ const explicitlyFiles=/\b(files?|folders?|photos?|pictures?|images?|ebooks?|directories)\b/i.test(g);
+ if(plan.status==='planned'&&explicitlyFiles){reset('Known local tool','We can check that now.');const host=add(root,'div');const frozen=el('textarea');frozen.value=g;frozen.hidden=true;LivingLexicon.mount(host,frozen);fileSummary(host);btn(root,'I meant something different',()=>routeMenu());return}
+ if(plan.status==='clarify'&&explicitlyFiles&&plan.reason.startsWith('This check only')){
+  reset('One important distinction','Exact copies or lookalikes?', 'I can check exact byte-identical files now. Similar-looking images need a different tool.');btn(root,'Check exact copies',()=>{input.value='Find identical photo files';begin()},true);btn(root,'Find a different tool',()=>chooseRoute('search'));return
+ }
+ if(/\b(draft|proofread|redline|compare|review)\b/i.test(g)&&/\b(legal|covenant|contract|agreement|charter|trust|instrument|deed|resolution)\b/i.test(g)){reset('Covenant desk','Draft or inspect a document.','The desk checks structure and text locally. It never decides what the law permits.');btn(root,'Draft or proofread locally (Covenant Desk)',()=>{location.href='/covenant'},true);return}
+ if(/\b(law|legal|court|statute|custody|eviction|landlord|deed|summons|subpoena|paternity|probate|restraining|small claims|lawyer)\b/i.test(g)){reset('Law Navigator','Start with what happened.','Find the relevant information door and official resources without guessing about a legal result.');btn(root,'Find my way through law',()=>{sessionStorage.setItem('law-navigator-prefill',g);location.href='/law-navigator'},true);return}
+ const domain=await api('dialogue_compose',{text:g});if(e!==epoch)return;
+ if(domain.status==='HOLD_HIGH_STAKES'){reset('Review required','I cannot verify that safely.',domain.message);if(/\b(legal|covenant|contract|agreement|charter|trust|instrument|proofread|deed|resolution|document)\b/i.test(g))btn(root,'Draft or proofread locally (Covenant Desk)',()=>{location.href='/covenant'},true);return}
+ if(mem.route){routeMenu(mem.route.route);return}
+ // Explicit asks for source search or bounded text tools avoid gratuitous clarification.
+ if(/\b(find|search|look up|reuse|recover|locate)\b/i.test(g)&&/\b(code|tools?|research|branch|repo|project|source|work)\b/i.test(g)){await search(g);return}
+ if(/\b(sort|alphabetical|deduplicat\w*|trim|lowercase|uppercase|remove repeated)\b/i.test(g)&&/\b(list|lines?|text|names?|entries)\b/i.test(g)){await chooseRoute('school');return}
+ if(domain.domain!=='generic'&&!domain.status.startsWith('HOLD_')){await renderDefinition(domain);return}
+ routeMenu(null,plan.reason.startsWith('A change')&&explicitlyFiles?'I will not modify your files. We can find a safe check or work out the intended result.':null)
+}
+async function search(g){const e=epoch;reset('Local reference library','Looking for existing work…');const r=await api('search',{query:g});if(e!==epoch)return;reset('Local reference library','Here is what we already have.','These are candidate tools and past research. A source pin is not a runnable capability.');const fs=r.file_shelf||{entries:[],missing:[]};if(fs.entries.length||fs.missing.length){const panel=add(root,'div',undefined,'route');add(panel,'strong','Whole archive · '+fs.entries.length+' file leads');for(const f of fs.entries.slice(0,3))add(panel,'p',f.filename+' · '+f.status);btn(panel,'Open file shelf',()=>{sessionStorage.setItem('archive-shelf-query',g);location.href='/archive-shelf'},true)}else btn(root,'Search whole archive files',()=>{sessionStorage.setItem('archive-shelf-query',g);location.href='/archive-shelf'});const choices=add(root,'div');if(!r.atlas.length)add(choices,'p','No reviewed source card matched this wording. Try a shorter subject.','quiet');for(let c of r.atlas.slice(0,3)){const box=add(choices,'div',undefined,'route');add(box,'strong',c.title);add(box,'p',c.boundary);add(box,'p',c.repo+' · '+c.branch,'quiet');btn(box,'Check the exact source pin',async()=>{let d=await api('source',{id:c.id});if(e===epoch){add(box,'p','Pin check: '+d.route.status+'. Not executed.','quiet');btn(box,'Save source pointer',()=>download('source-pointer.json',JSON.stringify({goal:g,card:c,route:d.route},null,2),'application/json'))}})}
+ if(r.compost.state==='ready'){const hits=r.compost.items||[];if(hits.length){add(root,'h3','Past research');for(const item of hits.slice(0,2)){const box=add(root,'div',undefined,'route');add(box,'strong',item.heading);for(const s of (item.sources||[]).slice(0,1)){add(box,'p',s.excerpt);add(box,'small','Archived excerpt · unverified · '+(s.title||'Local conversation'));}}}else add(root,'p','No bounded match in the local archive.','quiet')}else add(root,'p','No completed local archive index available. The full workshop can inspect your archive.','quiet');
+ rememberButton(root,'search',g);btn(root,'Try making a small tool instead',()=>chooseRoute('school'));btn(root,'Clarify the goal',()=>chooseRoute('definition'))
+}
+const payload=()=>({text:goal,...(choice?{choice}:{}),...(choice==='custom'?{own_example:ownExample}:{}),...(age!==null?{freshness_hours:age}:{})});
+async function definition(){const e=epoch;let r=await api('dialogue_compose',payload());if(e===epoch)await renderDefinition(r)}
+function chooseDefinition(c,custom=null){++epoch;choice=c;ownExample=custom;age=null;approved=null;return definition()}
+async function renderDefinition(r){const e=epoch;approved=null;
+ if(r.status==='SHOW_TWO_EXAMPLES'){
+  reset('Clarify the result','What would count as done?',r.domain==='generic'?'These are generic suggestions, not a claim that I understand your whole request.':'These are two possible outcomes. Pick one or say what you actually need.');const box=add(root,'div',undefined,'choice-grid');
+  for(const ex of r.examples){const b=btn(box,'',()=>chooseDefinition(ex.id));b.append(el('strong',ex.heading),el('span',ex.would_this_be_enough),el('span','Check: '+ex.evidence_needed))}
+  const custom=add(root,'textarea');custom.maxLength=320;custom.placeholder='I would consider this done when…';btn(root,'Use my own definition',()=>chooseDefinition('custom',custom.value.trim()),true);btn(root,'Change direction',()=>{++epoch;routeMenu()});return
+ }
+ if(r.status==='ASK_ONE_DECISIVE_QUESTION'){reset('One useful question',r.next_question.question,'This choice affects whether the result is enough.');for(const opt of r.next_question.options)btn(root,opt.label,()=>{age=opt.value;return definition()});btn(root,'Change direction',()=>{++epoch;routeMenu()});return}
+ if(r.status==='CONFIRM_REQUIRED'){
+  const c=r.draft_contract,statement=c.completion_statement||((c.goal==='any_fresh'?'One qualifying public reading':'Readings from both named rivers')+' within '+c.freshness_hours+' hours.');
+  reset('Meaning proposed','Is this what you meant?',statement);add(root,'p',c.verification_required?'Evidence: '+c.verification_required:'No public source contacted.');btn(root,'Yes, this is what I mean',async()=>{const req={...payload(),confirmed:true,expected_contract_id:r.contract_id},out=await api('dialogue_compose',req);if(e!==epoch)return;if(out.status!=='READY_HELD_NO_EXECUTION'){await renderDefinition(out);return}approved={request:req,statement};ready();},true);btn(root,'No, show other meanings',()=>{choice=null;ownExample=null;age=null;return definition()});return
+ }
+ reset('Meaning unresolved','Let’s revise that.',r.message);btn(root,'Choose a different outcome',()=>{choice=null;ownExample=null;age=null;return definition()},true);btn(root,'Change direction',()=>{++epoch;routeMenu()})
+}
+function ready(){const e=epoch,cur=approved;reset('Meaning confirmed','Now we can make a useful next step.',cur.statement);add(root,'p','The meaning is agreed, not the result. Nothing has been done outside this page.');if(/\b(website|webpage|web site|landing page)\b/i.test(cur.request.text))btn(root,'Build a small website offline',()=>{location.href='/site-forge'},true);btn(root,'Prepare a local checklist',async()=>{const {confirmed,...args}=cur.request;const r=await api('dialogue_prepare',{...args,action:'PREPARE_LOCAL_PACKET_ONLY',consent:true});if(e!==epoch)return;if(r.status!=='LOCAL_WORK_SPEC_PREPARED_NOT_EXECUTED'||r.work_spec.goal_contract_id!==cur.request.expected_contract_id)throw Error('The goal changed. Confirm again.');const s=r.work_spec;const content='Definition of done (not achieved): '+cur.statement+'\n\n'+s.checklist_items.map((x,i)=>(i+1)+'. '+x).join('\n')+'\n\nEvidence: __________________\nNo external work performed.';
+ const witness=inspectUsefulDelta({requestedOutcome:cur.statement,claim:'local-work',delivered:[{kind:'procedure',content}],evidence:[]});if(witness.decision!=='LOCAL_WORK_PREPARED')throw Error('JAR;VIS found no sufficiently concrete artifact.');reset('Local work prepared','A checklist you can actually use.',cur.statement);let ol=add(root,'ol');for(let x of s.checklist_items){let li=add(ol,'li'),l=add(li,'label'),cb=add(l,'input');cb.type='checkbox';l.append(document.createTextNode(' '+x));}
+ add(root,'p','JAR;VIS checked artifact shape only. These steps are not completion evidence.','quiet');btn(root,'Save checklist',()=>download('workshop-checklist.txt',content),true);btn(root,'Find relevant source tools',()=>chooseRoute('search'));rememberButton(root,'definition',goal);},true);
+ btn(root,'Find relevant existing work',()=>chooseRoute('search'));btn(root,'Make a little tool',()=>chooseRoute('school'));btn(root,'Correct my meaning',()=>{choice=null;ownExample=null;age=null;approved=null;return definition()});rememberButton(root,'definition',goal)
+}
+$('begin').onclick=()=>begin().catch(e=>notify(e.message,true));
+input.oninput=()=>{++epoch;root.replaceChildren();approved=null;notify('')};
+for(const ex of ['Can you check that my copy is good?','I think I have the same photos in here twice','Find tools for building Android apps','Build a website for our shop','Put a list in alphabetical order'])btn($('examples'),ex,()=>{input.value=ex;return begin()});
+$('save-pace').onclick=async()=>{try{const r=await api('dialogue_feedback',{pace:$('pace').value,confirmed:true});pace=r.pace;$('pace-status').textContent='Remembered locally. The coding school will use this question preference.'}catch(e){notify(e.message,true)}};
+Promise.all([api('school_state'),api('dialogue_state')]).then(([s,d])=>{$('lessons').textContent=s.history_count+' kept lesson version(s) · '+(d.route_count+d.collection_count)+' remembered meaning(s)';$('pace').value=d.pace;pace=d.pace}).catch(e=>notify(e.message,true));
