@@ -1,0 +1,586 @@
+{
+  "schema": "static.recording.acceptance/v1",
+  "parent": "c258a22cd49fd6e70a9428463862fecd980ae35c",
+  "status": "PASS",
+  "engine": {
+    "repo": "https://github.com/ServeurpersoCom/acestep.cpp",
+    "commit": "dea01b490beb0a58dfd6d4b8d37bfb8392236176",
+    "ggml_commit": "9b044a1dabb929ba14444fab3fdff5ddebe067ee",
+    "license": "MIT License",
+    "license_sha256": "43e5610846745c687f675badd848d769c8af0a671604efe45cb1466517fd3ddb",
+    "ggml_license_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "build": "Linux x86_64 CPU only, GCC, GGML Release O3, core and CLI O1, AVX2/FMA/F16C, static GGML, no GPU/RPC/BLAS",
+    "binaries": {
+      "ace-lm": {
+        "sha256": "076b0db53707ba707ee893ed88d217541c9af3133ee1b6b3570eca4e1388016d",
+        "bytes": 2875000,
+        "version_help": "acestep.cpp dea01b4 (2026-12-14)",
+        "dependencies": [
+          "linux-vdso.so.1",
+          "libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1",
+          "libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6",
+          "libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6",
+          "libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1",
+          "libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6",
+          "/lib64/ld-linux-x86-64.so.2"
+        ]
+      },
+      "ace-synth": {
+        "sha256": "9ad8db832e65085c62551f9665c8012660ed3e46b23039336072cddb18915d44",
+        "bytes": 3019080,
+        "version_help": "acestep.cpp dea01b4 (2026-12-14)",
+        "dependencies": [
+          "linux-vdso.so.1",
+          "libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1",
+          "libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6",
+          "libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6",
+          "libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1",
+          "libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6",
+          "/lib64/ld-linux-x86-64.so.2"
+        ]
+      }
+    }
+  },
+  "build": {
+    "exit": 0,
+    "wall_seconds": 68.26,
+    "minimum_host_available_mib": 7924,
+    "peak_child_rss_kib": 393684
+  },
+  "model": {
+    "repo": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF",
+    "revision": "666ac70204440867d8c01ba4b119cc79c95b370a",
+    "license": "mit",
+    "model_card": {
+      "language": [
+        "en",
+        "fr",
+        "zh",
+        "ja",
+        "ko",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "ru"
+      ],
+      "tags": [
+        "music-generation",
+        "text-to-music",
+        "ggml",
+        "gguf",
+        "cpp",
+        "ace-step",
+        "diffusion",
+        "flow-matching"
+      ],
+      "license": "mit",
+      "base_model": [
+        "ACE-Step/Ace-Step1.5"
+      ]
+    },
+    "files": {
+      "Qwen3-Embedding-0.6B-Q8_0.gguf": {
+        "bytes": 784144960,
+        "sha256": "972f23255e46adfe744a0eb9a0039f3c63988f65753b0968d776e8b27168c321",
+        "blob": "1d3bc4fb98111a4433e7483b16ae497ea0bb2a44"
+      },
+      "acestep-5Hz-lm-0.6B-Q8_0.gguf": {
+        "bytes": 709846656,
+        "sha256": "bdaf9e292d4470f31c19cafeaca1b74936a114667e3a85e5d33b65247e9908ec",
+        "blob": "9ea049e7432ac47397d54422c43a59a7393910ec"
+      },
+      "acestep-v15-turbo-Q4_K_M.gguf": {
+        "bytes": 1445710272,
+        "sha256": "55b4d8514850f3d0f82536f37e99673aaf48df802b5ae5b153eea32a2e2daa5e",
+        "blob": "f2abb9dfdce842df134649eb7dd6d5ef7052d8a3"
+      },
+      "vae-BF16.gguf": {
+        "bytes": 337420928,
+        "sha256": "0599862ac5d15cd308e1d2e368373aea6c02e25ebd1737ad4a4562a0901b0ef8",
+        "blob": "10a01a944349ba7fc42b53aefda89f8673000df7"
+      }
+    }
+  },
+  "model_license": {
+    "model_card_sha256": "334dea364dfe11c27df4748bc379d43ca029c7353e8cd0e42e196f13fa93e0b6",
+    "license_note": "Repository card declares MIT; separately sourced conversion components may have their own notices. No weights redistributed."
+  },
+  "model_acquisition": [
+    {
+      "filename": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+      "bytes": 784144960,
+      "sha256": "972f23255e46adfe744a0eb9a0039f3c63988f65753b0968d776e8b27168c321",
+      "seconds": 76.07
+    },
+    {
+      "filename": "acestep-5Hz-lm-0.6B-Q8_0.gguf",
+      "bytes": 709846656,
+      "sha256": "bdaf9e292d4470f31c19cafeaca1b74936a114667e3a85e5d33b65247e9908ec",
+      "seconds": 69.58
+    },
+    {
+      "filename": "acestep-v15-turbo-Q4_K_M.gguf",
+      "bytes": 1445710272,
+      "sha256": "55b4d8514850f3d0f82536f37e99673aaf48df802b5ae5b153eea32a2e2daa5e",
+      "seconds": 110.99
+    },
+    {
+      "filename": "vae-BF16.gguf",
+      "bytes": 337420928,
+      "sha256": "0599862ac5d15cd308e1d2e368373aea6c02e25ebd1737ad4a4562a0901b0ef8",
+      "seconds": 31.48
+    }
+  ],
+  "first_native_dream": {
+    "events": [
+      {
+        "at": "2026-12-28T12:35:22.504850+00:00",
+        "state": "QUEUED"
+      },
+      {
+        "state": "PLANNING",
+        "at": "2026-12-28T12:35:25.982487+00:00",
+        "reason": null
+      },
+      {
+        "state": "SYNTHESIZING",
+        "at": "2026-12-28T12:35:43.202663+00:00",
+        "reason": null
+      },
+      {
+        "state": "SUCCEEDED",
+        "at": "2026-12-28T12:36:31.910225+00:00",
+        "reason": null
+      }
+    ],
+    "execution": "LOCAL_CPU",
+    "id": "9c93960c8c81409aa3b0467bfd888492",
+    "p": {
+      "bpm": 96,
+      "caption": "Original gentle instrumental miniature: intimate fingerpicked acoustic guitar, soft brushed percussion, warm upright bass, little pauses, no vocals, tender morning light, C major, no imitation of a specific song or artist",
+      "duration": 10,
+      "keyscale": "C major",
+      "lm_seed": 58201,
+      "rss_mib": 7000,
+      "schema": "static.recording.dream/v1",
+      "seed": 43813,
+      "steps": 8,
+      "wall_seconds": 600
+    },
+    "publication": false,
+    "state": "SUCCEEDED",
+    "meters": {
+      "ace-lm": {
+        "wall_seconds": 17.2,
+        "peak_rss_kib": 2677320,
+        "cpu_user_seconds": 28.470354,
+        "cpu_system_seconds": 4.831008,
+        "exit": 0
+      },
+      "ace-synth": {
+        "wall_seconds": 48.613,
+        "peak_rss_kib": 1888488,
+        "cpu_user_seconds": 178.678939,
+        "cpu_system_seconds": 2.379949,
+        "exit": 0
+      }
+    },
+    "reason": null,
+    "plan_sha256": "dbf17f916e9f6de512b214ddda83b96cc9d4233bdfb3d51a70229f0b26c59e4c",
+    "audio": {
+      "sha256": "85889267da0199f793313e9654342bcfbb4f4e00bd0ea81430653149e38441b9",
+      "bytes": 1843244,
+      "frames": 460800,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 32767
+    }
+  },
+  "same_host_independent_repeat": {
+    "state": "SUCCEEDED",
+    "meters": {
+      "ace-lm": {
+        "wall_seconds": 7.804,
+        "peak_rss_kib": 2677184,
+        "cpu_user_seconds": 20.008576,
+        "cpu_system_seconds": 2.050421,
+        "exit": 0
+      },
+      "ace-synth": {
+        "wall_seconds": 39.909,
+        "peak_rss_kib": 1889024,
+        "cpu_user_seconds": 146.087958,
+        "cpu_system_seconds": 2.927942,
+        "exit": 0
+      }
+    },
+    "audio": {
+      "sha256": "85889267da0199f793313e9654342bcfbb4f4e00bd0ea81430653149e38441b9",
+      "bytes": 1843244,
+      "frames": 460800,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 32767
+    },
+    "identical_audio": true
+  },
+  "ghot_capillary_admission": {
+    "capillary_receipt": "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d",
+    "execution": "NONE",
+    "ghot_receipt": "receipt-21c6fa39-382e-49f8-b85f-75727f5d7ca1"
+  },
+  "native_donors": {
+    "phono": {
+      "repo": "the-static-collective/the-haunted-phonography",
+      "commit": "f5709e096756055e1a28c95ac5f9e79873319631",
+      "files": {
+        "score.mjs": {
+          "path": "src/score.mjs",
+          "blob": "cc26d81836f9c0fbbe502bc9b27c4dc53d99e3fd",
+          "sha256": "e0eebb58f759c70853c7235bb033b83d9dfb67d3b675f15e8d2e63a3651e3c4d"
+        },
+        "performance.mjs": {
+          "path": "src/performance.mjs",
+          "blob": "5d72c415719785c4176dba58eb161c0524e4d533",
+          "sha256": "bb5a23cc2bfaf20b7585b9de84decd313876faf383ba3e481c5d34d04c2122ca"
+        },
+        "provenance.mjs": {
+          "path": "src/provenance.mjs",
+          "blob": "77bf6d82ced7bafa2881540e8af90bc619fc7365",
+          "sha256": "cff102e40ab01ed81f14b058eea4d9da91689b0d0390e9a71dff09be02df3572"
+        },
+        "receipt.mjs": {
+          "path": "src/receipt.mjs",
+          "blob": "ddf423efd17d793941f2003672ed23876472a6d3",
+          "sha256": "e0d7224f07dc8163b4b51453c426dd972a4fd0fb6e9538963cadbf2acbe6698a"
+        },
+        "midi.mjs": {
+          "path": "src/midi.mjs",
+          "blob": "e7ae2a121cd27c91ce1e48584522bc8ce6e6d58b",
+          "sha256": "054cc6de45fdcf9647abe59909b8ab27bc22182d671301e5c1e0e0cb052acf09"
+        },
+        "observations.mjs": {
+          "path": "src/observations.mjs",
+          "blob": "c90eff7c944cc72b8ebf548deac07df23fdc8b06",
+          "sha256": "ec419d1cbfa728a0213fbf7437f8f609c5d73301eae06eddb1a3f1549286bd7d"
+        },
+        "source.mjs": {
+          "path": "src/source.mjs",
+          "blob": "baf92e3c49879f4c1c845954ac84c18ec88f430d",
+          "sha256": "bd0576f50bf122188c47a05ef2ac6207097f0cbc45697bd0ac0d5d9e8064cced"
+        },
+        "mutation.mjs": {
+          "path": "src/mutation.mjs",
+          "blob": "0defce110ee111ebd9340ad4eefaca70d7a58788",
+          "sha256": "ce3c5f682a965fad9404426007448c19df715361cb20ae3e38d6f81bac9a8009"
+        }
+      }
+    },
+    "metacarp": {
+      "repo": "the-static-collective/metaCARP",
+      "commit": "56641c03e36a57350a3eba1dfc24e3c4d0eb0d5c",
+      "files": {
+        "core.js": {
+          "path": "core.js",
+          "blob": "e17ade4eb6a661a64772cd9c7fc0707fd66e5bd0",
+          "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac"
+        }
+      }
+    },
+    "static-live": {
+      "repo": "the-static-collective/static-live",
+      "commit": "810b1e80070174517935b4fcfc08f938473df213",
+      "files": {
+        "phonograph-intake.js": {
+          "path": "src/phonograph-intake.js",
+          "blob": "4a55774ac3de235f4b4f7ec004ecd1c6a767071a",
+          "sha256": "4d4f57cabbb4135aa8fbcbd926f6ea79b41397b8d0465f1b6034ddad1dae92bc"
+        },
+        "canonical-json.js": {
+          "path": "src/canonical-json.js",
+          "blob": "2b0bea00f057f6170837bdc0189e0ee70be6232c",
+          "sha256": "0c90dc08618d110f0346eba563fac617191c49eec6351651119ad4e1a07caf48"
+        }
+      }
+    },
+    "band-runtime": {
+      "repo": "the-static-collective/band-runtime",
+      "commit": "081c5742dae49153a3b554db1f2f9be48078a93e",
+      "files": {
+        "events.ts": {
+          "path": "src/events.ts",
+          "blob": "7c2f26a62a81261129d976a552b770906228fac3",
+          "sha256": "d95eb8eb69aded6aac2abf78ae7b25cf310b27ade59dcca0316a825fe8726fe8"
+        },
+        "projection.ts": {
+          "path": "src/projection.ts",
+          "blob": "a49dbd5bfc88b8fb95dcc716945f791f463b139a",
+          "sha256": "78008df0d7bcebf9f01ee52f7d16afc5027d562b41ae0e5e53c4098eed8e0afb"
+        },
+        "store.ts": {
+          "path": "src/store.ts",
+          "blob": "2004b0fe9afb8be80f5939b733f2d94d45c58504",
+          "sha256": "7497c5363cb76d6bf43f1bb029eda1b693657c337e9ab8c9933a3ca3970e0c64"
+        },
+        "creative-room-bridge.ts": {
+          "path": "src/creative-room-bridge.ts",
+          "blob": "84a5917759f73ab3f0f48567f9eab754070e66ea",
+          "sha256": "31806bae158346f143a79a633a80aa96653f343dfad5dad9a486bc4bda1adf13"
+        },
+        "admission.ts": {
+          "path": "src/admission.ts",
+          "blob": "29b1b5baf7f90ae5545d304b232516e372aa0d4c",
+          "sha256": "6a3c6932ff4ab9267786bc1e989ce1ea06a1f88028d69f0277cbc6a97bfb03d9"
+        },
+        "runtime.ts": {
+          "path": "src/runtime.ts",
+          "blob": "97df016a88a53695136e2bf43a3dadea564fdf67",
+          "sha256": "a2aef821e0d1e578013d2b17ced0393cf5752dbcd623f93243fb7d2910c82284"
+        }
+      }
+    }
+  },
+  "native_execution": {
+    "metaCARP": "native named score compile/freeze/receipt",
+    "haunted_phonography": {
+      "native_midi_export": true,
+      "native_proposed_answer": true,
+      "receipt": {
+        "schema": "haunted-phonograph/receipt/v1",
+        "status": "completed",
+        "sourceHash": "sha256:679170d851fc9d0c369ace17911c1e490780939c19c3d8d3da944acd98e3562e",
+        "observationHashes": {
+          "tempo": "sha256:1f526b025d4e7cb50b8a0eb190174ded556b53e2f4dcc4e0d16dec0caa634d5c",
+          "motifPitches": "sha256:bb58c77a6f4c2a59784c7c13ad942eecf6a705eed5460f13b654b3901beeab61",
+          "motifDurations": "sha256:01ac50fb252e737843cc0bf218bb3138a5684c3c84d21f89264ba24d8f53650d",
+          "harmonyQuality": "sha256:296c3f593de911b066017c8c12a6044b10b4b80d8d416c913ed8e82e314b1907"
+        },
+        "observationAuthorities": {
+          "tempo": "evidence",
+          "motifPitches": "evidence",
+          "motifDurations": "evidence",
+          "harmonyQuality": "uncertainty"
+        },
+        "scoreHash": "sha256:4d9412977dac3cdcccb20faa1d10eff0c604f9adb2f7cb3cfd24f7d0ebd0aed2",
+        "mutation": {
+          "law": "interval-preserving-motif-displacement/v1",
+          "stream": "specimen-001/motif-displacement/v1",
+          "seed": "recording-room-008-original-symbolic-answer",
+          "selectedOffset": 2
+        },
+        "resolvedPerformanceHash": "sha256:263891d2d557dcc9ef7531327943e609d7ff00831921998459dd1df66aa186cc",
+        "midi": {
+          "profile": "smf0-ppq480/v1",
+          "sha256": "sha256:6a68c184528a35e29b8e4e901128f75d2e4a4d4d2c0521dbd2b5bb7d48a52d39",
+          "byteLength": 177
+        },
+        "retainedUncertaintyRefs": [
+          "sha256:296c3f593de911b066017c8c12a6044b10b4b80d8d416c913ed8e82e314b1907"
+        ]
+      }
+    },
+    "static_live": {
+      "native_intake": true,
+      "crossing_receipt": {
+        "version": "static-live.phono-live-crossing-receipt/v0.1",
+        "status": "completed",
+        "adapter": {
+          "id": "static-live.phonograph-intake",
+          "version": "0.1"
+        },
+        "acceptedPerformanceSchema": "haunted-phonograph/resolved-performance/v1",
+        "acceptedReceiptSchema": "haunted-phonograph/receipt/v1",
+        "upstreamReceiptHash": "sha256:54088134d3363c0817e55b8de6d59bb7fc221454ae7995504253176d1d5d76ef",
+        "sourceHash": "sha256:679170d851fc9d0c369ace17911c1e490780939c19c3d8d3da944acd98e3562e",
+        "scoreHash": "sha256:4d9412977dac3cdcccb20faa1d10eff0c604f9adb2f7cb3cfd24f7d0ebd0aed2",
+        "resolvedPerformanceHash": "sha256:263891d2d557dcc9ef7531327943e609d7ff00831921998459dd1df66aa186cc",
+        "mutation": {
+          "law": "interval-preserving-motif-displacement/v1",
+          "stream": "specimen-001/motif-displacement/v1",
+          "seed": "recording-room-008-original-symbolic-answer",
+          "selectedOffset": 2
+        },
+        "retainedUncertaintyRefs": [
+          "sha256:296c3f593de911b066017c8c12a6044b10b4b80d8d416c913ed8e82e314b1907"
+        ],
+        "liveIntentHash": "sha256:f01c8afc163f87c1c0efef56edf6bb588a3707a5825f16e6a3d03d855c7928e0",
+        "performancePacketHash": "sha256:375083edb1f14b9560214e64aa85dcab56a4ca3d757c92b6482706eec534243b"
+      }
+    },
+    "band_runtime": {
+      "actual_replay": true,
+      "events": 8,
+      "admitted_independent_contributions": 2,
+      "actual_human_acts": 0
+    },
+    "donor_checks": {
+      "metaCARP_assertions": 15,
+      "Haunted_Phonography_tests": 22,
+      "Static_Live_tests": 7
+    }
+  },
+  "editable_work": {
+    "original": {
+      "session_sha256": "bb94f256d28ca24f99c9c3a6dafb57729ef47221c0baa759890ea5fd5cbeb671",
+      "mix": {
+        "sha256": "5644228e9c2496fbbb8f9627f958e80176ef26f737d12272bd0fe05bed6e9a11",
+        "bytes": 1843244,
+        "frames": 460800,
+        "channels": 2,
+        "rate": 48000,
+        "peak": 24248
+      },
+      "track_count": 3,
+      "editable": true,
+      "model_required": false,
+      "publication": false
+    },
+    "cold_local_return": {
+      "session_sha256": "bb94f256d28ca24f99c9c3a6dafb57729ef47221c0baa759890ea5fd5cbeb671",
+      "mix": {
+        "sha256": "5644228e9c2496fbbb8f9627f958e80176ef26f737d12272bd0fe05bed6e9a11",
+        "bytes": 1843244,
+        "frames": 460800,
+        "channels": 2,
+        "rate": 48000,
+        "peak": 24248
+      },
+      "track_count": 3,
+      "editable": true,
+      "model_required": false,
+      "publication": false
+    },
+    "rearrangement": {
+      "session_sha256": "ac9d4a186c3e7cd673d98e360f9014824aa2ba4769266e32d7c3f5ff0e87c4d0",
+      "mix": {
+        "sha256": "36b3e09342b7d3676a6520238165514e555f61df1e362114868eb4e6680ed13c",
+        "bytes": 1843244,
+        "frames": 460800,
+        "channels": 2,
+        "rate": 48000,
+        "peak": 24248
+      },
+      "track_count": 3,
+      "editable": true,
+      "model_required": false,
+      "publication": false
+    },
+    "unchanged_original": true,
+    "weights_in_return": false
+  },
+  "work_copy": {
+    "bytes": 4068357,
+    "sha256": "d4e491a08b4abd52cac0228fdeabd866a3f4fe3442e59605f689722f04c70c0f",
+    "entries": [
+      "dream-plan.json",
+      "dream-admission.json",
+      "answer-score.json",
+      "answer.mid",
+      "static-live-packet.json",
+      "phonography-receipt.json",
+      "play.mid",
+      "dream.wav",
+      "metacarp-receipt.json",
+      "band-receipt.json",
+      "dream-receipt.json",
+      "answer.wav",
+      "dream-request.json",
+      "play.wav",
+      "play-score.json",
+      "mix.wav",
+      "session.json",
+      "manifest.json"
+    ],
+    "no_models_executables_or_credentials": true
+  },
+  "private_optional_binary_package": {
+    "bytes": 2373768,
+    "sha256": "99095012c6a1caa4c038e0c5ab89e67053fd49a4d4f1209d8dc2e599a99bb8ba",
+    "model_weights_present": false
+  },
+  "checks": {
+    "unit_tests": 7,
+    "native_runtime_controls": {
+      "actual_resource_hold": {
+        "ace-lm": {
+          "wall_seconds": 1.366,
+          "peak_rss_kib": 279016,
+          "cpu_user_seconds": 0.258999,
+          "cpu_system_seconds": 0.413431,
+          "exit": -15
+        }
+      },
+      "actual_running_cancel": {
+        "ace-lm": {
+          "cpu_system_seconds": 0.158999,
+          "cpu_user_seconds": 0.109493,
+          "exit": -15,
+          "peak_rss_kib": 377256,
+          "wall_seconds": 0.561
+        }
+      },
+      "same_size_counterfeit_hold": "Model changed"
+    },
+    "web_api": {
+      "create_edit_score_preserves_ancestor": true,
+      "actual_work_copy_return": {
+        "session_sha256": "bb94f256d28ca24f99c9c3a6dafb57729ef47221c0baa759890ea5fd5cbeb671",
+        "mix": {
+          "sha256": "5644228e9c2496fbbb8f9627f958e80176ef26f737d12272bd0fe05bed6e9a11",
+          "bytes": 1843244,
+          "frames": 460800,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 24248
+        },
+        "track_count": 3,
+        "editable": true,
+        "model_required": false,
+        "publication": false
+      },
+      "export_real_work": true,
+      "native_GHoT_queued_cancelled_via_web": true,
+      "key_refusal": true
+    },
+    "browser_returned_guest_bytes": {
+      "browser_played_actual_restored_wave": true,
+      "duration": 9.6,
+      "arrangement_edited": true,
+      "original_preserved": true,
+      "requests_outside_loopback": 0,
+      "browser": "Chromium"
+    },
+    "browser_screenshot_sha256": "280a6fa5f7afc30de18e924390efc91b57a1bb2737104c908c1d8907f8e703d1"
+  },
+  "fresh_home": {
+    "baseline_iso_sha256": "b11107c18b1d7da4ac8b45d327f2fc76c60b7b4e58f9ddeb0d765493503ba677",
+    "install_verified": true,
+    "network_adapter": "none",
+    "restored_exact_mix_and_editable_scores": true,
+    "apphouse_sibling_ready": true,
+    "first_guest_browser": "HOLD: lexical declaration shadowed session list; actual data restored",
+    "second_guest_diagnostic": true,
+    "corrected_host_browser_playback": true,
+    "returned_mix_extracted_from_stopped_disk_sha256": "5644228e9c2496fbbb8f9627f958e80176ef26f737d12272bd0fe05bed6e9a11",
+    "cold_offline": {
+      "REC008_COLD_SESSION_PRESENT_NO_ENGINE_MODEL_OR_SOURCE_ARCHIVE": true,
+      "REC008_COLD_HOME_DOOR_BROWSER": true,
+      "REC008_BROWSER_DECODED_PLAYABLE_WAV": true,
+      "REC008_BROWSER_ARRANGEMENT_REVISION_PRESERVED_ANCESTOR": true,
+      "REC008_COLD_GUEST_PASS": true
+    },
+    "cold_serial_sha256": "7192607a0fd7b9a794974049f7de4895bd1300b6cc4f1cd70dd81203504078bd",
+    "cold_screenshot_sha256": "83aa106003c838152a7382e3420e402f299e11402cb88d7be3960308fdf89fda"
+  },
+  "human_listening": "Separate human listening feedback indicated usefulness as an instrument contribution. Private conversation details excluded.",
+  "nonclaims": [
+    "No actual human performance in synthetic fixture",
+    "No public music release or ingestion of private music catalog",
+    "No cross hardware deterministic neural generation",
+    "No live hardware microphone or professional DAW latency test",
+    "No distributed routing enabled",
+    "No model redistribution",
+    "No new ISO, merge or deployment"
+  ]
+}

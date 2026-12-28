@@ -1,0 +1,55 @@
+{
+  "repo": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF",
+  "revision": "666ac70204440867d8c01ba4b119cc79c95b370a",
+  "license": "mit",
+  "model_card": {
+    "language": [
+      "en",
+      "fr",
+      "zh",
+      "ja",
+      "ko",
+      "de",
+      "es",
+      "it",
+      "pt",
+      "ru"
+    ],
+    "tags": [
+      "music-generation",
+      "text-to-music",
+      "ggml",
+      "gguf",
+      "cpp",
+      "ace-step",
+      "diffusion",
+      "flow-matching"
+    ],
+    "license": "mit",
+    "base_model": [
+      "ACE-Step/Ace-Step1.5"
+    ]
+  },
+  "files": {
+    "Qwen3-Embedding-0.6B-Q8_0.gguf": {
+      "bytes": 784144960,
+      "sha256": "972f23255e46adfe744a0eb9a0039f3c63988f65753b0968d776e8b27168c321",
+      "blob": "1d3bc4fb98111a4433e7483b16ae497ea0bb2a44"
+    },
+    "acestep-5Hz-lm-0.6B-Q8_0.gguf": {
+      "bytes": 709846656,
+      "sha256": "bdaf9e292d4470f31c19cafeaca1b74936a114667e3a85e5d33b65247e9908ec",
+      "blob": "9ea049e7432ac47397d54422c43a59a7393910ec"
+    },
+    "acestep-v15-turbo-Q4_K_M.gguf": {
+      "bytes": 1445710272,
+      "sha256": "55b4d8514850f3d0f82536f37e99673aaf48df802b5ae5b153eea32a2e2daa5e",
+      "blob": "f2abb9dfdce842df134649eb7dd6d5ef7052d8a3"
+    },
+    "vae-BF16.gguf": {
+      "bytes": 337420928,
+      "sha256": "0599862ac5d15cd308e1d2e368373aea6c02e25ebd1737ad4a4562a0901b0ef8",
+      "blob": "10a01a944349ba7fc42b53aefda89f8673000df7"
+    }
+  }
+}

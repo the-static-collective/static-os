@@ -1,0 +1,111 @@
+{
+  "phono": {
+    "repo": "the-static-collective/the-haunted-phonography",
+    "commit": "f5709e096756055e1a28c95ac5f9e79873319631",
+    "files": {
+      "score.mjs": {
+        "path": "src/score.mjs",
+        "blob": "cc26d81836f9c0fbbe502bc9b27c4dc53d99e3fd",
+        "sha256": "e0eebb58f759c70853c7235bb033b83d9dfb67d3b675f15e8d2e63a3651e3c4d"
+      },
+      "performance.mjs": {
+        "path": "src/performance.mjs",
+        "blob": "5d72c415719785c4176dba58eb161c0524e4d533",
+        "sha256": "bb5a23cc2bfaf20b7585b9de84decd313876faf383ba3e481c5d34d04c2122ca"
+      },
+      "provenance.mjs": {
+        "path": "src/provenance.mjs",
+        "blob": "77bf6d82ced7bafa2881540e8af90bc619fc7365",
+        "sha256": "cff102e40ab01ed81f14b058eea4d9da91689b0d0390e9a71dff09be02df3572"
+      },
+      "receipt.mjs": {
+        "path": "src/receipt.mjs",
+        "blob": "ddf423efd17d793941f2003672ed23876472a6d3",
+        "sha256": "e0d7224f07dc8163b4b51453c426dd972a4fd0fb6e9538963cadbf2acbe6698a"
+      },
+      "midi.mjs": {
+        "path": "src/midi.mjs",
+        "blob": "e7ae2a121cd27c91ce1e48584522bc8ce6e6d58b",
+        "sha256": "054cc6de45fdcf9647abe59909b8ab27bc22182d671301e5c1e0e0cb052acf09"
+      },
+      "observations.mjs": {
+        "path": "src/observations.mjs",
+        "blob": "c90eff7c944cc72b8ebf548deac07df23fdc8b06",
+        "sha256": "ec419d1cbfa728a0213fbf7437f8f609c5d73301eae06eddb1a3f1549286bd7d"
+      },
+      "source.mjs": {
+        "path": "src/source.mjs",
+        "blob": "baf92e3c49879f4c1c845954ac84c18ec88f430d",
+        "sha256": "bd0576f50bf122188c47a05ef2ac6207097f0cbc45697bd0ac0d5d9e8064cced"
+      },
+      "mutation.mjs": {
+        "path": "src/mutation.mjs",
+        "blob": "0defce110ee111ebd9340ad4eefaca70d7a58788",
+        "sha256": "ce3c5f682a965fad9404426007448c19df715361cb20ae3e38d6f81bac9a8009"
+      }
+    }
+  },
+  "metacarp": {
+    "repo": "the-static-collective/metaCARP",
+    "commit": "56641c03e36a57350a3eba1dfc24e3c4d0eb0d5c",
+    "files": {
+      "core.js": {
+        "path": "core.js",
+        "blob": "e17ade4eb6a661a64772cd9c7fc0707fd66e5bd0",
+        "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac"
+      }
+    }
+  },
+  "static-live": {
+    "repo": "the-static-collective/static-live",
+    "commit": "810b1e80070174517935b4fcfc08f938473df213",
+    "files": {
+      "phonograph-intake.js": {
+        "path": "src/phonograph-intake.js",
+        "blob": "4a55774ac3de235f4b4f7ec004ecd1c6a767071a",
+        "sha256": "4d4f57cabbb4135aa8fbcbd926f6ea79b41397b8d0465f1b6034ddad1dae92bc"
+      },
+      "canonical-json.js": {
+        "path": "src/canonical-json.js",
+        "blob": "2b0bea00f057f6170837bdc0189e0ee70be6232c",
+        "sha256": "0c90dc08618d110f0346eba563fac617191c49eec6351651119ad4e1a07caf48"
+      }
+    }
+  },
+  "band-runtime": {
+    "repo": "the-static-collective/band-runtime",
+    "commit": "081c5742dae49153a3b554db1f2f9be48078a93e",
+    "files": {
+      "events.ts": {
+        "path": "src/events.ts",
+        "blob": "7c2f26a62a81261129d976a552b770906228fac3",
+        "sha256": "d95eb8eb69aded6aac2abf78ae7b25cf310b27ade59dcca0316a825fe8726fe8"
+      },
+      "projection.ts": {
+        "path": "src/projection.ts",
+        "blob": "a49dbd5bfc88b8fb95dcc716945f791f463b139a",
+        "sha256": "78008df0d7bcebf9f01ee52f7d16afc5027d562b41ae0e5e53c4098eed8e0afb"
+      },
+      "store.ts": {
+        "path": "src/store.ts",
+        "blob": "2004b0fe9afb8be80f5939b733f2d94d45c58504",
+        "sha256": "7497c5363cb76d6bf43f1bb029eda1b693657c337e9ab8c9933a3ca3970e0c64"
+      },
+      "creative-room-bridge.ts": {
+        "path": "src/creative-room-bridge.ts",
+        "blob": "84a5917759f73ab3f0f48567f9eab754070e66ea",
+        "sha256": "31806bae158346f143a79a633a80aa96653f343dfad5dad9a486bc4bda1adf13"
+      },
+      "admission.ts": {
+        "path": "src/admission.ts",
+        "blob": "29b1b5baf7f90ae5545d304b232516e372aa0d4c",
+        "sha256": "6a3c6932ff4ab9267786bc1e989ce1ea06a1f88028d69f0277cbc6a97bfb03d9"
+      },
+      "runtime.ts": {
+        "path": "src/runtime.ts",
+        "blob": "97df016a88a53695136e2bf43a3dadea564fdf67",
+        "sha256": "a2aef821e0d1e578013d2b17ced0393cf5752dbcd623f93243fb7d2910c82284"
+      }
+    }
+  }
+}

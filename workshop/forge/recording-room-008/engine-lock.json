@@ -1,0 +1,39 @@
+{
+  "repo": "https://github.com/ServeurpersoCom/acestep.cpp",
+  "commit": "dea01b490beb0a58dfd6d4b8d37bfb8392236176",
+  "ggml_commit": "9b044a1dabb929ba14444fab3fdff5ddebe067ee",
+  "license": "MIT License",
+  "license_sha256": "43e5610846745c687f675badd848d769c8af0a671604efe45cb1466517fd3ddb",
+  "ggml_license_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+  "build": "Linux x86_64 CPU only, GCC, GGML Release O3, core and CLI O1, AVX2/FMA/F16C, static GGML, no GPU/RPC/BLAS",
+  "binaries": {
+    "ace-lm": {
+      "sha256": "076b0db53707ba707ee893ed88d217541c9af3133ee1b6b3570eca4e1388016d",
+      "bytes": 2875000,
+      "version_help": "acestep.cpp dea01b4 (2026-12-14)",
+      "dependencies": [
+        "linux-vdso.so.1",
+        "libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1",
+        "libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6",
+        "libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6",
+        "libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1",
+        "libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6",
+        "/lib64/ld-linux-x86-64.so.2"
+      ]
+    },
+    "ace-synth": {
+      "sha256": "9ad8db832e65085c62551f9665c8012660ed3e46b23039336072cddb18915d44",
+      "bytes": 3019080,
+      "version_help": "acestep.cpp dea01b4 (2026-12-14)",
+      "dependencies": [
+        "linux-vdso.so.1",
+        "libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1",
+        "libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6",
+        "libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6",
+        "libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1",
+        "libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6",
+        "/lib64/ld-linux-x86-64.so.2"
+      ]
+    }
+  }
+}
