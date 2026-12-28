@@ -1,0 +1,236 @@
+{
+  "schema": "static.image-foundry.proof/v1",
+  "parent": "6baefe18ad7930f330edae8cff39b835cc4eabb4",
+  "status": "PASS",
+  "engine": {
+    "repo": "https://github.com/leejet/stable-diffusion.cpp",
+    "commit": "400a53052b71177602590abfb33f8a39829d7d0a",
+    "license": "MIT",
+    "license_sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee",
+    "ggml_commit": "1b15aef807daf06dd5b1818970f53a1f1855fc73",
+    "ggml_license_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "submodules": {
+      "examples/server/frontend": {
+        "commit": "9e1a84d48956296d3e6241ce2ab9a1fe274c40e1",
+        "acquired": false
+      },
+      "ggml": {
+        "commit": "1b15aef807daf06dd5b1818970f53a1f1855fc73",
+        "acquired": true
+      },
+      "thirdparty/cutlass": {
+        "commit": "ad7b2f5e84fcfa124cb02b91d5bd26d238c0459e",
+        "acquired": false
+      },
+      "thirdparty/libwebm": {
+        "commit": "5bf12267eea773a32fcf4949de52b0add158a8d5",
+        "acquired": false
+      },
+      "thirdparty/libwebp": {
+        "commit": "0c9546f7efc61eac7f79ae115c3f99c91c21c443",
+        "acquired": false
+      },
+      "thirdparty/opus": {
+        "commit": "22244de5a79bd1d6d623c32e72bf1954b56235be",
+        "acquired": false
+      }
+    },
+    "binary_sha256": "3a8c9335e392276726ca5d4ddc0d450a882c0c89ba696a0ec693ddeac5b35ebb",
+    "binary_bytes": 57171560,
+    "architecture": "Linux x86_64; SSE4.2, AVX, AVX2, FMA, F16C, BMI2; OpenMP; GLIBC and libstdc++ as linked here",
+    "build_config": "GGML Release O3, stable-diffusion/CLI O1 external CMake target configuration; GPU/RPC/TLS/WebP/WebM disabled; 5 jobs for final build",
+    "status": "CHECKED_CPU_BUILD",
+    "dependencies": [
+      "linux-vdso.so.1",
+      "libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1",
+      "libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6",
+      "libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6",
+      "libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1",
+      "libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6",
+      "/lib64/ld-linux-x86-64.so.2"
+    ],
+    "version": "stable-diffusion.cpp version unknown, commit 400a530",
+    "device_report_sha256": "2ddc0a73cd83edda4b8addefa35cf56d6cd5e0f894af285fc806c42aa5f8c3a5",
+    "compiled_options_help_sha256": "69bec2438c2cfef242cc325c61e24c160b8ce632cc6f5ae330fcf8398bc11638",
+    "compiler": "GCC 14.2.0, CMake 3.31.6, Ninja 1.12.1"
+  },
+  "model": {
+    "id": "sd15-emaonly-safetensors",
+    "repo": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "filename": "v1-5-pruned-emaonly.safetensors",
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "bytes": 4265146304,
+    "license": "CreativeML OpenRAIL-M",
+    "license_url": "https://huggingface.co/spaces/CompVis/stable-diffusion-license",
+    "model_card_sha256": "2079161f9df7524bd9eca5e53ff5911271b8551e0f868b7b5a92b84776df28a3",
+    "download_url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned-emaonly.safetensors"
+  },
+  "model_enrollment": {
+    "id": "sd15-emaonly-safetensors",
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "bytes": 4265146304,
+    "location": "local reference only"
+  },
+  "build": {
+    "exit": 0,
+    "wall_seconds": 977.39,
+    "minimum_host_available_mib": 1423,
+    "memory_hold": false,
+    "max_child_rss_kib": 3283052
+  },
+  "initial_optimization_attempt": "O3 application compile stopped for build memory pressure; final O1 application with O3 GGML numerical backend succeeded",
+  "native_submission": {
+    "id": "207c2b21484746edb22d5d9df074ffd7",
+    "state": "QUEUED",
+    "parameters_sha256": "92ec4bd50e4fa66d381d3bb58bf4ee2c30705bbf1c787bff1ea422d638ca3719",
+    "execution": "NONE",
+    "ghot_receipt": "receipt-2532df18-cd81-4846-8c1d-e9a715cb231d",
+    "capillary_receipt": "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d"
+  },
+  "engine_admission": {
+    "id": "0a1cad001c43d2feb496e5292067662df8cc946ca36200b7d74341b50a8775dd",
+    "state": "checked",
+    "active_unchanged": null
+  },
+  "native_result": {
+    "engine": "3a8c9335e392276726ca5d4ddc0d450a882c0c89ba696a0ec693ddeac5b35ebb",
+    "execution": "CPU_ONLY_NATIVE",
+    "generated_kind": "DIFFUSION_GENERATED",
+    "job_id": "207c2b21484746edb22d5d9df074ffd7",
+    "metrics": {
+      "cpu_system_seconds": 16.806,
+      "cpu_user_seconds": 261.606,
+      "exit_code": 0,
+      "peak_rss_kib": 2127752,
+      "total_job_seconds": 59.486,
+      "wall_seconds": 47.978
+    },
+    "model": {
+      "bytes": 4265146304,
+      "download_url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned-emaonly.safetensors",
+      "filename": "v1-5-pruned-emaonly.safetensors",
+      "id": "sd15-emaonly-safetensors",
+      "license": "CreativeML OpenRAIL-M",
+      "license_url": "https://huggingface.co/spaces/CompVis/stable-diffusion-license",
+      "model_card_sha256": "2079161f9df7524bd9eca5e53ff5911271b8551e0f868b7b5a92b84776df28a3",
+      "repo": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa"
+    },
+    "network": "socket-denied-seccomp",
+    "original_photograph": false,
+    "parameters": {
+      "height": 256,
+      "model": "sd15-emaonly-safetensors",
+      "prompt": "A miniature storybook illustration of a mossy stone cottage on a floating island, a warm amber window glowing in blue twilight, soft watercolor and ink, clean composition, no text",
+      "rss_mib": 6144,
+      "schema": "static.image-foundry.job/v1",
+      "seed": 96313,
+      "steps": 6,
+      "threads": 6,
+      "wall_seconds": 300,
+      "width": 256
+    },
+    "parameters_sha256": "92ec4bd50e4fa66d381d3bb58bf4ee2c30705bbf1c787bff1ea422d638ca3719",
+    "publication": false,
+    "rng": "cpu",
+    "sampling_method": "euler_a",
+    "schema": "static.image-foundry.result/v1",
+    "weight_runtime_type": "q8_0",
+    "witness": {
+      "bytes": 157445,
+      "decoded": true,
+      "format": "PNG",
+      "height": 256,
+      "sha256": "725a32c29c9e118463db30cdffad5ab81b487e3c5b89227e39657eb08e4ea76b",
+      "width": 256
+    }
+  },
+  "work_copy": {
+    "bytes": 152916,
+    "sha256": "88e9de1b10f5abfc3701db0ba18527caca4d8394ee5eec43fe692d36bcc9e839",
+    "model_or_binary_bundled": false
+  },
+  "negative_and_recovery_controls": {
+    "missing_model": {
+      "state": "HOLD_MODEL",
+      "reason": "Missing or unsafe record"
+    },
+    "altered_same_size_weights": {
+      "state": "HOLD_MODEL",
+      "reason": "Model weights changed"
+    },
+    "actual_resource_exhaustion": {
+      "state": "HOLD_RESOURCE",
+      "reason": "RESOURCE_RSS",
+      "metrics": {
+        "wall_seconds": 0.983,
+        "total_job_seconds": 6.515,
+        "peak_rss_kib": 218776,
+        "exit_code": -15,
+        "cpu_user_seconds": 0.613,
+        "cpu_system_seconds": 0.932
+      }
+    },
+    "actual_running_cancellation": {
+      "state": "CANCELLED",
+      "reason": "CANCELLED",
+      "metrics": {
+        "cpu_system_seconds": 0.069,
+        "cpu_user_seconds": 0.121,
+        "exit_code": -15,
+        "peak_rss_kib": 50440,
+        "total_job_seconds": 6.046,
+        "wall_seconds": 0.406
+      }
+    },
+    "ordinary_return_without_model_binary": {
+      "id": "64c49db469f82d5e15771466993338c4106abec114f1dd15d614d830d17facca",
+      "witness": {
+        "bytes": 157445,
+        "decoded": true,
+        "format": "PNG",
+        "height": 256,
+        "sha256": "725a32c29c9e118463db30cdffad5ab81b487e3c5b89227e39657eb08e4ea76b",
+        "width": 256
+      },
+      "model_required_to_view": false,
+      "original_photograph": false
+    },
+    "modified_output_refused": "Restored image differs"
+  },
+  "unit_tests": {
+    "count": 5,
+    "passed": 5
+  },
+  "host_browser_before_engine_available": {
+    "actual_native_ghot_queue_via_browser": true,
+    "cancelled_queued_job": true,
+    "engine_model_missing_displayed": true,
+    "no_diffusion_claimed": true
+  },
+  "fresh_offline_qemu": {
+    "markers": {
+      "IMAGE_007_HOME_DOOR_FOUND": true,
+      "IMAGE_007_FRESH_NO_ENGINE_MODEL_OR_JOBS": true,
+      "IMAGE_007_NATIVE_RETURN_EXACT_WITHOUT_WEIGHTS": true,
+      "IMAGE_007_GENERATED_DESK_MEMORY_NOT_ORIGINAL_PHOTOGRAPHY": true,
+      "IMAGE_007_APPHOUSE_NATIVE_TOOLSHED_DISTINCT_ROOM": true,
+      "IMAGE_007_BROWSER_RENDERED_REAL_RESTORED_IMAGE": true,
+      "IMAGE_007_GUEST_PASS": true
+    },
+    "network_adapter": "none",
+    "engine_or_model_bundled": false,
+    "serial_log_sha256": "182e9793c4006d921993870c4969d2f60afaca573d44a4384e77e04489a50dcc",
+    "screenshot_sha256": "a01455a49394d7a64f37a1419b2218e6906670353aed9f4576bd5bdbd965e53b"
+  },
+  "nonclaims": [
+    "No physical-device or Windows execution",
+    "No fresh image generation inside the guest; actual Linux CPU generation on host and exact-byte offline guest return are separate",
+    "No stochastic equality across hardware",
+    "No model or binary in repository or work copy",
+    "No private photography used or public image publication",
+    "No new ISO, merge or deployment"
+  ]
+}
