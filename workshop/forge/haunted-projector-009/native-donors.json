@@ -1,0 +1,129 @@
+{
+  "haunted-blender": {
+    "repo": "the-static-collective/the-haunted-blender",
+    "commit": "55a4dbdc6affe6f869f9f2ed467aae0a8940899a",
+    "files": {
+      "native/haunted_blender/parts_harvester.py": {
+        "path": "haunted_blender/parts_harvester.py",
+        "blob": "695c70213fedce16aaaf589f6416898a64a20f75",
+        "sha256": "69238d31b858bad1737a8bae92b2d7a047d7930ce5a36545813d02c92b6b08a7"
+      },
+      "native/haunted_blender/moving_insert_stage.py": {
+        "path": "haunted_blender/moving_insert_stage.py",
+        "blob": "edf7e6be4ee6e2f8fe96d39ef94fa535ad59be70",
+        "sha256": "c754227c8b18bd9d80a1a2d3a7e9ea840436b8c3629ea971747f609d48eb9f65"
+      },
+      "native/haunted_blender/flow_pantry.py": {
+        "path": "haunted_blender/flow_pantry.py",
+        "blob": "4bd54ab926637f78848ae7bff773dc3d5e18db4f",
+        "sha256": "3307ec9e9e5821263c091bcb6b85745f9555a20eec49d0d30f91230aa7515fa9"
+      },
+      "native/haunted_blender/stage_compost.py": {
+        "path": "haunted_blender/stage_compost.py",
+        "blob": "f3f1aef1994a2887094b9594e6df55463328160a",
+        "sha256": "792d80dbd8d3ae1140b67581851621ba06168c20ec90f4d915068fc20c718535"
+      },
+      "native/haunted_blender/weakest_window_doctor.py": {
+        "path": "haunted_blender/weakest_window_doctor.py",
+        "blob": "ea1a175a54dde2253cdd2a146f7950ddb24648b9",
+        "sha256": "aa3981ae1fadb3188695c6405d143ce3b2219b5559bb838f4761d1597ac386a6"
+      },
+      "native/haunted_blender/zero_dollar_mill.py": {
+        "path": "haunted_blender/zero_dollar_mill.py",
+        "blob": "31bd435573ec6acbf84c0889fe4565dfd0eface3",
+        "sha256": "e4283909fcf5994f07c519eaaada23ac2ed53284af35f23e51c84ac70682f1a6"
+      }
+    }
+  },
+  "haunted-toaster": {
+    "repo": "the-static-collective/the-haunted-toaster",
+    "commit": "3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+    "files": {
+      "native/toaster/generation/canonical.cjs": {
+        "path": "src/full-measure/src/generation/canonical.cjs",
+        "blob": "00b0231d001c6d51322d65a12153782cab2e6072",
+        "sha256": "e3125dfe267ab82c65b4cf21b8591e2ad03ab268d80e5bbada9a75a7993ed9b2"
+      },
+      "native/toaster/memory/memory-projection.cjs": {
+        "path": "src/full-measure/src/memory/memory-projection.cjs",
+        "blob": "7f5f04d277deab6fc3504a0b5849e34ba857c3b6",
+        "sha256": "02b3b3c3bcfd7f5669ac895fa275fca20651cfa118ac1a4584035de7ab6f3bb3"
+      },
+      "native/toaster/memory/receipt-archive.cjs": {
+        "path": "src/full-measure/src/memory/receipt-archive.cjs",
+        "blob": "8e6496dee41bfe1a043001145b8855c13e1c4312",
+        "sha256": "81613d4fb1c01cfe9a72e33621fbadd6aa775a1ffb1df63b0ebcd331274e4770"
+      },
+      "native/toaster/memory/human-verdict.cjs": {
+        "path": "src/full-measure/src/memory/human-verdict.cjs",
+        "blob": "1c67eb7d0aad44b1889cd7e34012b6bc8416da80",
+        "sha256": "c62c42c44df85ce6848011c4aa945d7464c7ed1fe3224e65abdf09b300197fa9"
+      }
+    }
+  },
+  "humkin-native-java": {
+    "repo": "the-static-collective/HUMKIN",
+    "commit": "8c16e1a6e46adb045f92d9dc16c77ad80c09d1e4",
+    "files": {
+      "native/humkin/FractalSignalPattern.java": {
+        "path": "apps/android/app/src/main/java/org/abundent/humkinradio/FractalSignalPattern.java",
+        "blob": "20e96c68d916db2cffc3fe3f8c0509d7d4f412a9",
+        "sha256": "c585e7d71f0be585839983d5e90565b10b23777e89950e4e2f70a5299f70a791"
+      },
+      "native/humkin/WarmStaticBed.java": {
+        "path": "apps/android/app/src/main/java/org/abundent/humkinradio/WarmStaticBed.java",
+        "blob": "a5f97f7bffc0bcb51322d18659367d1b900eeddb",
+        "sha256": "6d5e35bea9b762db2d0d988fca2a6d042a3cb81a779fb55a564ddf1e4bbcb1c3"
+      },
+      "native/humkin/RadioPlaybackService.java": {
+        "path": "apps/android/app/src/main/java/org/abundent/humkinradio/RadioPlaybackService.java",
+        "blob": "a6406600c943b8c504826d47c003cc50e28ad22e",
+        "sha256": "ec5e4dcfddf27b3563962e27e28908fd28a14f45931c223051749331cf09a697",
+        "recovered_and_verified_not_bundled": true
+      }
+    }
+  },
+  "humkin-web-port": {
+    "repo": "the-static-collective/HUMKIN",
+    "commit": "941cc8453748fb3ac16194fc6e4f0d4d293c6814",
+    "files": {
+      "native/humkin/signal-weather.mjs": {
+        "path": "fmstudio/receiver/signal-weather.mjs",
+        "blob": "6758d70c3229137f8656f117bcef5f2b5f79f07e",
+        "sha256": "02bb062fd0467ab651a0d12d46f12d548efd0df1676ea1ca846117392aeefefa"
+      }
+    }
+  },
+  "static-memory-home": {
+    "repo": "the-static-collective/static-os",
+    "commit": "77eb47c57b79112bbe5c3b7781acfb78600844c1",
+    "files": {
+      "native/memory-home/static_memory.py": {
+        "path": "workshop/offline/static_memory.py",
+        "blob": "104771ffd31b0578bcfb8f92fe517706766bf714",
+        "sha256": "8309193ee84d7a02ee63a6c02e8ba77c3d9b33e2b0edd4a2ff9d41e1ae369674"
+      },
+      "native/memory-home/ghot_archive.py": {
+        "path": "workshop/offline/ghot_archive.py",
+        "blob": "f1931fab139cad513b98c3fa7cdb5a64c1230e66",
+        "sha256": "e39364b80f5243aa0032254e70b532b15dbccff22072e050f8d24da78e5108c9"
+      },
+      "native/memory-home/ghot_presence.py": {
+        "path": "workshop/offline/ghot_presence.py",
+        "blob": "4456da271491e770bbb838e3a915207342694a5b",
+        "sha256": "85ee5f7daf8c71e164112f3c5bb3cf0c9215fa76dc2f644e45727a34c8dc1a8e"
+      }
+    }
+  },
+  "image-foundry-worker": {
+    "repo": "the-static-collective/static-os",
+    "commit": "77eb47c57b79112bbe5c3b7781acfb78600844c1",
+    "files": {
+      "native/image_foundry.py": {
+        "path": "workshop/forge/image-foundry-007/image_foundry.py",
+        "blob": "9a77a1f0ce37f0f0453b153cb304ab2ed34ace42",
+        "sha256": "9c8a4dd988e99a06cff05dce590242e5a3ef28a664f1102d629aaaf74d6dc186"
+      }
+    }
+  }
+}

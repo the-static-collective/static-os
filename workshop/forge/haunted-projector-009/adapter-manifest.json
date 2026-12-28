@@ -1,0 +1,1 @@
+{"schema":"ghot.external-adapter-manifest/v0","adapter_id":"haunted-projector-009","capabilities":[{"capability":"projector.screening.submit","protocol":"stdin-json/stdout-json-v0","command":"python3","args":["-B","screening-submit.py"],"timeout_seconds":15,"limits":{"queue_only":true,"execution":false,"publication":false,"local_only":true}}]}

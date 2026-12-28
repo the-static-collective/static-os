@@ -1,0 +1,846 @@
+{
+  "schema": "static.projector.acceptance/v1",
+  "parent": "77eb47c57b79112bbe5c3b7781acfb78600844c1",
+  "status": "PASS_FIRST_SCREENING",
+  "native_donors": {
+    "haunted-blender": {
+      "repo": "the-static-collective/the-haunted-blender",
+      "commit": "55a4dbdc6affe6f869f9f2ed467aae0a8940899a",
+      "files": {
+        "native/haunted_blender/parts_harvester.py": {
+          "path": "haunted_blender/parts_harvester.py",
+          "blob": "695c70213fedce16aaaf589f6416898a64a20f75",
+          "sha256": "69238d31b858bad1737a8bae92b2d7a047d7930ce5a36545813d02c92b6b08a7"
+        },
+        "native/haunted_blender/moving_insert_stage.py": {
+          "path": "haunted_blender/moving_insert_stage.py",
+          "blob": "edf7e6be4ee6e2f8fe96d39ef94fa535ad59be70",
+          "sha256": "c754227c8b18bd9d80a1a2d3a7e9ea840436b8c3629ea971747f609d48eb9f65"
+        },
+        "native/haunted_blender/flow_pantry.py": {
+          "path": "haunted_blender/flow_pantry.py",
+          "blob": "4bd54ab926637f78848ae7bff773dc3d5e18db4f",
+          "sha256": "3307ec9e9e5821263c091bcb6b85745f9555a20eec49d0d30f91230aa7515fa9"
+        },
+        "native/haunted_blender/stage_compost.py": {
+          "path": "haunted_blender/stage_compost.py",
+          "blob": "f3f1aef1994a2887094b9594e6df55463328160a",
+          "sha256": "792d80dbd8d3ae1140b67581851621ba06168c20ec90f4d915068fc20c718535"
+        },
+        "native/haunted_blender/weakest_window_doctor.py": {
+          "path": "haunted_blender/weakest_window_doctor.py",
+          "blob": "ea1a175a54dde2253cdd2a146f7950ddb24648b9",
+          "sha256": "aa3981ae1fadb3188695c6405d143ce3b2219b5559bb838f4761d1597ac386a6"
+        },
+        "native/haunted_blender/zero_dollar_mill.py": {
+          "path": "haunted_blender/zero_dollar_mill.py",
+          "blob": "31bd435573ec6acbf84c0889fe4565dfd0eface3",
+          "sha256": "e4283909fcf5994f07c519eaaada23ac2ed53284af35f23e51c84ac70682f1a6"
+        }
+      }
+    },
+    "haunted-toaster": {
+      "repo": "the-static-collective/the-haunted-toaster",
+      "commit": "3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+      "files": {
+        "native/toaster/generation/canonical.cjs": {
+          "path": "src/full-measure/src/generation/canonical.cjs",
+          "blob": "00b0231d001c6d51322d65a12153782cab2e6072",
+          "sha256": "e3125dfe267ab82c65b4cf21b8591e2ad03ab268d80e5bbada9a75a7993ed9b2"
+        },
+        "native/toaster/memory/memory-projection.cjs": {
+          "path": "src/full-measure/src/memory/memory-projection.cjs",
+          "blob": "7f5f04d277deab6fc3504a0b5849e34ba857c3b6",
+          "sha256": "02b3b3c3bcfd7f5669ac895fa275fca20651cfa118ac1a4584035de7ab6f3bb3"
+        },
+        "native/toaster/memory/receipt-archive.cjs": {
+          "path": "src/full-measure/src/memory/receipt-archive.cjs",
+          "blob": "8e6496dee41bfe1a043001145b8855c13e1c4312",
+          "sha256": "81613d4fb1c01cfe9a72e33621fbadd6aa775a1ffb1df63b0ebcd331274e4770"
+        },
+        "native/toaster/memory/human-verdict.cjs": {
+          "path": "src/full-measure/src/memory/human-verdict.cjs",
+          "blob": "1c67eb7d0aad44b1889cd7e34012b6bc8416da80",
+          "sha256": "c62c42c44df85ce6848011c4aa945d7464c7ed1fe3224e65abdf09b300197fa9"
+        }
+      }
+    },
+    "humkin-native-java": {
+      "repo": "the-static-collective/HUMKIN",
+      "commit": "8c16e1a6e46adb045f92d9dc16c77ad80c09d1e4",
+      "files": {
+        "native/humkin/FractalSignalPattern.java": {
+          "path": "apps/android/app/src/main/java/org/abundent/humkinradio/FractalSignalPattern.java",
+          "blob": "20e96c68d916db2cffc3fe3f8c0509d7d4f412a9",
+          "sha256": "c585e7d71f0be585839983d5e90565b10b23777e89950e4e2f70a5299f70a791"
+        },
+        "native/humkin/WarmStaticBed.java": {
+          "path": "apps/android/app/src/main/java/org/abundent/humkinradio/WarmStaticBed.java",
+          "blob": "a5f97f7bffc0bcb51322d18659367d1b900eeddb",
+          "sha256": "6d5e35bea9b762db2d0d988fca2a6d042a3cb81a779fb55a564ddf1e4bbcb1c3"
+        },
+        "native/humkin/RadioPlaybackService.java": {
+          "path": "apps/android/app/src/main/java/org/abundent/humkinradio/RadioPlaybackService.java",
+          "blob": "a6406600c943b8c504826d47c003cc50e28ad22e",
+          "sha256": "ec5e4dcfddf27b3563962e27e28908fd28a14f45931c223051749331cf09a697",
+          "recovered_and_verified_not_bundled": true
+        }
+      }
+    },
+    "humkin-web-port": {
+      "repo": "the-static-collective/HUMKIN",
+      "commit": "941cc8453748fb3ac16194fc6e4f0d4d293c6814",
+      "files": {
+        "native/humkin/signal-weather.mjs": {
+          "path": "fmstudio/receiver/signal-weather.mjs",
+          "blob": "6758d70c3229137f8656f117bcef5f2b5f79f07e",
+          "sha256": "02bb062fd0467ab651a0d12d46f12d548efd0df1676ea1ca846117392aeefefa"
+        }
+      }
+    },
+    "static-memory-home": {
+      "repo": "the-static-collective/static-os",
+      "commit": "77eb47c57b79112bbe5c3b7781acfb78600844c1",
+      "files": {
+        "native/memory-home/static_memory.py": {
+          "path": "workshop/offline/static_memory.py",
+          "blob": "104771ffd31b0578bcfb8f92fe517706766bf714",
+          "sha256": "8309193ee84d7a02ee63a6c02e8ba77c3d9b33e2b0edd4a2ff9d41e1ae369674"
+        },
+        "native/memory-home/ghot_archive.py": {
+          "path": "workshop/offline/ghot_archive.py",
+          "blob": "f1931fab139cad513b98c3fa7cdb5a64c1230e66",
+          "sha256": "e39364b80f5243aa0032254e70b532b15dbccff22072e050f8d24da78e5108c9"
+        },
+        "native/memory-home/ghot_presence.py": {
+          "path": "workshop/offline/ghot_presence.py",
+          "blob": "4456da271491e770bbb838e3a915207342694a5b",
+          "sha256": "85ee5f7daf8c71e164112f3c5bb3cf0c9215fa76dc2f644e45727a34c8dc1a8e"
+        }
+      }
+    },
+    "image-foundry-worker": {
+      "repo": "the-static-collective/static-os",
+      "commit": "77eb47c57b79112bbe5c3b7781acfb78600844c1",
+      "files": {
+        "native/image_foundry.py": {
+          "path": "workshop/forge/image-foundry-007/image_foundry.py",
+          "blob": "9a77a1f0ce37f0f0453b153cb304ab2ed34ace42",
+          "sha256": "9c8a4dd988e99a06cff05dce590242e5a3ef28a664f1102d629aaaf74d6dc186"
+        }
+      }
+    }
+  },
+  "fictional_stills": {
+    "engine": "Blender 4.3.2 Cycles CPU",
+    "samples": 32,
+    "initial_denoise_hold": "OpenImageDenoise unavailable; disabled native denoising rather than substituting another renderer",
+    "files": {
+      "02-water.png": "ddcca91f8d8d31f534d94d531a8c96715e045586cd742d0c6f4fc8f03dee19f0",
+      "03-return.png": "9f4613cfad081bfa9a682a99a005a0fe875131ee986fe7165468ced2b6102bc5",
+      "01-room.png": "c941d98dff13a82fe035f0c3eb7bb90ab66504be22a6553ac823890d567c068e"
+    }
+  },
+  "source_soundtrack": {
+    "sha256": "5644228e9c2496fbbb8f9627f958e80176ef26f737d12272bd0fe05bed6e9a11",
+    "origin": "Earlier user-authorized original Recording Room work; repeat/fade only"
+  },
+  "native_engine": {
+    "source": "https://github.com/leejet/stable-diffusion.cpp",
+    "commit": "400a53052b71177602590abfb33f8a39829d7d0a",
+    "ggml_commit": "1b15aef807daf06dd5b1818970f53a1f1855fc73",
+    "upstream_asset": {
+      "name": "sd-master-400a530-bin-Linux-Ubuntu-24.04-x86_64.zip",
+      "size": 35499266,
+      "digest": "sha256:d4ea6a1a1e3d98ae55efb136ea62c1e86406547896766fc14dd75cc75e9393dd",
+      "browser_download_url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-Linux-Ubuntu-24.04-x86_64.zip"
+    },
+    "binary_sha256": "b2af3911f712bd7c1c62a6da3270fb8191a16200bf2c93a8dcf81bab7b91c2c3",
+    "binary_files": {
+      "openssl.txt": "6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35",
+      "libggml.so": "3d39003244b4cea4341aaab5f5ef02515b2a8ae73a135024d4d22117b03e4eaf",
+      "libggml-cpu-sandybridge.so": "81b34ae03c7d7e7f63a5302c30c3197a2b0697d5830f782b85757a7341709b31",
+      "libggml-cpu-icelake.so": "635f294344a17805582a22ce10bf0297718e7b716d64b9e594ae8051c2aed951",
+      "start-server.sh": "3d409c246e2002a8028cac6ca8b67b87a6eab1a1ddcb93f5ebf62c0c92c6991f",
+      "libggml.so.1.3.0": "3d39003244b4cea4341aaab5f5ef02515b2a8ae73a135024d4d22117b03e4eaf",
+      "sd-cli": "b2af3911f712bd7c1c62a6da3270fb8191a16200bf2c93a8dcf81bab7b91c2c3",
+      "libggml-base.so.1.3.0": "1586ed1caa7cc6c30b5c17a65da80fbf6cc78802637c727c9abba3ab6e79ac83",
+      "libggml-cpu-cannonlake.so": "8b8ee0cbb9d828a949c8c88f8b532d77ab45ce47cbfc5c74d67c3836c078dcc3",
+      "libstable-diffusion.so": "e8ae1c1d73997cc2cdec4c4d023f23dab598bec5684527a00a4f0b90013b3147",
+      "libggml-cpu-ivybridge.so": "407a60bef757978f22218a6787db6e24173841cb4fbba0faea2f73dfcc7c66e9",
+      "opus.txt": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551",
+      "sd-server": "ea14cfc0714952a70a713691cdfbbb204175ed77f904d7f5ea3bce1b226fcaf7",
+      "stable-diffusion.cpp.txt": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee",
+      "libwebp.txt": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+      "ggml.txt": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "libggml-cpu-zen4.so": "072fb54d4760048f171bfc76bb80282636099a7d90127d66398b9955ebe4c7ed",
+      "libggml-cpu-sse42.so": "03700bc7f21d0be11b35f9c27619b00331ce4dc73c35a32424bae7e850b444f4",
+      "libggml-cpu-cascadelake.so": "970c3a36388e1ee15681932a152c01fdb2f1fee38fbb601ad9bf13cc92127f74",
+      "libggml-cpu-cooperlake.so": "569a8d7913298b905651ab1b21533c3df6408fcf331b547be454327ce74cc688",
+      "libggml-cpu-skylakex.so": "068ac045d61d0580d1548ded517d2fd8e9e11662847ccf3fcfede03e40c05d36",
+      "start-server.bat": "5b30356ccffc41b74843a5136b545db8591eef1672e6b997b7e25399b6e45510",
+      "libggml-base.so": "1586ed1caa7cc6c30b5c17a65da80fbf6cc78802637c727c9abba3ab6e79ac83",
+      "libggml-cpu-sapphirerapids.so": "da7c2d0abffe3b7f9d13203c5f99f636d38a3c9416c19f16e9ff99628aead7ae",
+      "libggml-cpu-haswell.so": "f1c1e9e2919c97d1f131502265999cc489556aa79e8e7ce7ef7efa2564c6c215",
+      "libggml-cpu-piledriver.so": "83296f2a114e740c879eab8c601d0a99241e40328dcf0a0279cacf3602ef37db",
+      "libggml.so.1": "3d39003244b4cea4341aaab5f5ef02515b2a8ae73a135024d4d22117b03e4eaf",
+      "libggml-cpu-x64.so": "ff4710542f26cd2f908ad7ada59437bf120522cc77a5aa8ae8c4e26d01c3eddc",
+      "libwebm.txt": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+      "libggml-cpu-alderlake.so": "315ffd2f49ec3f200d50827a168ae9ff8f54aedee811d048696697a47f9ebc06",
+      "libggml-base.so.1": "1586ed1caa7cc6c30b5c17a65da80fbf6cc78802637c727c9abba3ab6e79ac83"
+    },
+    "donor_template_sha256": "dd0abe3b69b123a2b8aedc8f0ddfabbeffdedb07107f725cb50c910930d1a5a9",
+    "adapted_template_sha256": "e9b81d2b029edb85744e7a2a1ab679579297ad624c8e75bf006db24b9e20e439",
+    "notes": "Official pinned CPU-only release, independently checked archive digest; not claimed same binary as 007 custom build."
+  },
+  "models": [
+    {
+      "name": "v1-5-pruned-emaonly.safetensors",
+      "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "remote": "v1-5-pruned-emaonly.safetensors",
+      "bytes": 4265146304,
+      "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+      "license": "CreativeML OpenRAIL-M"
+    },
+    {
+      "name": "v3_sd15_mm.ckpt",
+      "repo": "guoyww/animatediff",
+      "revision": "fdfe36afa161e51b3e9c24022b0e368d59e7345e",
+      "remote": "v3_sd15_mm.ckpt",
+      "bytes": 1673262583,
+      "sha256": "2412711886f61091846f53204aabc38aa6e09356d62a9808abe4daa802168343",
+      "license": "Apache-2.0 (upstream model card)"
+    }
+  ],
+  "model_acquisition": [
+    {
+      "name": "v1-5-pruned-emaonly.safetensors",
+      "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "remote": "v1-5-pruned-emaonly.safetensors",
+      "bytes": 4265146304,
+      "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+      "license": "CreativeML OpenRAIL-M",
+      "elapsed": 227.73
+    },
+    {
+      "name": "v3_sd15_mm.ckpt",
+      "repo": "guoyww/animatediff",
+      "revision": "fdfe36afa161e51b3e9c24022b0e368d59e7345e",
+      "remote": "v3_sd15_mm.ckpt",
+      "bytes": 1673262583,
+      "sha256": "2412711886f61091846f53204aabc38aa6e09356d62a9808abe4daa802168343",
+      "license": "Apache-2.0 (upstream model card)",
+      "elapsed": 79.54
+    }
+  ],
+  "native_video_dry_run": {
+    "exit": 0,
+    "reason": null,
+    "wall_seconds": 0.806,
+    "peak_rss_kib": 82920,
+    "cpu_user_seconds": 0.47607499999999997,
+    "cpu_system_seconds": 0.319719
+  },
+  "native_video_result": {
+    "status": "ACTUAL_CPU_ANIMATEDIFF",
+    "width": 192,
+    "height": 192,
+    "frames": "4",
+    "duration": "1.000000",
+    "sha256": "7ac12bb6be9b13f3d7f31522a25577ea7ebd163fb90dc4b28f3283855da37b9e",
+    "bytes": 55838,
+    "native": {
+      "exit": 0,
+      "reason": null,
+      "wall_seconds": 121.52,
+      "peak_rss_kib": 4283864,
+      "cpu_user_seconds": 656.175203,
+      "cpu_system_seconds": 11.083294
+    },
+    "smoke_test_not_quality_claim": true
+  },
+  "portable_checked_runner": {
+    "exit": 0,
+    "reason": null,
+    "wall_seconds": 0.406,
+    "peak_rss_kib": 23292,
+    "cpu_user_seconds": 0.022135,
+    "cpu_system_seconds": 0.030271
+  },
+  "ghot_capillary_jobs": [
+    {
+      "generation": 0,
+      "state": "SUCCEEDED",
+      "elapsed": 15.03,
+      "receipt": {
+        "capillary_receipt": "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d",
+        "execution": "NONE",
+        "ghot_receipt": "receipt-354f1d23-a597-49ed-82ea-6ce84b796212"
+      },
+      "execution": "LOCAL_CPU"
+    },
+    {
+      "generation": 1,
+      "state": "SUCCEEDED",
+      "elapsed": 5.115,
+      "receipt": {
+        "capillary_receipt": "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d",
+        "execution": "NONE",
+        "ghot_receipt": "receipt-e0f3445f-a8fd-435e-a405-b7ddedb4db9e"
+      },
+      "execution": "LOCAL_CPU"
+    },
+    {
+      "generation": 2,
+      "state": "SUCCEEDED",
+      "elapsed": 11.516,
+      "receipt": {
+        "capillary_receipt": "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d",
+        "execution": "NONE",
+        "ghot_receipt": "receipt-80012207-d0ce-4c78-b428-2cb2d1de9d7d"
+      },
+      "execution": "LOCAL_CPU"
+    },
+    {
+      "generation": 3,
+      "state": "SUCCEEDED",
+      "elapsed": 14.038,
+      "receipt": {
+        "capillary_receipt": "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d",
+        "execution": "NONE",
+        "ghot_receipt": "receipt-9071f6ea-deee-4d7f-b7bf-a46a2f60e0f6"
+      },
+      "execution": "LOCAL_CPU"
+    },
+    {
+      "generation": 4,
+      "state": "SUCCEEDED",
+      "elapsed": 12.533,
+      "receipt": {
+        "capillary_receipt": "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d",
+        "execution": "NONE",
+        "ghot_receipt": "receipt-e0c67e4e-dd62-44bb-83a4-812adb65fc4a"
+      },
+      "execution": "LOCAL_CPU"
+    }
+  ],
+  "screenings": [
+    {
+      "feature": "three-stills",
+      "film_sha256": "145a853cccaabfbb17c88b5776cbac6f6df43d73f55295c5c2186e98fe862fae",
+      "generation": 0,
+      "notes": {
+        "music": "Original Morning Carp mix repeated and faded; no new soundtrack generation",
+        "stills": "synthetic Blender stage"
+      },
+      "parent": null,
+      "publication": false,
+      "schema": "static.projector.screening-receipt/v1",
+      "source_manifest_sha256": "1e3c6df71372e21da8ea5b9c727a4f47a1ec4d8cf7aaa49cdbadeea7cb78062f",
+      "witness": {
+        "audio_codec": "aac",
+        "bytes": 1045462,
+        "decoded": true,
+        "duration": 60.0,
+        "frames": "1440",
+        "height": 360,
+        "sha256": "145a853cccaabfbb17c88b5776cbac6f6df43d73f55295c5c2186e98fe862fae",
+        "video_codec": "h264",
+        "width": 640
+      }
+    },
+    {
+      "feature": "native-phi-cinematic-cues",
+      "film_sha256": "5424ab388ff942f12af6cf040cd10a58e95ce9c6eeb72220bdc2f4dc9f5e8bee",
+      "generation": 1,
+      "notes": {
+        "commands": 31,
+        "cues": [
+          {
+            "at": 22.826,
+            "delayMs": 22826,
+            "depth": 0.13945825397968292,
+            "durationMs": 364,
+            "gesture": "material light / camera breath"
+          },
+          {
+            "at": 33.625,
+            "delayMs": 10435,
+            "depth": 0.09873847663402557,
+            "durationMs": 291,
+            "gesture": "material light / camera breath"
+          },
+          {
+            "at": 59.351,
+            "delayMs": 25435,
+            "depth": 0.19594688713550568,
+            "durationMs": 573,
+            "gesture": "material light / camera breath"
+          }
+        ],
+        "field_sha256": "b25db3ba892b17542b3bb50c2a71abaa932c6b39d7d9801fe68bca7e0bab8438",
+        "nativeSeed": 9009,
+        "nonzero_frame_count": 29,
+        "visual_adapter": "brightness = native cue envelope * depth * 0.34"
+      },
+      "parent": "145a853cccaabfbb17c88b5776cbac6f6df43d73f55295c5c2186e98fe862fae",
+      "publication": false,
+      "schema": "static.projector.screening-receipt/v1",
+      "source_manifest_sha256": "1e3c6df71372e21da8ea5b9c727a4f47a1ec4d8cf7aaa49cdbadeea7cb78062f",
+      "witness": {
+        "audio_codec": "aac",
+        "bytes": 1050605,
+        "decoded": true,
+        "duration": 60.0,
+        "frames": "1440",
+        "height": 360,
+        "sha256": "5424ab388ff942f12af6cf040cd10a58e95ce9c6eeb72220bdc2f4dc9f5e8bee",
+        "video_codec": "h264",
+        "width": 640
+      }
+    },
+    {
+      "feature": "native-moving-aperture",
+      "film_sha256": "0277cb535e208734efc2c04aaeb010dc0150d0831597288ebd7116653e330032",
+      "generation": 2,
+      "notes": {
+        "harvested_clip_sha256": "8be57c45875aa3c2433d51d3d4830b49f01efed8ff00efbd615f30ce040e2444",
+        "native_parent_plan": "moving-insert-plan:8a8e31d1b7f0c456ccd076ad",
+        "native_plan": "projector-aperture:15f70d298f4d32dcf47bbc04",
+        "native_receipt_sha256": "4ebf6ed61629d43a297a1cb2c31fe695a8252d38779748813098c12779c896b5",
+        "original_clip_sha256": "6a105ea4d5badf497c88bd2c78dc648db993d7fcd95d8863cc162c4bb173acb9",
+        "receipt": {
+          "adapter": "ffmpeg-moving-insert-stage/v1",
+          "audioAuthority": "base-performance-only",
+          "baseSha256": "5424ab388ff942f12af6cf040cd10a58e95ce9c6eeb72220bdc2f4dc9f5e8bee",
+          "durationSeconds": 60.0,
+          "externalGenerations": 0,
+          "insertCount": 1,
+          "inserts": [
+            {
+              "box": {
+                "border": 2,
+                "height": 76,
+                "width": 106,
+                "x": 53,
+                "y": 59
+              },
+              "end": 18.0,
+              "harvestId": "parts-harvest:efe292591a6de25fcaf85e06",
+              "id": "moving-insert-001",
+              "role": "window",
+              "sourceProvenanceSha256": "6a105ea4d5badf497c88bd2c78dc648db993d7fcd95d8863cc162c4bb173acb9",
+              "sourceSha256": "8be57c45875aa3c2433d51d3d4830b49f01efed8ff00efbd615f30ce040e2444",
+              "start": 4.0
+            }
+          ],
+          "laws": [
+            "INSERT AUDIO IS MUTED",
+            "BASE PERFORMANCE RETAINS AUDIO AUTHORITY",
+            "MOVING INSERT DOES NOT REPLACE BASE PERFORMANCE"
+          ],
+          "outputSha256": "0277cb535e208734efc2c04aaeb010dc0150d0831597288ebd7116653e330032",
+          "planId": "projector-aperture:15f70d298f4d32dcf47bbc04",
+          "providerCredits": 0,
+          "schema": "haunted-blender/moving-insert-render-receipt/v1",
+          "status": "scoped_complete",
+          "usdMicros": 0
+        },
+        "selected_aperture": {
+          "border": 2,
+          "height": 76,
+          "width": 106,
+          "x": 53,
+          "y": 59
+        },
+        "time": [
+          4.0,
+          18.0
+        ]
+      },
+      "parent": "5424ab388ff942f12af6cf040cd10a58e95ce9c6eeb72220bdc2f4dc9f5e8bee",
+      "publication": false,
+      "schema": "static.projector.screening-receipt/v1",
+      "source_manifest_sha256": "1e3c6df71372e21da8ea5b9c727a4f47a1ec4d8cf7aaa49cdbadeea7cb78062f",
+      "witness": {
+        "audio_codec": "aac",
+        "bytes": 1171806,
+        "decoded": true,
+        "duration": 60.0,
+        "frames": "1440",
+        "height": 360,
+        "sha256": "0277cb535e208734efc2c04aaeb010dc0150d0831597288ebd7116653e330032",
+        "video_codec": "h264",
+        "width": 640
+      }
+    },
+    {
+      "feature": "native-diffusion-tiny-dream-aperture",
+      "film_sha256": "d4a8c79a7f96fb170a75191efdf8445f5e85d07171877ac090fa07d66d21bbd2",
+      "generation": 3,
+      "notes": {
+        "aperture": {
+          "harvested_clip_sha256": "6369684333a2ee9fc26cc1aa35197a747d10479f6d8991554df2dfd4bb5e2564",
+          "native_parent_plan": "moving-insert-plan:683b2f83eb5fdf16708f715a",
+          "native_plan": "projector-aperture:6a1bd4a4bc84491f26ad7d23",
+          "native_receipt_sha256": "5bfe3b56238359d24cb39a6996162ba9294ed3f7d57a23d54dfea218302db966",
+          "original_clip_sha256": "a7196ac533750fda695e22b52cf9c423183429d81b88119eda033224d71295e7",
+          "receipt": {
+            "adapter": "ffmpeg-moving-insert-stage/v1",
+            "audioAuthority": "base-performance-only",
+            "baseSha256": "0277cb535e208734efc2c04aaeb010dc0150d0831597288ebd7116653e330032",
+            "durationSeconds": 60.0,
+            "externalGenerations": 0,
+            "insertCount": 1,
+            "inserts": [
+              {
+                "box": {
+                  "border": 2,
+                  "height": 76,
+                  "width": 105,
+                  "x": 167,
+                  "y": 59
+                },
+                "end": 14.0,
+                "harvestId": "parts-harvest:282beeab6dc08c2df5ab5b96",
+                "id": "moving-insert-001",
+                "role": "window",
+                "sourceProvenanceSha256": "a7196ac533750fda695e22b52cf9c423183429d81b88119eda033224d71295e7",
+                "sourceSha256": "6369684333a2ee9fc26cc1aa35197a747d10479f6d8991554df2dfd4bb5e2564",
+                "start": 11.0
+              }
+            ],
+            "laws": [
+              "INSERT AUDIO IS MUTED",
+              "BASE PERFORMANCE RETAINS AUDIO AUTHORITY",
+              "MOVING INSERT DOES NOT REPLACE BASE PERFORMANCE"
+            ],
+            "outputSha256": "d4a8c79a7f96fb170a75191efdf8445f5e85d07171877ac090fa07d66d21bbd2",
+            "planId": "projector-aperture:6a1bd4a4bc84491f26ad7d23",
+            "providerCredits": 0,
+            "schema": "haunted-blender/moving-insert-render-receipt/v1",
+            "status": "scoped_complete",
+            "usdMicros": 0
+          },
+          "selected_aperture": {
+            "border": 2,
+            "height": 76,
+            "width": 105,
+            "x": 167,
+            "y": 59
+          },
+          "time": [
+            11.0,
+            14.0
+          ]
+        },
+        "grade": "desaturated visual material, original native output retained",
+        "native_model_take": {
+          "bytes": 55838,
+          "duration": "1.000000",
+          "frames": "4",
+          "height": 192,
+          "native": {
+            "cpu_system_seconds": 11.083294,
+            "cpu_user_seconds": 656.175203,
+            "exit": 0,
+            "peak_rss_kib": 4283864,
+            "reason": null,
+            "wall_seconds": 121.52
+          },
+          "sha256": "7ac12bb6be9b13f3d7f31522a25577ea7ebd163fb90dc4b28f3283855da37b9e",
+          "smoke_test_not_quality_claim": true,
+          "status": "ACTUAL_CPU_ANIMATEDIFF",
+          "width": 192
+        }
+      },
+      "parent": "0277cb535e208734efc2c04aaeb010dc0150d0831597288ebd7116653e330032",
+      "publication": false,
+      "schema": "static.projector.screening-receipt/v1",
+      "source_manifest_sha256": "abcdfcb2d4c90362a39f1dbf20ce6a62fa071e245409b5a5ce6a65cf88237a53",
+      "witness": {
+        "audio_codec": "aac",
+        "bytes": 1195855,
+        "decoded": true,
+        "duration": 60.0,
+        "frames": "1440",
+        "height": 360,
+        "sha256": "d4a8c79a7f96fb170a75191efdf8445f5e85d07171877ac090fa07d66d21bbd2",
+        "video_codec": "h264",
+        "width": 640
+      }
+    },
+    {
+      "feature": "selective-editorial-dream",
+      "film_sha256": "822b6f6a7061f9bb4d7ed342919e4dfd165bc4ee632680f2c7e058a181df60f0",
+      "generation": 4,
+      "influenced_by": [
+        "d4a8c79a7f96fb170a75191efdf8445f5e85d07171877ac090fa07d66d21bbd2",
+        "weak-report:9422427db93d3666d3200e70"
+      ],
+      "notes": {
+        "aperture": {
+          "harvested_clip_sha256": "6369684333a2ee9fc26cc1aa35197a747d10479f6d8991554df2dfd4bb5e2564",
+          "native_parent_plan": "moving-insert-plan:86f3e9d624827355563cbdba",
+          "native_plan": "projector-aperture:bcd252c92e15266bfbb9a6bd",
+          "native_receipt_sha256": "89f6a16d3b9e3e50ad61d2b9c8f049516c227ca911b86dd7cb498c6949aadd6a",
+          "original_clip_sha256": "a7196ac533750fda695e22b52cf9c423183429d81b88119eda033224d71295e7",
+          "receipt": {
+            "adapter": "ffmpeg-moving-insert-stage/v1",
+            "audioAuthority": "base-performance-only",
+            "baseSha256": "0277cb535e208734efc2c04aaeb010dc0150d0831597288ebd7116653e330032",
+            "durationSeconds": 60.0,
+            "externalGenerations": 0,
+            "insertCount": 1,
+            "inserts": [
+              {
+                "box": {
+                  "border": 2,
+                  "height": 76,
+                  "width": 105,
+                  "x": 167,
+                  "y": 59
+                },
+                "end": 5.5,
+                "harvestId": "parts-harvest:0d17b7523e37371cbbaf0550",
+                "id": "moving-insert-001",
+                "role": "window",
+                "sourceProvenanceSha256": "a7196ac533750fda695e22b52cf9c423183429d81b88119eda033224d71295e7",
+                "sourceSha256": "6369684333a2ee9fc26cc1aa35197a747d10479f6d8991554df2dfd4bb5e2564",
+                "start": 4.5
+              }
+            ],
+            "laws": [
+              "INSERT AUDIO IS MUTED",
+              "BASE PERFORMANCE RETAINS AUDIO AUTHORITY",
+              "MOVING INSERT DOES NOT REPLACE BASE PERFORMANCE"
+            ],
+            "outputSha256": "822b6f6a7061f9bb4d7ed342919e4dfd165bc4ee632680f2c7e058a181df60f0",
+            "planId": "projector-aperture:bcd252c92e15266bfbb9a6bd",
+            "providerCredits": 0,
+            "schema": "haunted-blender/moving-insert-render-receipt/v1",
+            "status": "scoped_complete",
+            "usdMicros": 0
+          },
+          "selected_aperture": {
+            "border": 2,
+            "height": 76,
+            "width": 105,
+            "x": 167,
+            "y": 59
+          },
+          "time": [
+            4.5,
+            5.5
+          ]
+        },
+        "human_verdict": null,
+        "machine_rescore": {
+          "afterMeanWeakness": 0.640848,
+          "afterReportId": "weak-report:c410f6604dbb4bf8b903b435",
+          "beforeMeanWeakness": 0.636105,
+          "beforeReportId": "weak-report:9422427db93d3666d3200e70",
+          "coveragePreserved": true,
+          "improved": false,
+          "law": "TREATMENT IS KEPT AS IMPROVEMENT ONLY AFTER RESCORE SUPPORTS IT",
+          "meanWeaknessDelta": 0.004743
+        },
+        "method": "Native doctor identified the 4s window; shorter existing dream, no new diffusion; retain all alternatives",
+        "weakest_before": {
+          "end": 8.0,
+          "score": 0.729384,
+          "start": 4.0
+        }
+      },
+      "parent": "0277cb535e208734efc2c04aaeb010dc0150d0831597288ebd7116653e330032",
+      "publication": false,
+      "schema": "static.projector.screening-receipt/v1",
+      "source_manifest_sha256": "abcdfcb2d4c90362a39f1dbf20ce6a62fa071e245409b5a5ce6a65cf88237a53",
+      "witness": {
+        "audio_codec": "aac",
+        "bytes": 1180505,
+        "decoded": true,
+        "duration": 60.0,
+        "frames": "1440",
+        "height": 360,
+        "sha256": "822b6f6a7061f9bb4d7ed342919e4dfd165bc4ee632680f2c7e058a181df60f0",
+        "video_codec": "h264",
+        "width": 640
+      }
+    }
+  ],
+  "native_doctor": {
+    "method": "Native Weakest Window Doctor on actual decoded movies; adapter maps still source ancestry to 008e-compatible plan; weakness is not aesthetic truth",
+    "scores": [
+      0.655994,
+      0.644601,
+      0.643979,
+      0.636105,
+      0.640848
+    ],
+    "comparisons": [
+      {
+        "afterMeanWeakness": 0.644601,
+        "afterReportId": "weak-report:ccb68fb2ba114bee03f9cf4e",
+        "beforeMeanWeakness": 0.655994,
+        "beforeReportId": "weak-report:fe3b7d7c3c632d54bdf99309",
+        "coveragePreserved": true,
+        "improved": true,
+        "law": "TREATMENT IS KEPT AS IMPROVEMENT ONLY AFTER RESCORE SUPPORTS IT",
+        "meanWeaknessDelta": -0.011393
+      },
+      {
+        "afterMeanWeakness": 0.643979,
+        "afterReportId": "weak-report:f79c67bf2583f8b3d0cc8466",
+        "beforeMeanWeakness": 0.644601,
+        "beforeReportId": "weak-report:ccb68fb2ba114bee03f9cf4e",
+        "coveragePreserved": true,
+        "improved": true,
+        "law": "TREATMENT IS KEPT AS IMPROVEMENT ONLY AFTER RESCORE SUPPORTS IT",
+        "meanWeaknessDelta": -0.000622
+      },
+      {
+        "afterMeanWeakness": 0.636105,
+        "afterReportId": "weak-report:9422427db93d3666d3200e70",
+        "beforeMeanWeakness": 0.643979,
+        "beforeReportId": "weak-report:f79c67bf2583f8b3d0cc8466",
+        "coveragePreserved": true,
+        "improved": true,
+        "law": "TREATMENT IS KEPT AS IMPROVEMENT ONLY AFTER RESCORE SUPPORTS IT",
+        "meanWeaknessDelta": -0.007874
+      },
+      {
+        "afterMeanWeakness": 0.640848,
+        "afterReportId": "weak-report:c410f6604dbb4bf8b903b435",
+        "beforeMeanWeakness": 0.636105,
+        "beforeReportId": "weak-report:9422427db93d3666d3200e70",
+        "coveragePreserved": true,
+        "improved": false,
+        "law": "TREATMENT IS KEPT AS IMPROVEMENT ONLY AFTER RESCORE SUPPORTS IT",
+        "meanWeaknessDelta": 0.004743
+      }
+    ],
+    "gen004_improved": false,
+    "kept_alternative": true,
+    "human_aesthetic_ranking_claimed": false
+  },
+  "continuity": {
+    "field": {
+      "native_pulse_mean_luma_delta": 10.49402633101852,
+      "uncued_mean_abs_delta": 0.7185763888888889,
+      "source_array_sha256": "b25db3ba892b17542b3bb50c2a71abaa932c6b39d7d9801fe68bca7e0bab8438"
+    },
+    "aperture": {
+      "inside_abs_delta": 17.789810606060605,
+      "outside_abs_delta": 0.7422247292418772,
+      "still_source_unchanged": true
+    },
+    "memory": {
+      "native_projection": {
+        "schema": "static.projector.memory-adapter/v1",
+        "source": "Exact Toaster buildMemoryProjection; projector screening receipts adapted as feature views, not falsely represented as native Toaster renders",
+        "inputOrigins": [],
+        "projection": {
+          "schema": "haunted-toaster/memory-projection/v1",
+          "policy": "receipt-memory-projection-v1",
+          "archiveCut": "d6e08226b4b445ce92fccf751e38b6fa95a35edaaedd5710ae17756d2e3f9bd7",
+          "renderCount": 5,
+          "featureCounts": {
+            "garment:projector": 5,
+            "operator:native-diffusion-tiny-dream-aperture": 1,
+            "operator:native-moving-aperture": 1,
+            "operator:native-phi-cinematic-cues": 1,
+            "operator:selective-editorial-dream": 1,
+            "operator:three-stills": 1,
+            "songEnergy:quiet": 5,
+            "toastFeel:quiet-window": 5,
+            "topology:three-still-film": 5
+          },
+          "recentFeatureCounts": {
+            "garment:projector": 5,
+            "operator:native-diffusion-tiny-dream-aperture": 1,
+            "operator:native-moving-aperture": 1,
+            "operator:native-phi-cinematic-cues": 1,
+            "operator:selective-editorial-dream": 1,
+            "operator:three-stills": 1,
+            "songEnergy:quiet": 5,
+            "toastFeel:quiet-window": 5,
+            "topology:three-still-film": 5
+          },
+          "relationshipWeights": {},
+          "latestVerdicts": {},
+          "projectionSha256": "8cc169887bd6961014d885a50112bf2bdcf956ef9ca404cd341882eabb3db8a8"
+        }
+      },
+      "memory_card": "1bb8f15481dd5b0ece02fc814abcaaf574216125bfd6764bce3b18ba69c181e4",
+      "card_reopened": true,
+      "synthetic_test_only_preference_weights": {
+        "songEnergy:quiet|garment:projector": 1.25,
+        "songEnergy:quiet|operator:native-moving-aperture": 1.25,
+        "songEnergy:quiet|toastFeel:quiet-window": 1.25,
+        "songEnergy:quiet|topology:three-still-film": 1.25
+      },
+      "real_specific_verdicts": 0,
+      "project_level_feedback": true
+    },
+    "cold_local_return": {
+      "all_five_exact": true,
+      "no_models_or_engine": true
+    },
+    "packs": [
+      {
+        "bytes": 3140918,
+        "sha256": "a6d3b3548edbbc8f4124eedb669090b11c3226cfc1e113146815084bfcd334e3",
+        "versions": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "bytes": 2303335,
+        "sha256": "3207d1bd4b58f7b69895002f2ee5975f2f380cfa922f2c44672401df1fe2868f",
+        "versions": [
+          3,
+          4
+        ]
+      },
+      {
+        "bytes": 3308077,
+        "sha256": "ac44889bcb252ece3c07508e169248854c9d42cabda4610bc33ef0e0b9cd885a"
+      }
+    ]
+  },
+  "offline_browser": {
+    "restored_all_five_and_materials": true,
+    "actual_browser_playback": true,
+    "external_page_requests": 0,
+    "synthetic_browser_review_updates_native_memory": true,
+    "native_memory_home_browser_keep": true,
+    "prior_artifacts_unchanged": true,
+    "cold_process_restored": true
+  },
+  "screenshot_sha256": "19004bd062fd0b399e1e0b4f27fe57237ec315569819f9d31c116959f88f5e81",
+  "native_checks": {
+    "moving_insert_stage": 5,
+    "toaster_memory_verdict": 7,
+    "projector_focused": 4
+  },
+  "home_apphouse": {
+    "source_parent_verified": true,
+    "prior_room_sentinels_preserved": true,
+    "catalog_count": 16,
+    "new_iso_or_vm_boot": false
+  },
+  "nonclaims": [
+    "Model quality and coherence not established by four-frame smoke test",
+    "No real user photo or private catalog was ingested",
+    "No fabricated individual screening rating",
+    "No remote model calls or distributed routing",
+    "No publication, model redistribution, or new giant ISO",
+    "No actual new Static OS VM boot in 009; verified source overlay and actual cold local browser process",
+    "No general-purpose timeline editor or autonomous artistic consciousness"
+  ]
+}
