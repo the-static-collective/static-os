@@ -1,0 +1,84 @@
+{
+  "schema": "static.foundry.proof/v1",
+  "parent": "342dec1ebd1265418b41c89526dc6bf939bfcc81",
+  "source_quarry": {
+    "schema": "static.foundry.quarry-receipt/v1",
+    "bundle_sha256": "3dee77402d3afffff6e1469943198ea354e035a5b4965b111fec5a53b665a750",
+    "payloads": 34,
+    "edges": 55,
+    "sources": 426,
+    "pinned": 65,
+    "recipes": 30,
+    "primitives": 44,
+    "execution": "NONE"
+  },
+  "native_routes": [
+    "d6d1211a5273f65ea5eefc9f7bf6a1dadb5d1dae688cfe15f7286d446b443aa1",
+    "3bb5adcca0f56bed923320713e9529c59d06b51c08069970ce74a28fd87a50b7",
+    "bad217933e26fb8dfc4ea8337e7ee005839add7c6a3777645ef7e5991de4303d"
+  ],
+  "native_ghot": {
+    "capability": "foundry.photo-book",
+    "status": "ok",
+    "receipt_id": "receipt-4aa8d149-1665-406f-8827-6c7f32f5d5f9",
+    "output_sha256": "1cfb1bc74a4caec84faba1cf254a80fb52cbcc7350696d3c75ecbcff2bb7ad0c"
+  },
+  "native_first_light_tool": "5ab89e17a2e59b347ed6455a4b81fead49b1f796bc6b2087f3438dfe6d407a85",
+  "local_return": {
+    "book_sha256": "6fbeafdfd672abf297272fa583c711841fdb8536145488d6c0845ed600e2ace7",
+    "native_manifest_sha256": "4d4bf10a0142864b82b1f043a50682d5ffa30504e3119d883946eb7277c9e715",
+    "pages": 4,
+    "photo_card": "0025614cf6e31dda1ac50cdc4f6cae0124b227ffd3345469b4576975b7e1633c",
+    "foundry_card": "3e6b4477ae705930b6ac2de78e5ba1a0b99eee5eada07a52fef6e17ac87cb8ba",
+    "rebuilt_tool": "5ab89e17a2e59b347ed6455a4b81fead49b1f796bc6b2087f3438dfe6d407a85",
+    "native_gallery": 4,
+    "native_thumbnails": 4,
+    "source_originals_not_in_bundle": true
+  },
+  "work_copy": {
+    "bytes": 80628,
+    "sha256": "3da98d86cdf94924575a6bf84edf6258d96dd903deb25744b880e153fd3ec085",
+    "files": 16
+  },
+  "checks": {
+    "tampered_payload_refused_before_restore": true,
+    "rehashed_wrong_book_refused_by_native_memory_witness": true,
+    "memory_only_cannot_reopen_native_handoff": true,
+    "rehashed_changed_native_manifest_refused": true,
+    "traversal_refused": true,
+    "candidate_catalog_grants_no_execution": true,
+    "original_fixture_bytes_unchanged": true,
+    "only_previews_carried": true,
+    "ghot_native_output_matches": true,
+    "guest_html_byte_identical": true,
+    "native_guest_receipt_matches_independent_local_restore": true,
+    "offline_browser_all_four_images": true
+  },
+  "vm": {
+    "iso_sha256": "b11107c18b1d7da4ac8b45d327f2fc76c60b7b4e58f9ddeb0d765493503ba677",
+    "install_log_sha256": "5f0e0ef3a8e6fbb4e8498b324d5fe50976009b9ad6dd04fcf44eb6d99b4f98c7",
+    "return_log_sha256": "ddc0d4550b89691e609b35fb70a30cbd560b1bb47c629ef6fd3d17d5ff6bf3cd",
+    "install": "PASS direct original kernel/loader with ISO",
+    "return": "PASS installed fresh disposable ext4 disk, old host source folder absent from VM, no NIC",
+    "browser": "HOLD headless Firefox timed out",
+    "shutdown": "PASS",
+    "physical_hardware_tested": false
+  },
+  "no_publication": true,
+  "limitations": [
+    "single dedicated photo book and room; no overwrite or merge",
+    "candidate index inert; no native upstream tool installs",
+    "GHoT exact local external adapter; no remote dispatch",
+    "host-local source build followed by restored result on fresh HOME VM",
+    "no ordinary HOME integration yet",
+    "hashes are integrity checks, not authenticated authorship"
+  ],
+  "offline_browser": {
+    "title": "Four Little Windows",
+    "images": 4,
+    "offline": true,
+    "external_requests": 0,
+    "input": "actual extracted guest HTML bytes",
+    "screenshot_sha256": "3e85ad4565f64decf8111804ba590ea74502ab515c4eb0d09d1cc6b77b0a43ed"
+  }
+}
