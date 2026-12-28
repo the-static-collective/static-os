@@ -1,0 +1,32 @@
+{
+  "schema": "static.foundry.source-pins/v1",
+  "donors": {
+    "lemonpress": {
+      "commit": "1acf5211017f5095db18711a1b3c3e9b2c8b2571",
+      "blob": "de259fab8842e35c56eca32d37e55a6312488e58",
+      "extraction": "exact three functions + CommonJS export, not support doors"
+    },
+    "ghot": {
+      "commit": "6d544c8fd11f69de9f43378896fc4c347a94cc36"
+    },
+    "capillary": {
+      "commit": "9d3d854df5b8e297b663576b103fbc1a4fbe9fb4"
+    },
+    "first_light": {
+      "commit": "342dec1ebd1265418b41c89526dc6bf939bfcc81"
+    }
+  },
+  "files": {
+    "discovery.json": "589416f2a52286063e2cfda0ae58cadbb95909075f1b72e0aa057e4822a171f3",
+    "adapter-manifest.json": "8da17c349a0d5f63b91543bd12719be5beb73691d68ae07eca7f78c8bec573c6",
+    "book-adapter.cjs": "2148889925bd0e47228d4b8d411839c44e2f8f624de61296dd66b512f905e1ed",
+    "foundry.py": "1d7537e79b78248402e5bddc16471a997bd788cdbd53c6c8f01a578053f1c610",
+    "native/ghot/reference_node.py": "897e69e874b830f5594ae9ddd3c2b4d25c8e02550f63a58415e6de262fc63da0",
+    "native/ghot/external_adapters.py": "eac79892ec203ed8541c9d0bef8578fcbc06d13bf9e0b62eec307583b27d5fbf",
+    "native/ghot/executor_pantry.py": "2b0411e2f49f6905356385b7fffeeef5df61d59261c09384f84998f83781210e",
+    "native/ghot/power_field.py": "36a70249041153c2073070882ea0f94ac4a26b48c52dec1018f677308c53cfb4",
+    "native/ghot/relatte_identity.py": "3c20b45bc57809e92cb30ddca883cfedcffcdfb4027337bb4f242001332f067f",
+    "native/lemonpress/bookmaker.cjs": "31c4d9153da75456cac29e85fe17690552254853e304fc02cf0f331cb38fd7bf",
+    "native/capillary/capillary.py": "3df33c69a0d8987be177b4589e69e74502a74e306c11f819fbd0f893c4c08723"
+  }
+}

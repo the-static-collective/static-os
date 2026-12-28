@@ -1,0 +1,44 @@
+{
+  "schema": "pocket-forge/build-receipt/v1",
+  "app": {
+    "schema": "pocket-forge/app/v1",
+    "package": "org.staticcollective.apphouse",
+    "name": "Static Apphouse",
+    "versionCode": 1,
+    "versionName": "0.6.0",
+    "webDir": ".",
+    "entry": "index.html",
+    "accent": "#C6E4A7",
+    "description": "Offline app shelf, favorites, source and web companion doors; no remote installer."
+  },
+  "apk": "org.staticcollective.apphouse-1.apk",
+  "apk_sha256": "4a126da7f5da2fa27968959d4fae135ec4c3f905570d52634a79fa31816f3513",
+  "bytes": 29213,
+  "signer_certificate_sha256": "1df1535376ee06e2f16bf3a606a3e79c6bdb99b094e4a4710ada6c6f32e93259",
+  "signing": "stable local development key; not Play release key",
+  "asset_hashes": {
+    "index.html": "df4da293cbbe5fbeb7d99e22ab21045fc6d332b037a7f7a133e9d41c8b134222"
+  },
+  "host_sha256": "7787b35eb8938dabad567e118c342c84629ddf6b6e704f87ce459c893af6bbc7",
+  "source_spec_sha256": "ac6159cb5ae2fa02cc365c3b7847ee19104f1e5a91ae56c8431eb730c7a7520f",
+  "android_min_api": 26,
+  "android_target_api": 35,
+  "toolchain": {
+    "aapt2": "Android Asset Packaging Tool (aapt) 2.19-11948202",
+    "d8": "D8 8.6.2-dev (build abaab469b5ebd4dd2bb91ba0ed6f45277faae4ca from go/r8bot (luci-r8-custom-ci-archive-0-77gl))",
+    "ecj_sha256": "97c566b120009c203a2fc8b291f4a9adbc171cf1ccb70f06f6b4e1828c00ce8e",
+    "platform_jar_sha256": "4566663c3876e022b4fa4ced8c8697c4ab1688267f090114fd92d027b32e619b"
+  },
+  "checks": {
+    "apk_signature": "pass",
+    "v2_signature": "pass",
+    "zip_alignment": "pass",
+    "asset_bytes": "pass",
+    "manifest_identity": "pass",
+    "zero_requested_permissions": "pass",
+    "device_install": "not attempted",
+    "device_runtime": "not tested"
+  },
+  "badging": "package: name='org.staticcollective.apphouse' versionCode='1' versionName='0.6.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'\nminSdkVersion:'26'\ntargetSdkVersion:'35'\napplication-label:'Static Apphouse'\napplication-icon-160:'res/drawable/app_icon.xml'\napplication: label='Static Apphouse' icon='res/drawable/app_icon.xml'\nlaunchable-activity: name='org.staticcollective.pocketforge.runtime.PocketActivity'  label='' icon=''\nfeature-group: label=''\n  uses-feature: name='android.hardware.faketouch'\n  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'\nmain\nsupports-screens: 'small' 'normal' 'large' 'xlarge'\nsupports-any-density: 'true'\nlocales: '--_--'\ndensities: '160'\n",
+  "apksigner": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): true\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: CN=Pocket Forge Development, O=Static Collective\nSigner #1 certificate SHA-256 digest: 1df1535376ee06e2f16bf3a606a3e79c6bdb99b094e4a4710ada6c6f32e93259\nSigner #1 certificate SHA-1 digest: 71d03d15838e6b01f70a7b880f427bc352129c9e\nSigner #1 certificate MD5 digest: 74688647cac6ed47b0aab6d2372c4e23\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 3072\nSigner #1 public key SHA-256 digest: 382df11fb647c5c2ab07be36c93461caa8c7fa22aec98f5fca8e66afca9b263a\nSigner #1 public key SHA-1 digest: 798f9871258f96e55d882036f437fcb485876de5\nSigner #1 public key MD5 digest: 1857df741e3b45562235576c0d7c4ae7\n"
+}

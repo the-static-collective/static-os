@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Site Forge · Make a website</title><link rel="stylesheet" href="/school.css"><link rel="stylesheet" href="/site-forge.css"><script type="module" src="/site-forge.js"></script><script defer src="/planz-handoff.js"></script><script defer src="/first-fruit-return.js"></script></head><body><main>
+<header><div class="top"><span class="eyebrow">STATIC WORKBENCH · OFFLINE WORKSHOP 006 · SITE FORGE</span><nav><a href="/first-fruit">Help someone</a> · <a href="/planz">Grow a plan</a> · <a href="/">Talk to Workshop</a> · <a href="/school">Coding school</a></nav></div><h1>Make a little website.</h1><p class="sub">Pick a starting point, tell it what visitors need to know, and make one useful page. Every page can become the template for the next one.</p><p class="status" id="source-status">Finding our existing machinery…</p></header>
+<section class="panel entry"><div><label for="starter">Start with a design from our own library</label><select id="starter"></select><button id="practice">Load fictional example</button><button id="blank">Start a blank site</button></div><div><label for="import">Open a site project or reusable template</label><input id="import" type="file" accept=".json,application/json"><button id="review">Review file</button><div id="import-review" aria-live="polite"></div></div></section>
+<div class="forge-grid">
+<section class="panel" id="editor">
+<h2>1 · Tell people what matters.</h2>
+<label for="name">Business or group name *</label><input id="name" maxlength="120" placeholder="e.g. Maple Street Repair">
+<label for="headline">What do you help people do? *</label><input id="headline" maxlength="180" placeholder="Straightforward repairs for everyday life.">
+<label for="intro">A little about you (optional)</label><textarea id="intro" rows="2" maxlength="500"></textarea>
+<label for="services">What do you actually offer? * (one per line)</label><textarea id="services" rows="4"></textarea>
+<label for="prep">What's it doing? What should visitors have ready? (optional)</label><textarea id="prep" rows="2" maxlength="400" placeholder="e.g. Bring the model number and tell us what stopped working."></textarea>
+<label for="hours">Hours (only if known)</label><input id="hours" maxlength="160">
+<label for="area">Area or visit instructions (only if known)</label><input id="area" maxlength="240">
+<label for="phone">Public phone *</label><input id="phone" type="tel" maxlength="50">
+<label for="email">Or public email *</label><input id="email" type="email" maxlength="120">
+<label class="inline"><input id="demo" type="checkbox"> Fictional practice site (adds a visible demo warning)</label>
+<p class="quiet">Use either phone or email. No invented location, hours, booking or reviews.</p>
+<h2>2 · Make it feel like your place.</h2>
+<label for="palette">Look and feel</label><select id="palette"></select>
+<p class="quiet">Reorder blocks. The service and contact blocks stay. Empty optional blocks won’t appear on the page.</p><div id="sections"></div>
+<button id="build" class="primary">Build and check my website</button><div id="notice" class="notice" role="status"></div>
+</section>
+<section class="panel output">
+<div class="preview-head"><div><span class="eyebrow">LOCAL OUTPUT</span><h2>3 · See what you made.</h2></div><button id="phone-view">Phone view</button></div>
+<p id="preview-status" class="quiet">Build a page to see the result. Nothing is published.</p><div id="preview-box"><iframe id="preview" title="Generated website preview" sandbox="" hidden></iframe></div>
+<div id="downloads" hidden><p id="checks" class="status"></p><button id="download-html" class="primary">Download website · HTML</button><button id="download-project">Save editable project</button><button id="download-template">Make this a reusable template</button><div id="seed-preview" role="status"></div></div>
+<details><summary>What machinery is underneath?</summary><p>Actual WebZ One Thing stylesheet and Jubilee's original three local-service patterns. Atlas locates the candidate; the factory parses its exact pinned source as inert text, builds the static page, checks structure, and uses JAR;VIS's local-artifact gate.</p><pre id="sources"></pre></details>
+</section></div><footer>No host, account, API key or internet required. Templates contain layout choices, not personal copy. Projects contain the business details you enter. Nothing is published automatically.</footer>
+</main></body></html>

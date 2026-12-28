@@ -1,0 +1,683 @@
+{
+  "schema": "static.os.proof-inputs/v1",
+  "source": "Debian trixie signed APT metadata; Node official release SHASUMS256.txt",
+  "files": [
+    {
+      "file": "busybox-static_1%3a1.37.0-6+b9_amd64.deb",
+      "sha256": "598a3fd92bdafc34cd81196b2952ad36e910e47a4ecf162f8ce5e8e262598e53",
+      "bytes": 955316,
+      "package": "busybox-static",
+      "version": "1:1.37.0-6+b9"
+    },
+    {
+      "file": "debconf_1.5.91_all.deb",
+      "sha256": "1ddc7e6c5925f748eefb7ca811d98e049f18c158bb21fbc7e122262ce6011e49",
+      "bytes": 121088,
+      "package": "debconf",
+      "version": "1.5.91"
+    },
+    {
+      "file": "dpkg_1.22.22_amd64.deb",
+      "sha256": "3e800c6d75e8e709007ed1c356e5fa8509a75c1694fb0a1183709abc9cfdc1f3",
+      "bytes": 1537216,
+      "package": "dpkg",
+      "version": "1.22.22"
+    },
+    {
+      "file": "e2fsprogs_1.47.2-3+b12_amd64.deb",
+      "sha256": "e9e638eb3e22b5f14d01ce0b28aa512a5a22fcc0e70d1c733444579b67ea236b",
+      "bytes": 591288,
+      "package": "e2fsprogs",
+      "version": "1.47.2-3+b12"
+    },
+    {
+      "file": "extlinux_3%3a6.04~git20190206.bf6db5b4+dfsg1-3.1_amd64.deb",
+      "sha256": "87e992879610280fcaf5e101d4cfffd19b925d64bf73f6762bb17109b36ac6d2",
+      "bytes": 169884,
+      "package": "extlinux",
+      "version": "3:6.04~git20190206.bf6db5b4+dfsg1-3.1"
+    },
+    {
+      "file": "fdisk_2.41.5-0+deb13u1_amd64.deb",
+      "sha256": "7f37094ca3f63c3a07b4431532b0bcc4aa64291e75c48cabebf41bf42ad706b1",
+      "bytes": 158640,
+      "package": "fdisk",
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "file": "gcc-14-base_14.2.0-19_amd64.deb",
+      "sha256": "5b6825de4263824b78c4c51f6476414f3b4e89c2ab63e81dc8b9b5501e867cf6",
+      "bytes": 49432,
+      "package": "gcc-14-base",
+      "version": "14.2.0-19"
+    },
+    {
+      "file": "isolinux_3%3a6.04~git20190206.bf6db5b4+dfsg1-3.1_all.deb",
+      "sha256": "d96fefb9b4d563e791346b5d8dee93880891b138326807e3a98bf029f01ea25c",
+      "bytes": 86544,
+      "package": "isolinux",
+      "version": "3:6.04~git20190206.bf6db5b4+dfsg1-3.1"
+    },
+    {
+      "file": "libacl1_2.3.2-2+b1_amd64.deb",
+      "sha256": "08074f01e384bc07c0c2d79a58cf4a6523f71cf75d1808101c79617656c9a39d",
+      "bytes": 32860,
+      "package": "libacl1",
+      "version": "2.3.2-2+b1"
+    },
+    {
+      "file": "libatomic1_14.2.0-19_amd64.deb",
+      "sha256": "212b399aae2f7299203d261a57e49372e09565a9a5ea971905f94a3960366c05",
+      "bytes": 9308,
+      "package": "libatomic1",
+      "version": "14.2.0-19"
+    },
+    {
+      "file": "libblkid1_2.41.5-0+deb13u1_amd64.deb",
+      "sha256": "81535f3c2c0efc732965907c8749103a0a26377c761622c9ce39b4c92dcde52f",
+      "bytes": 171612,
+      "package": "libblkid1",
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "file": "libbrotli1_1.1.0-2+deb13u1_amd64.deb",
+      "sha256": "db46824c60fee46aff3cc0be3e5f736bc606cae669b1fb17516a41e8073251a9",
+      "bytes": 303640,
+      "package": "libbrotli1",
+      "version": "1.1.0-2+deb13u1"
+    },
+    {
+      "file": "libburn4t64_1.5.6-1.1+b1_amd64.deb",
+      "sha256": "59edae2bc41ec2319d1569157b82c49f54b64e7459ce57c7ff443029fa8bb82f",
+      "bytes": 164240,
+      "package": "libburn4t64",
+      "version": "1.5.6-1.1+b1"
+    },
+    {
+      "file": "libbz2-1.0_1.0.8-6_amd64.deb",
+      "sha256": "cba4cda04244b5e481bb15524bc3c983a7d1b6f330013b9b381706a2fcb65310",
+      "bytes": 37912,
+      "package": "libbz2-1.0",
+      "version": "1.0.8-6"
+    },
+    {
+      "file": "libc6_2.41-12+deb13u5_amd64.deb",
+      "sha256": "b59b0625cd1a791375d40dab23a4d5d3d0641e3d0a773501becdc3725b7f99cf",
+      "bytes": 2850108,
+      "package": "libc6",
+      "version": "2.41-12+deb13u5"
+    },
+    {
+      "file": "libcares2_1.34.9-1~deb13u1_amd64.deb",
+      "sha256": "acbe0ab2f6e5b41aabf9e03b6a65ca3fb0d48aeccc4550c418e3349b3008360a",
+      "bytes": 102504,
+      "package": "libcares2",
+      "version": "1.34.9-1~deb13u1"
+    },
+    {
+      "file": "libcom-err2_1.47.2-3+b12_amd64.deb",
+      "sha256": "bd43e020b8fed399db3eebf098111f10fba4c436fff99ccad72cc7e27c9764ec",
+      "bytes": 25036,
+      "package": "libcom-err2",
+      "version": "1.47.2-3+b12"
+    },
+    {
+      "file": "libdb5.3t64_5.3.28+dfsg2-9_amd64.deb",
+      "sha256": "18d02510ee78b67e4504ba050176797a200ff24214a7cd318082ab60ad7bf3fc",
+      "bytes": 703676,
+      "package": "libdb5.3t64",
+      "version": "5.3.28+dfsg2-9"
+    },
+    {
+      "file": "libdeflate0_1.23-2_amd64.deb",
+      "sha256": "5fe37fb79d53f5c91da6ba3ac4c1a8453e1f2b1ff0e0ea45189c5338bbfdbf82",
+      "bytes": 47344,
+      "package": "libdeflate0",
+      "version": "1.23-2"
+    },
+    {
+      "file": "libexpat1_2.9.0-1~deb13u1_amd64.deb",
+      "sha256": "feff874772cae904ae4d24e917b35664952bec4b4ae9100a4edda5a7fa746832",
+      "bytes": 125744,
+      "package": "libexpat1",
+      "version": "2.9.0-1~deb13u1"
+    },
+    {
+      "file": "libext2fs2t64_1.47.2-3+b12_amd64.deb",
+      "sha256": "9f5783fa48239e42260d41846fbc6c8b19c233251063524456096195660eaa09",
+      "bytes": 212664,
+      "package": "libext2fs2t64",
+      "version": "1.47.2-3+b12"
+    },
+    {
+      "file": "libfdisk1_2.41.5-0+deb13u1_amd64.deb",
+      "sha256": "7f96d173cc01787201691f80ca9b335b8c7d6cdcc6fb81011302d4a005ff5089",
+      "bytes": 214600,
+      "package": "libfdisk1",
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "file": "libffi8_3.4.8-2_amd64.deb",
+      "sha256": "0ebdc340de33333639c3c63874cd4b15ac2e83dfa1ef3053b7eefaf4919f4f68",
+      "bytes": 24144,
+      "package": "libffi8",
+      "version": "3.4.8-2"
+    },
+    {
+      "file": "libfreetype6_2.13.3+dfsg-1+deb13u2_amd64.deb",
+      "sha256": "b57a449c874f2cc126a48149daa27b8d1a8935fbf1609ccfe28ca1610d00ee29",
+      "bytes": 452256,
+      "package": "libfreetype6",
+      "version": "2.13.3+dfsg-1+deb13u2"
+    },
+    {
+      "file": "libfribidi0_1.0.16-1_amd64.deb",
+      "sha256": "f8c35ec8606d0843bd3cf020c6cfa39ddfe717ec58ed826b5855ba9927eb0d55",
+      "bytes": 26484,
+      "package": "libfribidi0",
+      "version": "1.0.16-1"
+    },
+    {
+      "file": "libgcc-s1_14.2.0-19_amd64.deb",
+      "sha256": "3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150",
+      "bytes": 72772,
+      "package": "libgcc-s1",
+      "version": "14.2.0-19"
+    },
+    {
+      "file": "libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb",
+      "sha256": "e2baf92c57d1db1753e5781a61450d9a01e7833c7bd2dfe87776a6811c11ecc2",
+      "bytes": 1521120,
+      "package": "libglib2.0-0t64",
+      "version": "2.84.4-3~deb13u5"
+    },
+    {
+      "file": "libgomp1_14.2.0-19_amd64.deb",
+      "sha256": "72b7a1a33c48f3195efeb044111b34ae684b1e640bb6495c832443b798601cd5",
+      "bytes": 137148,
+      "package": "libgomp1",
+      "version": "14.2.0-19"
+    },
+    {
+      "file": "libgraphite2-3_1.3.14-2+deb13u1_amd64.deb",
+      "sha256": "1769ba3ed3c1fc75b7fbe02678e32aa24391205813eceef4e1e3500015d12ee3",
+      "bytes": 75172,
+      "package": "libgraphite2-3",
+      "version": "1.3.14-2+deb13u1"
+    },
+    {
+      "file": "libharfbuzz0b_10.2.0-1+deb13u1_amd64.deb",
+      "sha256": "932165b933e5eb633293afe984a983ebe89cb27c923ce7208626f1da6c0c7941",
+      "bytes": 478952,
+      "package": "libharfbuzz0b",
+      "version": "10.2.0-1+deb13u1"
+    },
+    {
+      "file": "libicu76_76.1-4_amd64.deb",
+      "sha256": "c1bf762996de9ecba9b9d871e4928a8090f023a3e9e7fa3240b3d90f892a01dc",
+      "bytes": 9722072,
+      "package": "libicu76",
+      "version": "76.1-4"
+    },
+    {
+      "file": "libimagequant0_2.18.0-1+b2_amd64.deb",
+      "sha256": "83a86fe813ca44d5c6ede86684d6ebe5c8f8b1b01d19743fa382315b38080b64",
+      "bytes": 35184,
+      "package": "libimagequant0",
+      "version": "2.18.0-1+b2"
+    },
+    {
+      "file": "libisoburn1t64_1.5.6-1.2+b1_amd64.deb",
+      "sha256": "b80bb60269492aaf4a7dd316b238db0e1fc34647f59bc0d86aeb9d298089931d",
+      "bytes": 410400,
+      "package": "libisoburn1t64",
+      "version": "1.5.6-1.2+b1"
+    },
+    {
+      "file": "libisofs6t64_1.5.6.pl01-1.1+b1_amd64.deb",
+      "sha256": "52e9b19b888ff9af70299068ccd2bad790583da54ef8b6b6d8cb16b55d16aa88",
+      "bytes": 218604,
+      "package": "libisofs6t64",
+      "version": "1.5.6.pl01-1.1+b1"
+    },
+    {
+      "file": "libjbig0_2.1-6.1+b2_amd64.deb",
+      "sha256": "95cbc44561651e1b3385454df08e8f2efe84498f6963a85259be2cc2fe798709",
+      "bytes": 32116,
+      "package": "libjbig0",
+      "version": "2.1-6.1+b2"
+    },
+    {
+      "file": "libjpeg62-turbo_1%3a2.1.5-4_amd64.deb",
+      "sha256": "5504299ad0e3c0a9ca9f962a68a650a040db52f9f416a109e74df48d55601d3f",
+      "bytes": 168152,
+      "package": "libjpeg62-turbo",
+      "version": "1:2.1.5-4"
+    },
+    {
+      "file": "libjte2_1.22-4+b2_amd64.deb",
+      "sha256": "2e7799a28deac613ffaa75bb131046e8f9311fc211b747a10cf6760f15f0c4ae",
+      "bytes": 29592,
+      "package": "libjte2",
+      "version": "1.22-4+b2"
+    },
+    {
+      "file": "liblcms2-2_2.16-2+deb13u2_amd64.deb",
+      "sha256": "32e53c2002ccea8c60c02779bea0ba49ac132fef702988a30d64af79b6617806",
+      "bytes": 160264,
+      "package": "liblcms2-2",
+      "version": "2.16-2+deb13u2"
+    },
+    {
+      "file": "liblerc4_4.0.0+ds-5_amd64.deb",
+      "sha256": "2e0c13c0ddbde12968c2c713c2e0474a5b78e90d5216031256a725e8c76aa31c",
+      "bytes": 182976,
+      "package": "liblerc4",
+      "version": "4.0.0+ds-5"
+    },
+    {
+      "file": "liblzma5_5.8.1-1+deb13u2_amd64.deb",
+      "sha256": "b38acab30f295bf1066a6632e31cbd0a1980f2924b38040cda131d5dea5384ec",
+      "bytes": 309696,
+      "package": "liblzma5",
+      "version": "5.8.1-1+deb13u2"
+    },
+    {
+      "file": "libmd0_1.1.0-2+b1_amd64.deb",
+      "sha256": "7244ec3839b61fac0c1884fe08aaa040f26e8f1f35f1f5d3482eacefd30d1b44",
+      "bytes": 36272,
+      "package": "libmd0",
+      "version": "1.1.0-2+b1"
+    },
+    {
+      "file": "libmount1_2.41.5-0+deb13u1_amd64.deb",
+      "sha256": "6d00f45f2e80e078e906e3eedecd3ba6913e39fef49bff361ee583f17f00ec05",
+      "bytes": 210408,
+      "package": "libmount1",
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "file": "libncursesw6_6.5+20250216-2_amd64.deb",
+      "sha256": "47baa2e11579583654583a066b69bd5a5d2f22423081f707ed6c0c3ba6d538b7",
+      "bytes": 135484,
+      "package": "libncursesw6",
+      "version": "6.5+20250216-2"
+    },
+    {
+      "file": "libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb",
+      "sha256": "a5c10b427f9dc625754a9f323b07f2a76932a10161888e6e040c8f9448c13f05",
+      "bytes": 75412,
+      "package": "libnghttp2-14",
+      "version": "1.64.0-1.1+deb13u2"
+    },
+    {
+      "file": "libnode115_20.19.2+dfsg-1+deb13u3_amd64.deb",
+      "sha256": "b459856250d6877cb528526aa3066eff78867fb041a8e8920a867b3f1bb8332f",
+      "bytes": 12093268,
+      "package": "libnode115",
+      "version": "20.19.2+dfsg-1+deb13u3"
+    },
+    {
+      "file": "libopenjp2-7_2.5.3-2.1~deb13u2_amd64.deb",
+      "sha256": "7ddf6360e8845853ba3c9cfaefc2ad6b92b2627eb8564a257f5f2a4c857f8748",
+      "bytes": 204616,
+      "package": "libopenjp2-7",
+      "version": "2.5.3-2.1~deb13u2"
+    },
+    {
+      "file": "libpcre2-8-0_10.46-1~deb13u3_amd64.deb",
+      "sha256": "e226f661d918f04daf38cdbc4806b7ed7d6ef95c7eb0ade692fc350e31970040",
+      "bytes": 299148,
+      "package": "libpcre2-8-0",
+      "version": "10.46-1~deb13u3"
+    },
+    {
+      "file": "libpng16-16t64_1.6.48-1+deb13u6_amd64.deb",
+      "sha256": "0f8034d1c2547760430c81e8d87e5d6acd533a3493c80cf76dbecd0343b6773c",
+      "bytes": 283368,
+      "package": "libpng16-16t64",
+      "version": "1.6.48-1+deb13u6"
+    },
+    {
+      "file": "libpython3-stdlib_3.13.5-1_amd64.deb",
+      "sha256": "7e142ed64a81ccdd39714f213467bd365736ef341adb2be11be981f638b9175f",
+      "bytes": 10180,
+      "package": "libpython3-stdlib",
+      "version": "3.13.5-1"
+    },
+    {
+      "file": "libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb",
+      "sha256": "a4aa6a9a8c77f87bfe545e1d14ec42c001d189ace90e3aa75deec882b39dee49",
+      "bytes": 863168,
+      "package": "libpython3.13-minimal",
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "file": "libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb",
+      "sha256": "db161322a3481d2c0c3b9a3b9a03c3ab0e2b1718f54b88755fb4a3f939165b84",
+      "bytes": 1958624,
+      "package": "libpython3.13-stdlib",
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "file": "libraqm0_0.10.2-1_amd64.deb",
+      "sha256": "417415530d831b044f75212676944de1fc5a87838d1cf28b318294450a1353b3",
+      "bytes": 13904,
+      "package": "libraqm0",
+      "version": "0.10.2-1"
+    },
+    {
+      "file": "libreadline8t64_8.2-6_amd64.deb",
+      "sha256": "eeadf2b5e755c9f183883feea2d9b5b28560284275d5f54d3e55d0923b1d0967",
+      "bytes": 168832,
+      "package": "libreadline8t64",
+      "version": "8.2-6"
+    },
+    {
+      "file": "libselinux1_3.8.1-1_amd64.deb",
+      "sha256": "68bb8d32bd8d6d7d2f5952a169db03d1484b46ae1e52abccdec42a19dccea5d5",
+      "bytes": 84680,
+      "package": "libselinux1",
+      "version": "3.8.1-1"
+    },
+    {
+      "file": "libsharpyuv0_1.5.0-0.1_amd64.deb",
+      "sha256": "51934833d909588f7761fd84362114e90d8d2d38af57edf5df5c4a705e037547",
+      "bytes": 115612,
+      "package": "libsharpyuv0",
+      "version": "1.5.0-0.1"
+    },
+    {
+      "file": "libsmartcols1_2.41.5-0+deb13u1_amd64.deb",
+      "sha256": "d96bac9c8805685f2734885098a214b82950da6ebb182c27a6b7a124a0323392",
+      "bytes": 143216,
+      "package": "libsmartcols1",
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "file": "libsqlite3-0_3.46.1-7+deb13u2_amd64.deb",
+      "sha256": "0a459adaffd901109f7811ab65f58e7a957b4907d05539cf3d1184efdcde0468",
+      "bytes": 914584,
+      "package": "libsqlite3-0",
+      "version": "3.46.1-7+deb13u2"
+    },
+    {
+      "file": "libss2_1.47.2-3+b12_amd64.deb",
+      "sha256": "c5d38d71984c1bf774c1254238636e605fc4e0dc24d853f709921eb740327f4a",
+      "bytes": 29724,
+      "package": "libss2",
+      "version": "1.47.2-3+b12"
+    },
+    {
+      "file": "libssl3t64_3.5.9-1~deb13u1_amd64.deb",
+      "sha256": "ffefb9af363e0e4592251b2533eb06453c8e470f7772e40263c4b2129251a6d5",
+      "bytes": 2464736,
+      "package": "libssl3t64",
+      "version": "3.5.9-1~deb13u1"
+    },
+    {
+      "file": "libstdc++6_14.2.0-19_amd64.deb",
+      "sha256": "ab1fa05837aa7a92aae748fd07a18a35f7d18bb4a71c4724fe2bbf0e32089de0",
+      "bytes": 713628,
+      "package": "libstdc++6",
+      "version": "14.2.0-19"
+    },
+    {
+      "file": "libtiff6_4.7.0-3+deb13u3_amd64.deb",
+      "sha256": "6bb2038f36817ae1ee6d33df03917b21835dcc2e0f3e3e80a71390e83c171173",
+      "bytes": 345492,
+      "package": "libtiff6",
+      "version": "4.7.0-3+deb13u3"
+    },
+    {
+      "file": "libtinfo6_6.5+20250216-2_amd64.deb",
+      "sha256": "8b9f6a7983e9418564e48a627518de4c03917b56efe68d7f3e93bd8fffa1cc10",
+      "bytes": 348380,
+      "package": "libtinfo6",
+      "version": "6.5+20250216-2"
+    },
+    {
+      "file": "libuuid1_2.41.5-0+deb13u1_amd64.deb",
+      "sha256": "c1bf4c4c3ff48c57fabf93307dfb56996b60cfa33927afc4158b5db36fb2721e",
+      "bytes": 37848,
+      "package": "libuuid1",
+      "version": "2.41.5-0+deb13u1"
+    },
+    {
+      "file": "libuv1t64_1.50.0-2_amd64.deb",
+      "sha256": "5fec8035002e0c745b64d1c5b3e1dc42790d1a77574315b976cf3e4aab9ddc0a",
+      "bytes": 153752,
+      "package": "libuv1t64",
+      "version": "1.50.0-2"
+    },
+    {
+      "file": "libwebp7_1.5.0-0.1_amd64.deb",
+      "sha256": "c749744b04abdd1426b0c7718e516362c03a557c5151662092d6d4f2cef6e7c1",
+      "bytes": 317856,
+      "package": "libwebp7",
+      "version": "1.5.0-0.1"
+    },
+    {
+      "file": "libwebpdemux2_1.5.0-0.1_amd64.deb",
+      "sha256": "b6e4aba184b2c3f7ce88b3e49557fe0c38c909df54528ebe5e167ad651f0f593",
+      "bytes": 113392,
+      "package": "libwebpdemux2",
+      "version": "1.5.0-0.1"
+    },
+    {
+      "file": "libwebpmux3_1.5.0-0.1_amd64.deb",
+      "sha256": "8bc86d509406ad496b6414c7068b3dadc0f8c502027973cbf1765c7bb54fabdf",
+      "bytes": 126140,
+      "package": "libwebpmux3",
+      "version": "1.5.0-0.1"
+    },
+    {
+      "file": "libxau6_1%3a1.0.11-1_amd64.deb",
+      "sha256": "689a9f0e0ba3e2c65431f864871e303ee904de69dd28abfc462663fae030227f",
+      "bytes": 20392,
+      "package": "libxau6",
+      "version": "1:1.0.11-1"
+    },
+    {
+      "file": "libxcb1_1.17.0-2+b1_amd64.deb",
+      "sha256": "5c222a72d11b866447da31693254f738430726e3e065a384e82687b2fd2f978b",
+      "bytes": 144340,
+      "package": "libxcb1",
+      "version": "1.17.0-2+b1"
+    },
+    {
+      "file": "libxdmcp6_1%3a1.1.5-1_amd64.deb",
+      "sha256": "0740dc760916b2008b45417a42a8fd7dd5de370fb57d31373f15034cda8acf0b",
+      "bytes": 27756,
+      "package": "libxdmcp6",
+      "version": "1:1.1.5-1"
+    },
+    {
+      "file": "libzstd1_1.5.7+dfsg-1_amd64.deb",
+      "sha256": "2f6a2aeacfc925eba8b00ac9139bc4bfccf8cacb09eb93de067074b26948eef9",
+      "bytes": 303836,
+      "package": "libzstd1",
+      "version": "1.5.7+dfsg-1"
+    },
+    {
+      "file": "logsave_1.47.2-3+b12_amd64.deb",
+      "sha256": "aa028720743b79bd054749af34c501c093f0ab5e044e4dc44273765be5e95de5",
+      "bytes": 24864,
+      "package": "logsave",
+      "version": "1.47.2-3+b12"
+    },
+    {
+      "file": "media-types_13.0.0_all.deb",
+      "sha256": "0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e",
+      "bytes": 29336,
+      "package": "media-types",
+      "version": "13.0.0"
+    },
+    {
+      "file": "netbase_6.5_all.deb",
+      "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e",
+      "bytes": 12436,
+      "package": "netbase",
+      "version": "6.5"
+    },
+    {
+      "file": "node-acorn_8.8.1+ds+~cs25.17.7-2_all.deb",
+      "sha256": "5c6814cf6536892b3a93cc72a0a3792beb0d3f6be3d69f499ca7d764583479a9",
+      "bytes": 128252,
+      "package": "node-acorn",
+      "version": "8.8.1+ds+~cs25.17.7-2"
+    },
+    {
+      "file": "node-balanced-match_2.0.0-1_all.deb",
+      "sha256": "98a1c466bff6baf6780c4b765ec665e684424bf7907439939b5fb1160ede039c",
+      "bytes": 4872,
+      "package": "node-balanced-match",
+      "version": "2.0.0-1"
+    },
+    {
+      "file": "node-brace-expansion_2.0.1+~1.1.0-2_all.deb",
+      "sha256": "c06d940bf95617cfd5c5ccbf0bf2ea864f41f36f317f21b4c8b21a3bf9668821",
+      "bytes": 8012,
+      "package": "node-brace-expansion",
+      "version": "2.0.1+~1.1.0-2"
+    },
+    {
+      "file": "node-cjs-module-lexer_1.2.3+dfsg-1_all.deb",
+      "sha256": "db5edbd534306c633cd8c0639adb9fc723ec5c6961eee9f9721475db74474959",
+      "bytes": 30560,
+      "package": "node-cjs-module-lexer",
+      "version": "1.2.3+dfsg-1"
+    },
+    {
+      "file": "node-corepack_0.24.0-5_all.deb",
+      "sha256": "76fc252799fe76c1dcd63d95cc556e11d5ac226902cf41c1963a2a45f830efa0",
+      "bytes": 711724,
+      "package": "node-corepack",
+      "version": "0.24.0-5"
+    },
+    {
+      "file": "node-minimatch_9.0.3-6_all.deb",
+      "sha256": "732998416eadffcdbf4e7e697200eb28d42963d1540fff2a3b485b5499805db6",
+      "bytes": 76780,
+      "package": "node-minimatch",
+      "version": "9.0.3-6"
+    },
+    {
+      "file": "node-undici_7.3.0+dfsg1+~cs24.12.11-1_all.deb",
+      "sha256": "7f10cf9c79cf4dae6c1117ca1c8181d2d4d184b82bbd59dd0eeec554994161c4",
+      "bytes": 332608,
+      "package": "node-undici",
+      "version": "7.3.0+dfsg1+~cs24.12.11-1"
+    },
+    {
+      "file": "node-xtend_4.0.2-3_all.deb",
+      "sha256": "c64e37fbea40de012b59adbfa61e703b52c12713f34cbfd2d4049ebcc549f270",
+      "bytes": 3932,
+      "package": "node-xtend",
+      "version": "4.0.2-3"
+    },
+    {
+      "file": "nodejs_20.19.2+dfsg-1+deb13u3_amd64.deb",
+      "sha256": "2f30b056911388a3abf27d015eda858bf5b76abfeb7f43b82c3cc35231f1c8bc",
+      "bytes": 354784,
+      "package": "nodejs",
+      "version": "20.19.2+dfsg-1+deb13u3"
+    },
+    {
+      "file": "openssl-provider-legacy_3.5.9-1~deb13u1_amd64.deb",
+      "sha256": "67c70904c8d494b4631e136a6bdb692cbb44515757d63c55e7bd1d2016f9f09f",
+      "bytes": 322440,
+      "package": "openssl-provider-legacy",
+      "version": "3.5.9-1~deb13u1"
+    },
+    {
+      "file": "python3-minimal_3.13.5-1_amd64.deb",
+      "sha256": "a5d2371bebf3689f676e3f3bae800371bcc4392a8a51269e23d528249b399615",
+      "bytes": 27248,
+      "package": "python3-minimal",
+      "version": "3.13.5-1"
+    },
+    {
+      "file": "python3-pil_11.1.0-5+deb13u4_amd64.deb",
+      "sha256": "df0b2a77d6e4486a656dfadc89ab9d0a8a77bc4cc7242b26fba7217dc9b02870",
+      "bytes": 512788,
+      "package": "python3-pil",
+      "version": "11.1.0-5+deb13u4"
+    },
+    {
+      "file": "python3.13-minimal_3.13.5-2+deb13u5_amd64.deb",
+      "sha256": "c1fda9e7b1bf15b2fa75a238d8a8710e142fe14c722fc650c5fc614f078c9073",
+      "bytes": 2224552,
+      "package": "python3.13-minimal",
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "file": "python3.13_3.13.5-2+deb13u5_amd64.deb",
+      "sha256": "460c1fd72845516ac3ce9d1686916f3ab2e4c86f8a9746e14d26243a47e2b98d",
+      "bytes": 757492,
+      "package": "python3.13",
+      "version": "3.13.5-2+deb13u5"
+    },
+    {
+      "file": "python3_3.13.5-1_amd64.deb",
+      "sha256": "c1388174dc7140e6c19a6dd39f8a0dcb38a835cd66c65644e0dded43d5223cb0",
+      "bytes": 28244,
+      "package": "python3",
+      "version": "3.13.5-1"
+    },
+    {
+      "file": "readline-common_8.2-6_all.deb",
+      "sha256": "f77e8aa0bf0de618f11cb0b21658a4ed60f177d63b3cf26d7fc3706b6d0eaaa9",
+      "bytes": 69360,
+      "package": "readline-common",
+      "version": "8.2-6"
+    },
+    {
+      "file": "syslinux-common_3%3a6.04~git20190206.bf6db5b4+dfsg1-3.1_all.deb",
+      "sha256": "8138b10dfbca473cc078e5184b9ec527e0e097802a0216e092f87bcbdf69e4ad",
+      "bytes": 1212268,
+      "package": "syslinux-common",
+      "version": "3:6.04~git20190206.bf6db5b4+dfsg1-3.1"
+    },
+    {
+      "file": "tar_1.35+dfsg-3.1_amd64.deb",
+      "sha256": "214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de",
+      "bytes": 814968,
+      "package": "tar",
+      "version": "1.35+dfsg-3.1"
+    },
+    {
+      "file": "tzdata_2026f-0+deb13u1_all.deb",
+      "sha256": "2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11",
+      "bytes": 267528,
+      "package": "tzdata",
+      "version": "2026f-0+deb13u1"
+    },
+    {
+      "file": "xorriso_1.5.6-1.2+b1_amd64.deb",
+      "sha256": "9ee40b0f45479283c1c69e5d914f69c44051c61b6efb3f86994238a62ceddd1a",
+      "bytes": 323180,
+      "package": "xorriso",
+      "version": "1.5.6-1.2+b1"
+    },
+    {
+      "file": "zlib1g_1%3a1.3.dfsg+really1.3.1-1+deb13u1_amd64.deb",
+      "sha256": "8c27c342230503b73dfde629642c3b352e87b554e06d60cf58772f236a305ceb",
+      "bytes": 88720,
+      "package": "zlib1g",
+      "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+    },
+    {
+      "file": "linux-image-6.12.117+deb13-amd64_6.12.117-1_amd64.deb",
+      "sha256": "ca712d36790184f6ac125ce2b20ea4e2202ae6bb7817b7de268f1f0115ccda73",
+      "bytes": 108488460,
+      "package": "linux-image-6.12.117+deb13-amd64",
+      "version": "6.12.117-1"
+    },
+    {
+      "file": "node-v24.24.0-linux-x64.tar.xz",
+      "sha256": "e18f625c59096773a08eabc889e41a9b44a265478ca3ad36441b66f8216dde17",
+      "bytes": 32331820
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "static.apphouse.proof/v1",
+  "parent": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+  "catalog_apps": 13,
+  "face_sha256": "df4da293cbbe5fbeb7d99e22ab21045fc6d332b037a7f7a133e9d41c8b134222",
+  "unit_tests": 5,
+  "browser": {
+    "actual_windowseed_update_and_rollback_exact_book": true,
+    "native_export_copy_byte_identical": true,
+    "native_goatnote_work_preserved": true,
+    "layout_contains_favorites_only": true,
+    "cold_companion_restart_retains_both_apps_and_work": true,
+    "android_asset_same_catalog_layout_import_and_responsive": true,
+    "unexpected_external_requests": 0
+  },
+  "native_toolshed_browser": {
+    "static_os_native_room_prepared_activated_from_actual_apphouse_browser": true,
+    "native_first_light_build": "5ab89e17a2e59b347ed6455a4b81fead49b1f796bc6b2087f3438dfe6d407a85",
+    "other_rooms_unactivated": true,
+    "native_windowseed_same_registry": true,
+    "native_windowseed_build": "00e66777841a0b1e7cb509885c5f4a0795b7b31eb3a5df4d622a23e8e68e3575",
+    "physical_device_tested": false
+  },
+  "overlay": {
+    "exact_004_parent": true,
+    "untouched_synthetic_user_home": true,
+    "no_app_activation_on_overlay": true
+  },
+  "guest": {
+    "proof_disk": "fresh disposable copy of previously verified HOME 002 base, exact 003/004/006 overlays, no NIC",
+    "initial_native_room_and_goatnote": "passed",
+    "normal_home_door": "passed; actual GUI title reached",
+    "cold_registry_exact": "passed",
+    "cold_initial_probe": "held because previous HOME page was observed before the current companion was listening; added live session ping and corrected wait, then retested",
+    "initial_log_sha256": "2966971d426adab3c26c8244879eec1a40f1f13706f33d5ae7bbb40ba9ac181d",
+    "held_log_sha256": "1a39a17b654793f3f92175caef29bc89305a8beb2073e7084229fea4c495cd52",
+    "cold_log_sha256": "079e78a4b35853bff73d47233cc0070f6fbd673c9e6f1f5aa41a2d92398a6a39",
+    "cold_gui_opened": true,
+    "shutdown": true,
+    "cold_screenshot_sha256": "fbf6700e004f268a6f875a8796c55f013563a9bfda444bdaef994ff883eec5af",
+    "note": "Actual final screenshot shows 3 ready, 13 family apps; sync and powerdown passed, read-only remount held busy as in prior HOME proof."
+  },
+  "android": {
+    "apk_sha256": "4a126da7f5da2fa27968959d4fae135ec4c3f905570d52634a79fa31816f3513",
+    "bytes": 29213,
+    "signer_certificate_sha256": "1df1535376ee06e2f16bf3a606a3e79c6bdb99b094e4a4710ada6c6f32e93259",
+    "asset_hashes": {
+      "index.html": "df4da293cbbe5fbeb7d99e22ab21045fc6d332b037a7f7a133e9d41c8b134222"
+    },
+    "host_sha256": "7787b35eb8938dabad567e118c342c84629ddf6b6e704f87ce459c893af6bbc7",
+    "android_min_api": 26,
+    "android_target_api": 35,
+    "checks": {
+      "apk_signature": "pass",
+      "v2_signature": "pass",
+      "zip_alignment": "pass",
+      "asset_bytes": "pass",
+      "manifest_identity": "pass",
+      "zero_requested_permissions": "pass",
+      "device_install": "not attempted",
+      "device_runtime": "not tested"
+    }
+  },
+  "limits": [
+    "Windows actual device launch not tested (portable lifecycle on Linux host)",
+    "Tower running-station probe on synthetic loopback; no live stream touched",
+    "Android device install and native runtime untested; APK asset actual browser proof",
+    "Mobile catalog and layout only; no other-app installation or native app enumeration",
+    "No arbitrary upstream package setup",
+    "Selected file copies not entire app state backup"
+  ]
+}

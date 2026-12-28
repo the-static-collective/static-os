@@ -1,0 +1,52 @@
+{
+  "schema": "windowseed.grammar/v0",
+  "authority": "none",
+  "nativeTicks": 3,
+  "slots": [
+    {
+      "id": "slot-001",
+      "at": 0,
+      "path": [
+        "node-1",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "OFFER",
+        "type": "IMAGE",
+        "prompt": "Choose an image to offer."
+      }
+    },
+    {
+      "id": "slot-002",
+      "at": 1,
+      "path": [
+        "node-2",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "OTHER",
+        "op": "ASSOCIATE",
+        "type": "WORD",
+        "prompt": "Find a word in response to the image."
+      }
+    },
+    {
+      "id": "slot-003",
+      "at": 2,
+      "path": [
+        "node-3",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "TRANSFORM",
+        "type": "DRAWING",
+        "prompt": "Make, or preserve, a drawing in response."
+      }
+    }
+  ]
+}

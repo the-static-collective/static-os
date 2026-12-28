@@ -1,0 +1,40 @@
+{
+  "schema": "static-workshop.native-donor-cuts/v1",
+  "scope": "Source-only verification and staging. These are inspected slices, not complete executable dependency closures.",
+  "cuts": [
+    {
+      "id": "relatte-protocol-receiver",
+      "repo": "the-static-collective/relatte",
+      "commit": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+      "files": [
+        {"path":"src/canonical.ts","blob":"5c891f9fed0ef0b32e5e5b307a63e81bacd87923"},
+        {"path":"src/protocol.ts","blob":"f861f9011d68995b9d214e8335cea973e691390d"},
+        {"path":"src/organ.ts","blob":"f53e3b8bb2cb2770ad6803ed0ff4287b103ae0ca"},
+        {"path":"src/receiver.ts","blob":"8efb28c815dad6cf469cba11686b4c61a56c16e4"},
+        {"path":"package.json","blob":"c7051d1766e451a13341be5c219d1a4cab06cffc"}
+      ],
+      "unresolved": ["Exact offline json-canonicalize 3.0.1 dependency and its independent integrity receipt; package-lock.json not found at inspected main.", "TypeScript LocalReceiver cold replay and native cross-runtime interop not executed in 026."]
+    },
+    {
+      "id":"graft-hypercross",
+      "repo":"the-static-collective/graft",
+      "commit":"9910068879ce8bde14131c58622d10ac6baa6195",
+      "files":[{"path":"src/hypercross.mjs","blob":"93621946d43f464b38b3568dde69e24800686c71"},{"path":"src/work-kit.mjs","blob":"6704d43cc721111a152d7e9a47e0f8171c7041b9"}],
+      "unresolved":["Native hypercross requires pinned JAR-VIS, Blackstar, Memento, Free Graph, CANNON, PlanZ and other source roots plus transitive local modules.","Work-kit source requires a genuine current public scout; do not fabricate that input from private archive matches."]
+    },
+    {
+      "id":"cannon-constellation",
+      "repo":"the-static-collective/cannon",
+      "commit":"beb006e236f099fa5d40c2f01ea0aa9a2126f39a",
+      "files":[{"path":"src/constellation/packet.mjs","blob":"89ba560c6b3f913b7ab853a3d3ddffc3d12fe4fb"},{"path":"src/constellation/crossings.mjs","blob":"2b010eff03cbd41dadd0b687cfcaf400ca090247"},{"path":"src/constellation/sources.mjs","blob":"786e62872b178280def500d8d8c39b3e17dd4009"}],
+      "unresolved":["Native constellation requires its exact selection file, genesis-boot, view, multiple donor roots and offline dependency closure; retain source-owned review gates."]
+    },
+    {
+      "id":"motif-cartridge-hypergraph",
+      "repo":"the-static-collective/motif",
+      "commit":"9e4fc10c02e09f8e4507ab33994bc2a3115cc3b8",
+      "files":[{"path":"experiments/cartridge-ring-003/hypergraph.py","blob":"06385638f0aa9ff193f9ca581777a65165777db0"}],
+      "unresolved":["Native hypergraph imports the RING-001 triad; source discovery is not actual capability interoperability or permission. RING-014/015 isolated execution closure remains a later gate."]
+    }
+  ]
+}

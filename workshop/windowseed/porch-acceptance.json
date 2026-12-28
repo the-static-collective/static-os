@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "name": "book is primary, all machinery hidden and blank valid",
+      "status": "PASS"
+    },
+    {
+      "name": "word game via ordinary language, distinct voluntary entry and no generated responses",
+      "status": "PASS"
+    },
+    {
+      "name": "optional scrap placement and exact return to unfinished invitation after cold restart",
+      "status": "PASS"
+    },
+    {
+      "name": "rest, return, voluntary passes and end without forced material",
+      "status": "PASS"
+    },
+    {
+      "name": "ordinary-language game invention uses same typed engine and clean export",
+      "status": "PASS"
+    },
+    {
+      "name": "photo and drawing invitations reopen original scrapbook editor and resume same turn",
+      "status": "PASS"
+    },
+    {
+      "name": "advanced view reveals exactly the same underlying game and run history",
+      "status": "PASS"
+    },
+    {
+      "name": "independent encountered and prospective pages still easy to reach",
+      "status": "PASS"
+    },
+    {
+      "name": "guided receive and independent play, then restore portable original",
+      "status": "PASS"
+    },
+    {
+      "name": "portable private backup, phone-width arrival, no requests/errors offline",
+      "status": "PASS"
+    }
+  ],
+  "synthetic": true,
+  "humanFieldUse": false,
+  "networkRequests": 0
+}

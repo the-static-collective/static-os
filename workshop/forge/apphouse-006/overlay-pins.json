@@ -1,0 +1,23 @@
+{
+  "schema": "static.apphouse.overlay/v1",
+  "parent_004": {
+    "start-home.sh": "74596f42059c7c0ff109d05feb2eed6dbf89d0f647cb8e9435658b9edd429f47",
+    "home.py": "d5a10d7e516f5c330d82984d12c6b225746c304b1d5e1e1dbcf17f911f1c5107",
+    "porch.html": "b1657735f547f29a9ea2690e4d8dedb5650aac5a9dec1a7a47d692c6c2f6341d"
+  },
+  "platform_files": {
+    "apphouse.py": "b2e1a3cf51482f688cc3051249793413e7c3c0eece8726fd97d56612b2224169",
+    "catalog.json": "55a11253e8e1b287f0b21b7df982d58d8764d17241541963ffc351aa8948c4b7",
+    "index.html": "df4da293cbbe5fbeb7d99e22ab21045fc6d332b037a7f7a133e9d41c8b134222",
+    "windowseed-native-catalog.json": "600783667f7dce635cd4290cd52bd62e2cca45d394efe8911a3aac1b66a7889e",
+    "portable/goatnote/manifest.webmanifest": "b4a653dfc54184bac6b226ad18846cb25759d43d133b91c779c9f9abbe1af756",
+    "portable/goatnote/index.html": "6f3dbdaec5072d83800bc1570fb1c7c78deb837c6433aed3790805d6e2066373",
+    "portable/goatnote/icon.svg": "2aaf05d60c7eeb9732be83477ddfc25116da9bec7ffffa913ee1c0a1ed220425",
+    "portable/goatnote/sw.js": "076f67c1a887b0460eeb66e557195a52152538183be8322c0d550895e23732ef"
+  },
+  "replacement_files": {
+    "start-home.sh": "23e3a43ccd78bd286d14bd7d0a3b1caae2634cf92b17fa1475cd92b7cd72d7b5",
+    "home.py": "0fc0d511072a4cb41a146ac77ed22ba7f70173636406f313072b6b83d0b44204",
+    "porch.html": "0d564ff400634bbc8d67de11797c20e038c444a9d7e31865c216a7568a7d3180"
+  }
+}

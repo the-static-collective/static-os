@@ -1,0 +1,8 @@
+function(ace_reduce)
+  foreach(t acestep-core ace-lm ace-synth)
+    if(TARGET ${t})
+      target_compile_options(${t} PRIVATE -O1)
+    endif()
+  endforeach()
+endfunction()
+cmake_language(DEFER CALL ace_reduce)

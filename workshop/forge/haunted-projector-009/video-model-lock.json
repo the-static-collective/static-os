@@ -1,0 +1,20 @@
+[
+  {
+    "name": "v1-5-pruned-emaonly.safetensors",
+    "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "remote": "v1-5-pruned-emaonly.safetensors",
+    "bytes": 4265146304,
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "license": "CreativeML OpenRAIL-M"
+  },
+  {
+    "name": "v3_sd15_mm.ckpt",
+    "repo": "guoyww/animatediff",
+    "revision": "fdfe36afa161e51b3e9c24022b0e368d59e7345e",
+    "remote": "v3_sd15_mm.ckpt",
+    "bytes": 1673262583,
+    "sha256": "2412711886f61091846f53204aabc38aa6e09356d62a9808abe4daa802168343",
+    "license": "Apache-2.0 (upstream model card)"
+  }
+]

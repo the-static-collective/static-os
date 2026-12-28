@@ -1,0 +1,54 @@
+{
+  "schema": "static.image-foundry.overlay/v1",
+  "parent": "6baefe18ad7930f330edae8cff39b835cc4eabb4",
+  "replacements": {
+    "opt/static-home/home.py": {
+      "source": "home-overlay/home.py",
+      "parent_sha256": "0fc0d511072a4cb41a146ac77ed22ba7f70173636406f313072b6b83d0b44204",
+      "replacement_sha256": "31e51ff1cc4c866ad38a0c2333cfea80149dadc40f485aabc6817a50ae570468"
+    },
+    "opt/static-home/porch.html": {
+      "source": "home-overlay/porch.html",
+      "parent_sha256": "0d564ff400634bbc8d67de11797c20e038c444a9d7e31865c216a7568a7d3180",
+      "replacement_sha256": "c251dcee05edede08ddbbe0e8411b781448154194469536017d7380ed4795703"
+    },
+    "opt/static-home/start-home.sh": {
+      "source": "home-overlay/start-home.sh",
+      "parent_sha256": "23e3a43ccd78bd286d14bd7d0a3b1caae2634cf92b17fa1475cd92b7cd72d7b5",
+      "replacement_sha256": "de933e942556c346882152cb1a60ba1c177a2144119fd45d92d54143caeb8ee6"
+    },
+    "opt/static-apphouse/apphouse.py": {
+      "source": "apphouse-overlay/apphouse.py",
+      "parent_sha256": "b2e1a3cf51482f688cc3051249793413e7c3c0eece8726fd97d56612b2224169",
+      "replacement_sha256": "32439d37e059f3b9b90938439f9c89e40b8353a67b27e74f9d6b4eab3f726018"
+    },
+    "opt/static-apphouse/index.html": {
+      "source": "apphouse-overlay/index.html",
+      "parent_sha256": "df4da293cbbe5fbeb7d99e22ab21045fc6d332b037a7f7a133e9d41c8b134222",
+      "replacement_sha256": "69e2b3ff0a987193ae54d5d1a0cf530cc9c7f31d1d9a3caaefe66774e577dd6a"
+    },
+    "opt/static-apphouse/catalog.json": {
+      "source": "apphouse-overlay/catalog.json",
+      "parent_sha256": "55a11253e8e1b287f0b21b7df982d58d8764d17241541963ffc351aa8948c4b7",
+      "replacement_sha256": "f416cf55abe292d3afd3556a85ace90286365dc5884c534426dad0969e47b113"
+    }
+  },
+  "platform": {
+    "image_foundry.py": "9c8a4dd988e99a06cff05dce590242e5a3ef28a664f1102d629aaaf74d6dc186",
+    "cli.py": "62850d60a6f70d1d84a8305c323a17dd035e4a5778ed4938dadcf2099307edee",
+    "image-submit.py": "fb581ba6b0de49ab9bab3c6e556444df18746ec85122616d3732c9d3c6580b84",
+    "adapter-manifest.json": "e4e99a257b0a82871af6fb7abde36e8cd8f31a972c4b04a65965d08dfd8c5f19",
+    "engine-model-lock.json": "c791710202c05a1ee756da7f09ccb668d94fd15607c8db9e5d59c4c4752a3a2e",
+    "foundry-005-discovery.json": "589416f2a52286063e2cfda0ae58cadbb95909075f1b72e0aa057e4822a171f3",
+    "web.py": "6ad26dd373c807f52ad7345bece9e2fee61fca2b43848f7207fc24ca52307b51",
+    "index.html": "60fb484a5fb5328d72db571b92532d85e951eb67aa638b95c2cebbc4bf7a9713"
+  },
+  "donors": {
+    "ghot/reference_node.py": "897e69e874b830f5594ae9ddd3c2b4d25c8e02550f63a58415e6de262fc63da0",
+    "ghot/external_adapters.py": "eac79892ec203ed8541c9d0bef8578fcbc06d13bf9e0b62eec307583b27d5fbf",
+    "ghot/executor_pantry.py": "2b0411e2f49f6905356385b7fffeeef5df61d59261c09384f84998f83781210e",
+    "ghot/power_field.py": "36a70249041153c2073070882ea0f94ac4a26b48c52dec1018f677308c53cfb4",
+    "ghot/relatte_identity.py": "3c20b45bc57809e92cb30ddca883cfedcffcdfb4027337bb4f242001332f067f",
+    "capillary/capillary.py": "3df33c69a0d8987be177b4589e69e74502a74e306c11f819fbd0f893c4c08723"
+  }
+}

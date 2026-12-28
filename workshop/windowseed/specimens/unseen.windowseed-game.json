@@ -1,0 +1,43 @@
+{
+  "schema": "windowseed.game/v0",
+  "title": "Weather Puzzle",
+  "root": {
+    "kind": "sequence",
+    "children": [
+      {
+        "kind": "parallel",
+        "children": [
+          {
+            "kind": "slot",
+            "role": "SELF",
+            "op": "NAME",
+            "type": "WORD",
+            "prompt": "Name the cloud."
+          },
+          {
+            "kind": "slot",
+            "role": "OTHER",
+            "op": "CONTRAST",
+            "type": "QUESTION",
+            "prompt": "Ask about a sunny day."
+          }
+        ]
+      },
+      {
+        "kind": "repeat",
+        "count": 2,
+        "body": {
+          "kind": "slot",
+          "role": "EITHER",
+          "op": "COMBINE",
+          "type": "PHRASE",
+          "prompt": "Try joining two ideas."
+        }
+      },
+      {
+        "kind": "rest"
+      }
+    ]
+  },
+  "library": []
+}

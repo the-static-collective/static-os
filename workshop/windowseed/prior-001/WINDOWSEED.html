@@ -1,0 +1,584 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src 'none'; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'"><title>WINDOWSEED · The book that hasn't happened yet</title>
+<style>
+:root{--ink:#35382c;--paper:#faf5e7;--moss:#354f3c;--muted:#766d58;--line:#d5c9ad;--gold:#c3a66a;--rose:#ead6d1;--blue:#d5e1e5;--sage:#dce4d1}*{box-sizing:border-box}body{margin:0;background:#e7e2d3;color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.5}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer;border:1px solid #a99d80;background:#f8f2e3;border-radius:4px;padding:.44rem .7rem;line-height:1.3}button:hover{background:#e7e5d4}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #a87932;outline-offset:2px}button.primary{background:var(--moss);color:#fff;border-color:var(--moss)}button.quiet{border:0;background:none;color:var(--moss);text-decoration:underline;text-underline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}input,textarea,select{border:1px solid #b8ae95;background:#fffdf6;border-radius:4px;padding:.5rem;width:100%}textarea{resize:vertical;min-height:6rem}label{display:block;font-size:.91rem;margin:.65rem 0 .2rem}small,.muted{color:var(--muted)}.eyebrow{font:700 .68rem system-ui,sans-serif;letter-spacing:.19em;text-transform:uppercase;color:var(--moss)}header{padding:1.3rem clamp(1rem,3vw,3rem) .8rem;background:#f6f2e5;border-bottom:1px solid var(--line)}.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.9rem,4vw,3rem);font-weight:normal;letter-spacing:-.04em}h2{font-weight:normal;font-size:1.7rem}h3{font-size:1.12rem}.top p{font-style:italic;color:var(--muted)}.tools{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center}.status{font: .8rem system-ui,sans-serif;color:var(--moss);min-height:1.25rem;margin-top:.6rem}.status.error{color:#973b36}.layout{padding:1.5rem clamp(.65rem,2vw,2rem) 2rem;max-width:1510px;margin:auto;display:grid;grid-template-columns:270px 1fr;gap:1.4rem}.side{background:#f5f0e3;border:1px solid var(--line);padding:1rem;border-radius:6px;align-self:start}.side hr{border:0;border-top:1px solid var(--line);margin:1rem 0}.side p{font-size:.95rem}.side .tools{margin:.55rem 0}.inv{background:#fff9e6;border:1px solid #dfcfa8;border-left:3px solid #bfa35e;padding:.7rem;margin:.6rem 0;box-shadow:0 2px 5px #5e4a2110;overflow-wrap:anywhere}.inv[data-status="declined"]{background:#ece8dd;border-left-color:#afa89a}.inv[data-status="accepted"]{background:#e7eadb;border-left-color:#6c8d61}.inv .tools{margin:.5rem 0 0}.inv button{font-size:.76rem;padding:.3rem .4rem}.bookhead{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin:0 0 .6rem}.bookhead h2{font-size:clamp(1.2rem,2.3vw,2rem);overflow-wrap:anywhere}.spread{display:grid;grid-template-columns:1fr 1fr;background:#554437;border:8px solid #554437;border-radius:10px;box-shadow:0 12px 28px #534b3f35;overflow:hidden}.page{min-width:0;min-height:720px;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#fffaf0 30%,#f7efdc 100%);isolation:isolate}.page:first-child{box-shadow:inset -13px 0 20px -17px #453323}.page:last-child{box-shadow:inset 13px 0 20px -17px #453323}.pagehead{padding:1.2rem 1.25rem .5rem;border-bottom:1px solid #d8cbb1;margin:0 .65rem}.pagehead h3{font-weight:normal;font-size:1.35rem}.pagehead p{font-style:italic;color:#897a59;font-size:.81rem}.paper{position:relative;height:610px;margin:0 .8rem;background:repeating-linear-gradient(0deg,transparent 0,transparent 28px,#9a89551a 29px,transparent 30px)}.paper.empty:before{content:attr(data-empty);position:absolute;top:38%;left:10%;right:10%;text-align:center;color:#a69c82;font-style:italic;font-size:1.02rem;pointer-events:none}.material{position:absolute;padding:.8rem .75rem .65rem;box-shadow:2px 4px 6px #3b32262b;border:1px solid #d5c8a2;min-height:55px;word-break:break-word;touch-action:none;transform-origin:center;cursor:grab;z-index:2}.material:focus{outline:2px solid #647c50}.material:active{cursor:grabbing;z-index:5}.material .who{font:.7rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.09em;color:#746953;margin-bottom:.25rem;display:flex;justify-content:space-between;gap:.3rem;align-items:center}.material .edit{padding:0 .35rem;font-size:.75rem;border:0;background:transparent;cursor:pointer}.material .body{white-space:pre-wrap;line-height:1.4;font-size:clamp(.89rem,1.2vw,1.12rem)}.material img{width:100%;max-height:245px;object-fit:contain;display:block;pointer-events:none}.material .link{font-size:.71rem;color:#6f7956;font-style:italic}.cream{background:#fff5d5}.rose{background:#ead6d1}.sage{background:#dce4d1}.blue{background:#d5e1e5}.plain{background:#fffdf7}.pagefoot{position:absolute;bottom:.6rem;left:1.5rem;right:1.5rem;display:flex;justify-content:space-between;align-items:center;color:#897a59;font-size:.85rem}.pagefoot button{font-size:.8rem}.bookfooter{margin:.8rem 0;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}dialog{max-width:min(620px,95vw);width:100%;padding:1.35rem;border:1px solid #ae9971;border-radius:6px;background:#fffaf0;color:var(--ink);max-height:90vh;overflow:auto;box-shadow:0 22px 55px #0003}dialog::backdrop{background:#302b237c}dialog .tools{margin-top:1rem}dialog header{background:none;padding:0 0 .5rem}dialog canvas{width:100%;height:auto;background:white;border:1px solid #b8ae95;touch-action:none;display:block}.row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.hidden,[hidden]{display:none!important}#landing{max-width:670px;margin:4vh auto;padding:clamp(1.2rem,4vw,3rem);background:#fff9ea;border:1px solid var(--line);box-shadow:0 8px 25px #55443722}#landing h2{font-size:2.4rem}#landing p{margin:.8rem 0}#landing form{margin-top:1rem}.notice{background:#e6e9d6;padding:.7rem;border-left:3px solid #7a915f;margin:.7rem 0;font-size:.9rem}.paperclip{font-size:1.4rem;color:#8a7853}.range{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.nav{white-space:nowrap}#jumpSeed{display:none}.demo-mark{font: .65rem system-ui,sans-serif;color:#946326;letter-spacing:.08em}.small{font-size:.82rem}
+@media(max-width:940px){#jumpSeed{display:inline-block}.layout{grid-template-columns:1fr}.side{order:2}.bookarea{order:1}.page{min-height:660px}.paper{height:550px}}@media(max-width:600px){.layout{padding:.65rem}.spread{grid-template-columns:1fr;border-width:5px}.page{min-height:650px}.page:first-child{border-bottom:4px solid #554437;box-shadow:none}.page:last-child{box-shadow:none}.paper{height:535px}.top .tools{font-size:.85rem}.material .body{font-size:1rem}}@media print{header,.side,.bookhead,.bookfooter,.pagefoot button,.edit,dialog{display:none!important}.layout{display:block;padding:0}.spread{box-shadow:none;border:0}.page{min-height:710px;break-inside:avoid}.paper{height:610px}.material{box-shadow:none}body{background:white}}
+</style></head><body>
+<header><div class="top"><div><div class="eyebrow">WINDOWSEED · 001</div><h1>The book that hasn't happened yet</h1><p>One book for possibility. One book for lived moments.</p></div><div class="tools"><button id="newBook">New book</button><button id="openBook">Open book</button><button id="exportBook" disabled>Save portable book</button><button id="printBook" disabled>Print spread</button><input id="bookFile" type="file" accept=".json,application/json" hidden></div></div><div id="status" role="status" class="status">Private, on this device. No internet needed.</div></header>
+<section id="landing"><div class="eyebrow">A book begins with room</div><h2>What shall we grow?</h2><p>Make a little volume for yourself, a friend, or a gathering. Nothing needs to happen to fill it.</p><form id="createForm"><label for="title">Name the book</label><input id="title" maxlength="100" required placeholder="e.g. Little things we find"><div class="row"><div><label for="count">Number of spreads</label><select id="count"><option>1</option><option selected>4</option><option>8</option><option>12</option></select></div><div><label for="startSeed">Begin with a seed</label><select id="startSeed"></select></div></div><div class="tools" style="margin-top:1rem"><button class="primary">Open my blank book</button><button type="button" id="landingImport">Receive a seed</button><button type="button" id="landingDemo">Try a fictional sample</button><button type="button" id="backBook" hidden>Return to open book</button></div></form><p class="small muted">Browser storage is not a permanent backup. Keep a portable book file somewhere safe.</p></section>
+<div id="workspace" class="layout" hidden><aside class="side" id="seedShelf"><div class="eyebrow">Creative seed</div><h3 id="seedTitle"></h3><p id="seedRule"></p><div class="tools"><button class="primary" id="deal">Offer three invitations</button><button id="invent">Invent a seed</button><button id="chooseSeed">Change seed</button><button id="exportSeed">Share clean seed</button><button id="importSeed">Receive seed</button><input id="seedFile" type="file" accept=".json,application/json" hidden></div><hr><div class="eyebrow">Invitation slips · this spread</div><p class="small muted">An offer isn't an obligation. Accept, change, decline, or leave it alone.</p><div id="invitations"></div><button id="customInvite">+ Write an invitation</button><hr><div class="eyebrow">Voices</div><p id="voices"></p><button id="addVoice">+ Add a voice</button><p class="small muted" style="margin-top:.6rem">Choose the contributor each time. No invented responses.</p></aside>
+<main class="bookarea"><div class="bookhead"><h2 id="bookTitle"></h2><div class="tools nav"><button id="jumpSeed" class="quiet">Invitations ↓</button><button id="prev" aria-label="Previous spread">←</button><span id="pageNumber"></span><button id="next" aria-label="Next spread">→</button></div></div><div class="spread"><section class="page"><div class="pagehead"><div class="eyebrow">Tomorrow on the window</div><h3>What could we try?</h3><p>Possibilities, unfinished words, invitations.</p></div><div id="tomorrow" class="paper" data-empty="Leave room for what hasn't happened yet."></div><div class="pagefoot"><button data-add="tomorrow">+ Place a material</button><span>Tomorrow</span></div></section><section class="page"><div class="pagehead"><div class="eyebrow">Today across your hand</div><h3>What did we encounter?</h3><p>What you choose to remember. Nothing is owed.</p></div><div id="today" class="paper" data-empty="An empty page can be a full day."></div><div class="pagefoot"><button data-add="today">+ Preserve a moment</button><span>Today</span></div></section></div><div class="bookfooter"><span>Drag a scrap to move it. Open its pencil to edit size, rotation, or color.</span><span id="countMaterials"></span></div></main></div>
+<dialog id="materialDialog"><form id="materialForm"><div class="eyebrow" id="materialSide"></div><h2 id="materialHeading">Place a material</h2><div class="row"><div><label for="kind">Material</label><select id="kind"><option value="note">Words / list / marginalia</option><option value="photo">Photograph</option><option value="drawing">Drawing</option></select></div><div><label for="voice">Whose contribution?</label><select id="voice"></select></div></div><label for="materialText">Words or caption</label><textarea id="materialText" maxlength="2000" placeholder="Write anything, leave the caption blank, or make a list."></textarea><div id="photoBox" hidden><label for="photo">Choose a photo (private; a reduced display copy is stored)</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp,image/gif"><small id="imageInfo"></small></div><div id="drawBox" hidden><label>Draw with your finger or mouse</label><canvas id="drawing" width="640" height="360"></canvas><button type="button" id="clearDrawing">Clear drawing</button></div><div id="encounterBox"><label for="invLink">Related invitation (optional)</label><select id="invLink"></select></div><label for="replyLink">Reply to a scrap (optional)</label><select id="replyLink"></select><div class="row"><div><label for="color">Paper</label><select id="color"><option>cream</option><option>rose</option><option>sage</option><option>blue</option><option>plain</option></select></div><div><label for="width">Width</label><input type="range" id="width" min="20" max="100" value="65"></div></div><div class="range"><div><label for="rotation">Rotation</label><input type="range" id="rotation" min="-180" max="180" value="0"></div><div><label for="posX">Across page</label><input type="range" id="posX" min="0" max="95" value="8"></div></div><label for="posY">Down page</label><input type="range" id="posY" min="0" max="95" value="5"><div class="tools"><button class="primary">Keep on page</button><button type="button" id="removeMaterial" hidden>Remove scrap</button><button type="button" data-close="materialDialog">Cancel</button></div><p class="small muted" id="materialError" role="alert"></p></form></dialog>
+<dialog id="seedDialog"><form id="seedForm"><div class="eyebrow">Not a memory export</div><h2>Make a creative seed</h2><p>Write only rules and invitations you want another person to receive. No private memories, names, or photographs are copied automatically.</p><label for="customTitle">Name</label><input id="customTitle" maxlength="100" required><label for="customRule">Rule (open to alteration)</label><textarea id="customRule" maxlength="800" required></textarea><label for="customPrompts">Two to twelve invitations, one per line</label><textarea id="customPrompts" required></textarea><div class="tools"><button class="primary">Keep this seed</button><button type="button" data-close="seedDialog">Cancel</button></div><p id="seedError" class="small muted"></p></form></dialog>
+<dialog id="choiceDialog"><h2>Choose another seed</h2><div id="choices"></div><div class="tools"><button data-close="choiceDialog">Cancel</button></div></dialog>
+<dialog id="receiveDialog"><h2>A seed has arrived</h2><h3 id="receivedTitle"></h3><p id="receivedRule"></p><ul id="receivedPrompts"></ul><p class="notice">Receiving is not accepting. Choose whether to start a fresh book from this seed, or use it in your current book.</p><div class="tools"><button id="receiveNew" class="primary">Start a new book</button><button id="receiveCurrent">Use in current book</button><button data-close="receiveDialog">Leave it</button></div></dialog>
+<dialog id="shareDialog"><h2>Share a clean seed</h2><p>Only the following title, rule, and invitations travel. Read them for private details before sharing. A recipient starts a different book.</p><pre id="sharePreview" style="white-space:pre-wrap;overflow-wrap:anywhere;background:#f2ecdd;padding:1rem;max-height:45vh;overflow:auto"></pre><div class="tools"><button id="downloadSeed" class="primary">Download only this seed</button><button data-close="shareDialog">Cancel</button></div></dialog>
+<script>             
+                      
+                      
+                           
+
+                                                                                 
+
+                                
+             
+                
+               
+                              
+                        
+                         
+                                              
+                            
+ 
+
+                                   
+                 
+                
+                        
+                 
+
+                                     
+             
+               
+             
+                                      
+                
+                   
+                     
+                            
+                    
+                    
+ 
+
+                                
+                                    
+             
+               
+                   
+                              
+                         
+                                    
+                    
+                    
+                 
+ 
+
+                                      
+                                          
+             
+                 
+                 
+                      
+                 
+                                                  
+                          
+                    
+                 
+ 
+
+                                   
+                      
+                                     
+ 
+
+                                         
+             
+                
+                        
+ 
+
+                                 
+                     
+                
+ 
+
+function clean(value        , max = 600)         {
+  return value.replace(/\s+/g, " ").trim().slice(0, max);
+}
+
+function hash32(value        )         {
+  let hash = 0x811c9dc5;
+  for (const char of value) {
+    hash ^= char.codePointAt(0) ?? 0;
+    hash = Math.imul(hash, 0x01000193);
+  }
+  return hash >>> 0;
+}
+
+function rngFromSeed(seed        )               {
+  let state = hash32(seed) || 0x9e3779b9;
+  return () => {
+    state ^= state << 13;
+    state ^= state >>> 17;
+    state ^= state << 5;
+    return (state >>> 0) / 0x100000000;
+  };
+}
+
+function seededShuffle   (values     , seed        )      {
+  const result = [...values];
+  const random = rngFromSeed(seed);
+  for (let index = result.length - 1; index > 0; index -= 1) {
+    const target = Math.floor(random() * (index + 1));
+    [result[index], result[target]] = [result[target], result[index]];
+  }
+  return result;
+}
+
+function buildPlaytableCards({
+  focus,
+  activeIdeas = [],
+  authority,
+}   
+                                
+                                         
+                                         
+ )                  {
+  const cards                  = [];
+  const seen = new Set        ();
+
+  if (focus?.title) {
+    const id = focus.id ? "focus:" + focus.id : "focus:" + clean(focus.title, 120).toLowerCase();
+    cards.push({
+      id,
+      label: "Current focus",
+      text: clean(focus.title, 220),
+      origin: "focus",
+      scope: "workspace/focus",
+    });
+    seen.add(focus.id ?? focus.title);
+  }
+
+  for (const item of authority?.items ?? []) {
+    cards.push({
+      id: "authority:" + item.id,
+      label: item.scope,
+      text: clean(item.text),
+      origin: "story-authority",
+      scope: item.scope,
+      source: item.source ?? null,
+      authorityState: item.state,
+      promotion: item.promotion ?? null,
+    });
+  }
+
+  for (const idea of activeIdeas.slice(0, 12)) {
+    if (seen.has(idea.id) || seen.has(idea.title)) continue;
+    cards.push({
+      id: "idea:" + idea.id,
+      label: idea.level ? "Workspace " + idea.level : "Workspace idea",
+      text: clean(idea.title, 220),
+      origin: "workspace-idea",
+      scope: idea.level ? "workspace/" + idea.level : "workspace/idea",
+    });
+  }
+
+  return cards.slice(0, 20);
+}
+
+function classifyAdjacency(
+  from               ,
+  to               ,
+)                                                     {
+  if (from.source && to.source && from.source === to.source) {
+    return {
+      relationType: "same-source",
+      basis: "both cards declare the same source carrier",
+    };
+  }
+
+  if (from.scope && to.scope && from.scope === to.scope) {
+    return {
+      relationType: "same-scope",
+      basis: "both cards declare the same local scope",
+    };
+  }
+
+  if (
+    from.authorityState &&
+    to.authorityState &&
+    from.authorityState !== to.authorityState
+  ) {
+    return {
+      relationType: "authority-contrast",
+      basis:
+        "the cards currently carry different authority states; this does not rank or reconcile them",
+    };
+  }
+
+  return {
+    relationType: "madd-clown",
+    basis:
+      "the deal placed these cards beside one another; no stronger semantic relation has been earned",
+  };
+}
+
+function dealPlaytable(
+  cards                 ,
+  {
+    seed,
+    birthday,
+    count = 4,
+    pinId,
+  }   
+                 
+                     
+                   
+                          
+   ,
+)                {
+  if (!seed.trim()) throw new Error("Playtable seed must be non-empty.");
+  if (!birthday.trim() || Number.isNaN(Date.parse(birthday))) {
+    throw new Error("Playtable birthday must be an explicit parseable date-time.");
+  }
+  if (cards.length < 2) throw new Error("Playtable needs at least two cards.");
+
+  const unique = new Map(cards.map((card) => [card.id, card]));
+  if (unique.size !== cards.length) throw new Error("Playtable card ids must be unique.");
+
+  const safeCount = Math.max(2, Math.min(count, cards.length, 6));
+  const pinned = pinId ? unique.get(pinId) ?? null : null;
+  const rest = cards.filter((card) => card.id !== pinned?.id);
+  const shuffled = seededShuffle(rest, seed);
+  const selected = pinned
+    ? [pinned, ...shuffled.slice(0, safeCount - 1)]
+    : shuffled.slice(0, safeCount);
+
+  const adjacencies                       = selected.slice(0, -1).map((from, index) => {
+    const to = selected[index + 1];
+    const classification = classifyAdjacency(from, to);
+    return {
+      id: "playtable-edge-" + String(index + 1).padStart(3, "0"),
+      from: from.id,
+      to: to.id,
+      ...classification,
+      birthday,
+      status: "proposal",
+      evidenceClass: "proposal",
+      authority: "none",
+      admission: "none",
+    };
+  });
+
+  return {
+    schema: "paula.playtable-hand/v1",
+    id: "playtable-" + hash32(seed + "|" + birthday).toString(16).padStart(8, "0"),
+    seed,
+    birthday,
+    routeMode: "seeded-shuffle",
+    cards: selected,
+    adjacencies,
+    authority: "none",
+    admission: "none",
+    notice:
+      "This is a temporary creative arrangement. Adjacency is not sequence, ancestry, causation, canon, or acceptance.",
+  };
+}
+
+function createPlaytableActivation(
+  hand               ,
+  cardId        ,
+  activatedAt        ,
+  reason = "Paula marked this card as newly relevant from this Playtable hand.",
+)                      {
+  const card = hand.cards.find((candidate) => candidate.id === cardId);
+  if (!card) throw new Error("Activation card must belong to the Playtable hand.");
+  if (!activatedAt.trim() || Number.isNaN(Date.parse(activatedAt))) {
+    throw new Error("Activation time must be an explicit parseable date-time.");
+  }
+
+  return {
+    schema: "paula.playtable-activation/v1",
+    id:
+      "activation-" +
+      hash32(hand.id + "|" + cardId + "|" + activatedAt).toString(16).padStart(8, "0"),
+    handId: hand.id,
+    cardId,
+    activatedAt,
+    reason: clean(reason, 500),
+    priorAuthorityState: card.authorityState ?? null,
+    authorityChange: "none",
+    admission: "none",
+    notice:
+      "This records that the card became relevant again now. It does not rewrite its earlier state or promote it.",
+  };
+}
+
+function buildPlaytableBlock(context                          )         {
+  if (!context) return "";
+
+  const cardLines = context.hand.cards.map((card, index) => {
+    const authority = card.authorityState
+      ? " [" + card.authorityState.toUpperCase() + "]"
+      : "";
+    return (
+      String(index + 1) +
+      ". " +
+      card.label +
+      authority +
+      " — " +
+      clean(card.text, 500)
+    );
+  });
+
+  const edgeLines = context.hand.adjacencies.map(
+    (edge) =>
+      "- " +
+      edge.from +
+      " -> " +
+      edge.to +
+      " [" +
+      edge.relationType.toUpperCase() +
+      "] " +
+      edge.basis,
+  );
+
+  const activationLines = context.activations.map((activation) => {
+    const card = context.hand.cards.find((candidate) => candidate.id === activation.cardId);
+    return (
+      "- " +
+      (card?.text ?? activation.cardId) +
+      " woke up at " +
+      activation.activatedAt +
+      "; authority change=none"
+    );
+  });
+
+  return [
+    "PLAYTABLE — TEMPORARY ARRANGEMENT",
+    "hand: " + context.hand.id,
+    "birthday: " + context.hand.birthday,
+    "seed: " + context.hand.seed,
+    "notice: " + context.hand.notice,
+    "",
+    "CARDS",
+    ...cardLines,
+    "",
+    "ADJACENCY RECEIPTS",
+    ...edgeLines,
+    ...(activationLines.length ? ["", "ACTIVATIONS", ...activationLines] : []),
+    "",
+    "PLAYTABLE LAW",
+    "- ARRANGEMENT != SEQUENCE",
+    "- ADJACENCY != ANCESTRY",
+    "- SELECTION != CAUSE",
+    "- RECURRENCE != CANON",
+    "- ACTIVATED NOW != SECRETLY IMPORTANT THEN",
+    "- AI may explore the hand. Paula still decides what to keep, mutate, hold, or discard.",
+  ].join("\n");
+}
+
+function parsePlaytableContext(raw        )                          {
+  try {
+    const value = JSON.parse(raw)                    ;
+    if (
+      value?.hand?.schema !== "paula.playtable-hand/v1" ||
+      !Array.isArray(value.hand.cards) ||
+      value.hand.cards.length < 2 ||
+      !Array.isArray(value.hand.adjacencies) ||
+      !Array.isArray(value.activations)
+    ) {
+      return null;
+    }
+    return value;
+  } catch {
+    return null;
+  }
+}
+
+ const W = (() => {
+ const VERSION='windowseed.book/v1', SEED='windowseed.seed/v1';
+ const MAX=3500000, str=(x,n)=>typeof x==='string'&&x.length<=n, non=(x,n)=>str(x,n)&&!!x.trim(), obj=x=>x&&typeof x==='object'&&!Array.isArray(x), exact=(x,ks)=>obj(x)&&Object.keys(x).sort().join('|')===ks.slice().sort().join('|'), integer=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
+ const uuid=()=>globalThis.crypto?.randomUUID?.()||'id-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+ const clone=x=>JSON.parse(JSON.stringify(x));
+ const fail=m=>{throw Error(m)};
+ const date=x=>str(x,40)&&Number.isFinite(Date.parse(x));
+ const colors=['cream','rose','sage','blue','plain'];
+ const seed=(title,rule,prompts)=>({schema:SEED,title,rule,prompts});
+ const seeds=[
+ seed('Word Garden','One person writes a phrase. Another writes the first thing that comes to mind. Keep branching, or stop whenever you like.',[
+ 'Write a word that feels like the weather inside you. Invite someone to answer with the first word that comes to mind.',
+ 'Choose an ordinary object. Give it two unusual names, then compare them.',
+ 'Begin a list called “Things that almost sound like each other.” Let a reply become a list of its own.',
+ 'Trade a word in another language, a sound, or a made-up word. Invent a meaning together.',
+ 'Leave a phrase unfinished and offer the other person the rest of the page.',
+ 'Pick two words from your conversation and invent a third that belongs to neither alone.']),
+ seed('The Common Table','Share an edible thing or a conversation about food; no shopping or cooking required.',[
+ 'Ask about a food that reminds someone of home. If invited, record a detail.',
+ 'Invent a name for a snack made from what is already available.',
+ 'Draw a tiny menu for a meal you could share someday.',
+ 'Trade two memories of the same kind of food. Let the differences stand.',
+ 'Leave a place on the page for someone else’s recipe.']),
+ seed('The Places We Return To','Encounter familiar places or old images anew, with permission.',[
+ 'Choose a view you can see now. Notice one thing you have overlooked.',
+ 'Look at an old photograph you are allowed to share. Ask what lies outside the frame.',
+ 'Each draw a place from memory without correcting the other.',
+ 'Make a tiny map to somewhere you would enjoy returning together.',
+ 'Give a familiar corner a new name.']),
+ seed('Things Made by Hand','Find available and permitted materials. Make, mend, or imagine something small.',[
+ 'Choose two ordinary materials. Imagine something small they could become together.',
+ 'Teach someone one move you know how to do.',
+ 'Draw a useful little object before trying to make it.',
+ 'Make something for another person only if they want it.',
+ 'Name an object you could repair, and one thing to learn first.']),
+ seed('The Unwritten Page','Invent a form of play, or leave the page entirely empty.',[
+ 'Write one rule for a game that lasts only five minutes.',
+ 'Give someone an empty rectangle to fill however they want.',
+ 'Invent a greeting for a day that has no special name.',
+ 'Write an invitation without specifying any outcome.',
+ 'Make a rule that gives everyone permission to change the rules.'])
+ ];
+ function validateSeed(s){
+ if(!exact(s,['schema','title','rule','prompts'])||s.schema!==SEED||!non(s.title,100)||!non(s.rule,800)||!Array.isArray(s.prompts)||s.prompts.length<2||s.prompts.length>12||!s.prompts.every(p=>non(p,600)))fail('This is not a clean WINDOWSEED seed (title, rule and 2–12 invitations only).');
+ return clone(s);
+ }
+ function createBook(title,count,game=seeds[0]){
+ if(!non(title,100)||!integer(count,1,12))fail('Name your book and choose 1–12 spreads.');
+ return {schema:VERSION,id:uuid(),title,created:new Date().toISOString(),count,seed:validateSeed(game),voices:[{id:uuid(),name:'Me'},{id:uuid(),name:'Guest'}],invitations:[],materials:[]};
+ }
+ function deal(book,spread,nonce=uuid(),at=new Date().toISOString()){
+ if(!integer(spread,0,book.count-1))fail('Unknown spread');
+ const cards=book.seed.prompts.map((p,i)=>({id:'prompt-'+i,label:book.seed.title,text:p,scope:'creative-invitation',origin:'workspace-idea'}));
+ const hand=dealPlaytable(cards,{seed:nonce,birthday:at,count:3});
+ return hand.cards.map(c=>({id:uuid(),spread,original:c.text,text:c.text,game:book.seed.title,rule:book.seed.rule,status:'offered',deal:hand.id,at}));
+ }
+ function addInvitation(book,spread,text){
+ if(!non(text,600))fail('Write an invitation first.');
+ return {id:uuid(),spread,original:text,text,game:'Your invitation',rule:'Open to change.',status:'offered',deal:'human',at:new Date().toISOString()};
+ }
+ function makeMaterial(book,spread,side,kind,voice,text,image='',invitation=null){
+ if(!integer(spread,0,book.count-1)||!['tomorrow','today'].includes(side)||!['note','photo','drawing'].includes(kind)||!book.voices.some(v=>v.id===voice)||!str(text,2000)||(!text.trim()&&kind==='note')||kind!=='note'&&!validImage(image)||kind==='note'&&image!=='')fail('Add a valid material.');
+ if(invitation!==null&&!(side==='today'&&book.invitations.some(i=>i.id===invitation&&i.status==='accepted')))fail('Choose an accepted invitation, or leave the encounter independent.');
+ const n=book.materials.filter(m=>m.spread===spread&&m.side===side).length;
+ return {id:uuid(),spread,side,kind,voice,text,image,invitation,replyTo:null,at:new Date().toISOString(),x:8+(n%3)*13,y:5+(n%5)*15,w:kind==='note'?65:49,rotation:0,color:kind==='note'?'cream':'plain'};
+ }
+ function validImage(s){return str(s,800000)&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(s)}
+ function validateBook(b){
+ if(!exact(b,['schema','id','title','created','count','seed','voices','invitations','materials'])||b.schema!==VERSION||!non(b.id,100)||!non(b.title,100)||!date(b.created)||!integer(b.count,1,12))fail('Invalid book header.');
+ validateSeed(b.seed);
+ if(!Array.isArray(b.voices)||!integer(b.voices.length,1,12)||!b.voices.every(v=>exact(v,['id','name'])&&non(v.id,100)&&non(v.name,60))||new Set(b.voices.map(v=>v.id)).size!==b.voices.length)fail('Invalid voices.');
+ if(!Array.isArray(b.invitations)||b.invitations.length>300||!b.invitations.every(i=>exact(i,['id','spread','original','text','game','rule','status','deal','at'])&&non(i.id,100)&&integer(i.spread,0,b.count-1)&&non(i.original,600)&&non(i.text,600)&&non(i.game,100)&&non(i.rule,800)&&['offered','accepted','declined'].includes(i.status)&&non(i.deal,150)&&date(i.at))||new Set(b.invitations.map(i=>i.id)).size!==b.invitations.length)fail('Invalid invitations.');
+ if(!Array.isArray(b.materials)||b.materials.length>500||!b.materials.every(m=>exact(m,['id','spread','side','kind','voice','text','image','invitation','replyTo','at','x','y','w','rotation','color'])&&non(m.id,100)&&integer(m.spread,0,b.count-1)&&['tomorrow','today'].includes(m.side)&&['note','photo','drawing'].includes(m.kind)&&b.voices.some(v=>v.id===m.voice)&&str(m.text,2000)&&(m.kind==='note'?m.image===''&&!!m.text.trim():validImage(m.image))&&(m.invitation===null||m.side==='today'&&b.invitations.some(i=>i.id===m.invitation))&&(m.replyTo===null||m.replyTo!==m.id&&b.materials.some(p=>p.id===m.replyTo&&p.spread===m.spread&&p.side===m.side))&&date(m.at)&&integer(m.x,0,95)&&integer(m.y,0,95)&&integer(m.w,20,100)&&integer(m.rotation,-180,180)&&colors.includes(m.color))||new Set(b.materials.map(m=>m.id)).size!==b.materials.length)fail('Invalid page material.');
+ if(JSON.stringify(b).length>MAX)fail('This volume is too large for the local shelf. Export it before starting a new one.');
+ return clone(b);
+ }
+ return {VERSION,SEED,MAX,colors,seeds,uuid,clone,validateSeed,createBook,deal,addInvitation,makeMaterial,validateBook};
+})();
+
+ (() => {
+ const $=id=>document.getElementById(id), el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+ const KEY='windowseed-001.active-book.v1', VIEW='windowseed-001.spread.v1';
+ let book=null,spread=0,pendingSeed=null,editing=null,activeSide='today',photoData='',drawingDirty=false,drawOld='',drawingReady=false,photoTicket=0;
+ function status(text,error=false){$('status').textContent=text;$('status').classList.toggle('error',error)}
+ function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(book));localStorage.setItem(VIEW,String(spread));status('Saved on this device · portable backup recommended.');return true}
+  catch(e){status('Browser could not save this volume. Your open book is still here. Download a portable book now.',true);return false}
+ }
+ function commit(b){book=W.validateBook(b);save();render()}
+ function change(fn){try{const b=W.clone(book);fn(b);commit(b);return true}catch(e){status(e.message,true);return false}}
+ function opt(s,v,t){const o=el('option',t);o.value=v;s.append(o)}
+ function fillSelect(s,items){s.replaceChildren();for(const [v,t] of items)opt(s,v,t)}
+ function button(t,fn,cls){const b=el('button',t,cls);b.type='button';b.addEventListener('click',fn);return b}
+ function download(data,name){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+ function filename(title){return title.replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'windowseed'}
+ function exportBook(){if(book)download(W.validateBook(book),filename(book.title)+'.windowseed-book.json')}
+ function confirmReplace(){return !book||confirm('Replace the currently open local book? Save a portable book first if you want to keep it.')}
+ function openNew(seed=null){if(!confirmReplace())return;pendingSeed=seed;if(seed){fillSelect($('startSeed'),[['received',seed.title],...W.seeds.map((s,i)=>[String(i),s.title])]);$('startSeed').value='received'}else fillSelect($('startSeed'),W.seeds.map((s,i)=>[String(i),s.title]));$('title').value='';$('backBook').hidden=!book;$('workspace').hidden=true;$('landing').hidden=false;$('title').focus();status('Name a new volume. The previous book remains saved until you create this one.')}
+ function makeBook(title,count,seed){spread=0;commit(W.createBook(title,count,seed));pendingSeed=null}
+ function openDialog(id){$(id).showModal()}
+ function closeDialog(id){$(id).close()}
+ function render(){
+  if(!book)return;
+  spread=Math.max(0,Math.min(book.count-1,spread));
+  $('landing').hidden=true;$('workspace').hidden=false;$('exportBook').disabled=$('printBook').disabled=false;
+  $('bookTitle').textContent=book.title;$('seedTitle').textContent=book.seed.title;$('seedRule').textContent=book.seed.rule;$('pageNumber').textContent=(spread+1)+' / '+book.count;$('prev').disabled=spread===0;$('next').disabled=spread===book.count-1;$('voices').textContent=book.voices.map(v=>v.name).join(' · ');
+  $('invitations').replaceChildren();
+  for(const i of book.invitations.filter(i=>i.spread===spread)){
+   const d=el('div',undefined,'inv');d.dataset.status=i.status;d.dataset.invitation=i.id;
+   d.append(el('div',i.status==='offered'?'OFFERED':i.status==='accepted'?'ACCEPTED · INVITATION':'DECLINED · NO PENALTY','eyebrow'),el('p',i.text));
+   const tools=el('div',undefined,'tools');
+   if(i.status!=='accepted')tools.append(button('Accept',()=>change(b=>b.invitations.find(x=>x.id===i.id).status='accepted')));
+   tools.append(button('Alter',()=>{const t=prompt('Change this invitation. The original remains in your book.',i.text);if(t&&t.trim()&&t.length<=600)change(b=>{const a=b.invitations.find(x=>x.id===i.id);a.text=t;a.status='offered'})}),button('Pin to tomorrow',()=>{openMaterial('tomorrow',null,i.text)}));
+   if(i.status!=='declined')tools.append(button('Decline',()=>change(b=>b.invitations.find(x=>x.id===i.id).status='declined')));
+   if(i.status==='accepted')tools.append(button('Preserve something',()=>openMaterial('today',null,'',i.id)));
+   d.append(tools);$('invitations').append(d);
+  }
+  for(const side of ['tomorrow','today']){
+   const paper=$(side);paper.replaceChildren();const materials=book.materials.filter(m=>m.spread===spread&&m.side===side);paper.classList.toggle('empty',!materials.length);
+   for(const m of materials){
+    const d=el('article',undefined,'material '+m.color);d.tabIndex=0;d.dataset.material=m.id;d.style.left=m.x+'%';d.style.top=m.y+'%';d.style.width=m.w+'%';d.style.transform='rotate('+m.rotation+'deg)';
+    const who=el('div',undefined,'who');who.append(el('span',book.voices.find(v=>v.id===m.voice).name));const pencil=button('✎',()=>openMaterial(side,m),'edit');pencil.setAttribute('aria-label','Edit scrap');who.append(pencil);d.append(who);
+    if(m.kind!=='note'){const img=el('img');img.src=m.image;img.alt=m.text||m.kind;d.append(img)}
+    if(m.text)d.append(el('div',m.text,'body'));
+    if(m.invitation)d.append(el('div','↳ A response to an invitation','link'));
+    if(m.replyTo){const p=book.materials.find(x=>x.id===m.replyTo);if(p)d.append(el('div','↳ Reply to '+book.voices.find(v=>v.id===p.voice).name+': '+p.text.slice(0,42),'link'))}
+    d.addEventListener('keydown',e=>{if(e.target!==d)return;if(e.key==='Enter'){e.preventDefault();openMaterial(side,m)}else if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();change(b=>{let a=b.materials.find(x=>x.id===m.id);a.x=Math.max(0,Math.min(95,a.x+(e.key==='ArrowRight'?2:e.key==='ArrowLeft'?-2:0)));a.y=Math.max(0,Math.min(95,a.y+(e.key==='ArrowDown'?2:e.key==='ArrowUp'?-2:0)))});document.querySelector('[data-material="'+CSS.escape(m.id)+'"]')?.focus()}});
+    d.addEventListener('pointerdown',e=>{
+     if(e.target.closest('button')||e.button!==0)return;
+     const bounds=paper.getBoundingClientRect(),start={x:e.clientX,y:e.clientY,mx:m.x,my:m.y};let moved=false,x=m.x,y=m.y;
+     d.setPointerCapture(e.pointerId);
+     const move=e=>{let dx=e.clientX-start.x,dy=e.clientY-start.y;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;if(!moved)return;x=Math.round(Math.max(0,Math.min(95,start.mx+100*dx/bounds.width)));y=Math.round(Math.max(0,Math.min(95,start.my+100*dy/bounds.height)));d.style.left=x+'%';d.style.top=y+'%'};
+     const done=e=>{d.removeEventListener('pointermove',move);d.removeEventListener('pointerup',done);d.removeEventListener('pointercancel',cancel);if(moved)change(b=>{const a=b.materials.find(x=>x.id===m.id);a.x=x;a.y=y})};
+     const cancel=()=>{d.removeEventListener('pointermove',move);d.removeEventListener('pointerup',done);d.removeEventListener('pointercancel',cancel);d.style.left=m.x+'%';d.style.top=m.y+'%'};
+     d.addEventListener('pointermove',move);d.addEventListener('pointerup',done);d.addEventListener('pointercancel',cancel);
+    });paper.append(d)
+   }
+  }
+  $('countMaterials').textContent=book.materials.filter(m=>m.spread===spread).length+' materials · blank space belongs here too';
+ }
+ fillSelect($('startSeed'),W.seeds.map((s,i)=>[String(i),s.title]));
+ try{const raw=localStorage.getItem(KEY);if(raw){book=W.validateBook(JSON.parse(raw));spread=Number(localStorage.getItem(VIEW))||0;render();status('Your book is back. Everything saved locally is here.')}}catch(e){status('Could not reopen the local book. Open a portable backup if you have one.',true)}
+ $('createForm').addEventListener('submit',e=>{e.preventDefault();try{makeBook($('title').value.trim(),Number($('count').value),$('startSeed').value==='received'?pendingSeed:W.seeds[Number($('startSeed').value)])}catch(e){status(e.message,true)}});
+ $('jumpSeed').onclick=()=>$('seedShelf').scrollIntoView({behavior:'smooth'});$('backBook').onclick=()=>{render();status('Returned to the open book.')};$('newBook').onclick=()=>openNew();$('openBook').onclick=()=>$('bookFile').click();$('exportBook').onclick=exportBook;$('printBook').onclick=()=>window.print();
+ $('bookFile').onchange=async()=>{try{const f=$('bookFile').files[0];if(!f)return;if(f.size>9e6)throw Error('Book file is too large.');const b=W.validateBook(JSON.parse(await f.text()));if(confirmReplace()){spread=0;commit(b)}}catch(e){status(e.message,true)}finally{$('bookFile').value=''}};
+ $('prev').onclick=()=>{spread--;save();render()};$('next').onclick=()=>{spread++;save();render()};
+ $('deal').onclick=()=>change(b=>b.invitations.push(...W.deal(b,spread)));
+ $('customInvite').onclick=()=>{const t=prompt('Write an invitation. Anyone may change or decline it.');if(t&&t.trim())change(b=>b.invitations.push(W.addInvitation(b,spread,t.trim())))};
+ $('addVoice').onclick=()=>{const name=prompt('Name or nickname of the contributor. Use only what they want recorded.');if(name&&name.trim()&&name.length<=60)change(b=>b.voices.push({id:W.uuid(),name:name.trim()}))};
+ $('invent').onclick=()=>{$('customTitle').value='';$('customRule').value='';$('customPrompts').value='';$('seedError').textContent='';openDialog('seedDialog')};
+ $('seedForm').onsubmit=e=>{e.preventDefault();try{const s=W.validateSeed({schema:W.SEED,title:$('customTitle').value.trim(),rule:$('customRule').value.trim(),prompts:$('customPrompts').value.split(/\n/).map(x=>x.trim()).filter(Boolean)});if(change(b=>b.seed=s))closeDialog('seedDialog')}catch(e){$('seedError').textContent=e.message}};
+ $('chooseSeed').onclick=()=>{$('choices').replaceChildren(...W.seeds.map(s=>{const d=el('div',undefined,'inv');d.append(el('h3',s.title),el('p',s.rule),button('Use seed',()=>{if(change(b=>b.seed=W.clone(s)))closeDialog('choiceDialog')}));return d}));openDialog('choiceDialog')};
+ $('exportSeed').onclick=()=>{$('sharePreview').textContent=JSON.stringify(W.validateSeed(book.seed),null,2);openDialog('shareDialog')};$('downloadSeed').onclick=()=>{download(W.validateSeed(book.seed),filename(book.seed.title)+'.windowseed-seed.json');closeDialog('shareDialog')};
+ $('importSeed').onclick=$('landingImport').onclick=()=>$('seedFile').click();
+ $('seedFile').onchange=async()=>{try{const f=$('seedFile').files[0];if(!f)return;if(f.size>30000)throw Error('Seed file is too large.');pendingSeed=W.validateSeed(JSON.parse(await f.text()));$('receivedTitle').textContent=pendingSeed.title;$('receivedRule').textContent=pendingSeed.rule;$('receivedPrompts').replaceChildren(...pendingSeed.prompts.map(t=>el('li',t)));$('receiveCurrent').hidden=!book;openDialog('receiveDialog')}catch(e){status(e.message,true)}finally{$('seedFile').value=''}};
+ $('receiveNew').onclick=()=>{const s=pendingSeed;closeDialog('receiveDialog');openNew(s)};$('receiveCurrent').onclick=()=>{if(book&&change(b=>b.seed=W.clone(pendingSeed)))closeDialog('receiveDialog')};
+ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeDialog(b.dataset.close));document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>openMaterial(b.dataset.add));
+ function clearCanvas(){const c=$('drawing'),ctx=c.getContext('2d');ctx.fillStyle='#fffaf0';ctx.fillRect(0,0,c.width,c.height);drawingDirty=false;drawOld='';drawingReady=true}
+ function loadCanvas(data){clearCanvas();if(data){drawingReady=false;const im=new Image();im.onload=()=>{if(drawOld===data){$('drawing').getContext('2d').drawImage(im,0,0,640,360);drawingReady=true}};drawOld=data;im.src=data}}
+ const canvas=$('drawing'),ctx=canvas.getContext('2d');let drawing=false;
+ function point(e){const r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height]}
+ canvas.onpointerdown=e=>{if(!drawingReady)return;drawing=true;canvas.setPointerCapture(e.pointerId);ctx.strokeStyle='#385340';ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(...point(e));ctx.lineTo(...point(e));ctx.stroke();drawingDirty=true};
+ canvas.onpointermove=e=>{if(drawing){ctx.lineTo(...point(e));ctx.stroke()}};canvas.onpointerup=canvas.onpointercancel=()=>drawing=false;$('clearDrawing').onclick=clearCanvas;
+ function kindChange(){const k=$('kind').value;$('photoBox').hidden=k!=='photo';$('drawBox').hidden=k!=='drawing'}
+ $('kind').onchange=kindChange;
+ function openMaterial(side,m=null,text='',invitation=null){
+  editing=m?.id??null;activeSide=side;photoTicket++;photoData=m?.kind==='photo'?m.image:'';$('materialError').textContent='';$('photo').value='';$('imageInfo').textContent=photoData?'Stored display copy retained.':'';drawingDirty=false;loadCanvas(m?.kind==='drawing'?m.image:'');
+  $('materialSide').textContent=side==='today'?'Today · encountered':'Tomorrow · prospective';$('materialHeading').textContent=m?'Edit your scrap':side==='today'?'Preserve a moment':'Place a material';$('kind').value=m?.kind??'note';$('kind').disabled=!!m;kindChange();$('materialText').value=m?.text??text;
+  fillSelect($('voice'),book.voices.map(v=>[v.id,v.name]));$('voice').value=m?.voice??book.voices[0].id;
+  $('encounterBox').hidden=side!=='today';fillSelect($('invLink'),[['','Independent encounter'],...book.invitations.filter(i=>i.status==='accepted'||i.id===m?.invitation).map(i=>[i.id,i.text.slice(0,90)])]);$('invLink').value=m?.invitation??invitation??'';
+  fillSelect($('replyLink'),[['','No reply link'],...book.materials.filter(x=>x.spread===spread&&x.side===side&&x.id!==editing).map(x=>[x.id,book.voices.find(v=>v.id===x.voice).name+': '+(x.text||x.kind).slice(0,70)])]);$('replyLink').value=m?.replyTo??'';
+  const n=book.materials.filter(x=>x.spread===spread&&x.side===side).length;
+  $('width').value=m?.w??65;$('rotation').value=m?.rotation??0;$('posX').value=m?.x??8+(n%3)*13;$('posY').value=m?.y??5+(n%5)*15;$('color').value=m?.color??(side==='today'?'sage':'cream');$('removeMaterial').hidden=!m;openDialog('materialDialog')
+ }
+ $('photo').onchange=async()=>{const ticket=++photoTicket;const f=$('photo').files[0];if(!f)return;photoData='';$('imageInfo').textContent='Preparing private display copy…';try{if(f.size>25e6)throw Error('Choose an image smaller than 25 MB.');if(!['image/jpeg','image/png','image/webp','image/gif'].includes(f.type))throw Error('Choose a JPEG, PNG, WebP or GIF photo.');const bm=await createImageBitmap(f);const factor=Math.min(1,950/Math.max(bm.width,bm.height));const c=document.createElement('canvas');c.width=Math.max(1,Math.round(bm.width*factor));c.height=Math.max(1,Math.round(bm.height*factor));const x=c.getContext('2d');x.fillStyle='#fffaf0';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0,c.width,c.height);bm.close();if(ticket!==photoTicket)return;photoData=c.toDataURL('image/jpeg',.75);if(photoData.length>800000)throw Error('Display copy too large. Choose another photo.');$('imageInfo').textContent='Ready · resized, metadata removed; original unchanged.'}catch(e){if(ticket!==photoTicket)return;photoData='';$('imageInfo').textContent=e.message}};
+ $('materialForm').onsubmit=e=>{e.preventDefault();
+  try{const kind=$('kind').value,text=$('materialText').value,voice=$('voice').value,old=book.materials.find(m=>m.id===editing);
+   const picture=kind==='photo'?photoData:kind==='drawing'?(drawingDirty?canvas.toDataURL('image/png'):drawOld):'';
+   const link=activeSide==='today'?$('invLink').value||null:null;
+   if(!picture&&kind!=='note')throw Error('Choose a photo or draw something first.');
+   if(kind==='note'&&!text.trim())throw Error('Write something first, or leave the page blank.');
+   change(b=>{
+    let m=old?b.materials.find(x=>x.id===editing):W.makeMaterial(b,spread,activeSide,kind,voice,text,picture,link);
+    Object.assign(m,{voice,text,image:picture,invitation:link,replyTo:$('replyLink').value||null,w:Number($('width').value),rotation:Number($('rotation').value),x:Number($('posX').value),y:Number($('posY').value),color:$('color').value});
+    if(!old)b.materials.push(m)
+   })&&closeDialog('materialDialog')
+  }catch(e){$('materialError').textContent=e.message}
+ };
+ $('removeMaterial').onclick=()=>{if(editing&&confirm('Remove this scrap from the book? This does not modify any original photo.')){if(change(b=>{b.materials=b.materials.filter(m=>m.id!==editing);b.materials.forEach(m=>{if(m.replyTo===editing)m.replyTo=null})}))closeDialog('materialDialog')}};
+ $('landingDemo').onclick=()=>{if(book&&!confirmReplace())return;const b=W.createBook('A little fictional afternoon',4,W.seeds[0]);b.voices[0].name='Mira';b.voices[1].name='Sol';b.invitations=W.deal(b,0,'fictional-window-001','2026-12-27T12:00:00Z');b.invitations[0].status='accepted';
+  const a=W.makeMaterial(b,0,'tomorrow','note',b.voices[0].id,'A word for the weather inside?');a.x=7;a.y=8;a.rotation=-4;a.color='cream';b.materials.push(a);
+  const c=W.makeMaterial(b,0,'tomorrow','note',b.voices[1].id,'What if we make a small dictionary of things nobody has named?');c.x=28;c.y=48;c.w=65;c.rotation=3;c.color='rose';b.materials.push(c);
+  const d=W.makeMaterial(b,0,'today','note',b.voices[0].id,'mosslight\n\nThe green color a window gets after rain.','',b.invitations[0].id);d.x=9;d.y=12;d.rotation=-3;d.color='sage';b.materials.push(d);
+  const f=W.makeMaterial(b,0,'today','note',b.voices[1].id,'puddlemoon\n\nA little piece of sky you can step around.');f.x=26;f.y=51;f.rotation=4;f.color='blue';f.replyTo=d.id;b.materials.push(f);spread=0;commit(b);status('Fictional sample only · not a record of real life. Saved on this device.')};
+})();
+
+</script></body></html>

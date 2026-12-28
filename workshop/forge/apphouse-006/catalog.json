@@ -1,0 +1,394 @@
+{
+  "schema": "static.apphouse.catalog/v1",
+  "authority": "none",
+  "apps": [
+    {
+      "id": "toaster",
+      "name": "Haunted Toaster",
+      "mark": "HT",
+      "color": "#dc8f64",
+      "description": "Make music videos and longer visual renders.",
+      "family": "Create",
+      "platform": {
+        "windows": "local-launcher",
+        "static-os": "source-only",
+        "android": "desktop-only"
+      },
+      "note": "Choose your existing Toaster EXE or START_HAUNTED_TOASTER.bat. Keep render receipts or exported videos.",
+      "source": {
+        "repo": "the-static-collective/the-haunted-toaster",
+        "commit": "3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+        "path": "src/full-measure/package.json",
+        "url": "https://github.com/the-static-collective/the-haunted-toaster/tree/3652c2a96b6b287cda316d1c92daadf7c7417eaf/src/full-measure/package.json"
+      }
+    },
+    {
+      "id": "humkin-tower",
+      "name": "HUMKIN Tower",
+      "mark": "HT",
+      "color": "#8ecac0",
+      "description": "Operate your existing live radio tower.",
+      "family": "Listen",
+      "platform": {
+        "windows": "tower",
+        "static-os": "source-only",
+        "android": "web-companion"
+      },
+      "note": "Detect and open an already-running Tower. No start, stop, stream change, or credential export.",
+      "source": {
+        "repo": "the-static-collective/HUMKIN",
+        "commit": "d8751a6078d7fbbefe47f72640124b6438f4f382",
+        "path": "tools/radio-broadcast/windows/open-tower.ps1",
+        "url": "https://github.com/the-static-collective/HUMKIN/tree/d8751a6078d7fbbefe47f72640124b6438f4f382/tools/radio-broadcast/windows/open-tower.ps1"
+      },
+      "web": "https://humkin.abundent.org/tower/"
+    },
+    {
+      "id": "humkin-radio",
+      "name": "HUMKIN Radio",
+      "mark": "HR",
+      "color": "#e4b969",
+      "description": "Tune in through the existing radio site.",
+      "family": "Listen",
+      "platform": {
+        "windows": "web",
+        "static-os": "web",
+        "android": "web"
+      },
+      "note": "Opens the public radio in your browser when you choose. Internet needed.",
+      "source": {
+        "repo": "the-static-collective/HUMKIN",
+        "commit": "4b632cc3cd7f612a844a3a662d55cc9b5f81d130",
+        "path": "index.html",
+        "url": "https://github.com/the-static-collective/HUMKIN/tree/4b632cc3cd7f612a844a3a662d55cc9b5f81d130/index.html"
+      },
+      "web": "https://humkin.abundent.org/"
+    },
+    {
+      "id": "goatnote",
+      "name": "GOATnotes",
+      "mark": "G",
+      "color": "#a6c891",
+      "description": "Write, keep versions, grow margins.",
+      "family": "Remember",
+      "platform": {
+        "windows": "portable",
+        "static-os": "portable",
+        "android": "web-companion"
+      },
+      "note": "Use GOATnote’s Export backup. Existing notebooks at other origins need explicit export/import.",
+      "source": {
+        "repo": "the-static-collective/GOATnote",
+        "commit": "3d1a0ba760463b67657b8a9250b9fd188c86ba5e",
+        "path": "index.html",
+        "url": "https://github.com/the-static-collective/GOATnote/tree/3d1a0ba760463b67657b8a9250b9fd188c86ba5e/index.html"
+      }
+    },
+    {
+      "id": "windowseed",
+      "name": "Windowseed",
+      "mark": "W",
+      "color": "#a3b7e5",
+      "description": "Make living scrapbooks and invent games.",
+      "family": "Create",
+      "platform": {
+        "windows": "portable",
+        "static-os": "toolshed",
+        "android": "web-companion"
+      },
+      "note": "Export your book and game before changing devices. Compatible 002/003 versions preserve the stable app origin.",
+      "source": {
+        "repo": "the-static-collective/static-os",
+        "commit": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+        "path": "workshop/windowseed",
+        "url": "https://github.com/the-static-collective/static-os/tree/18f93acee85682335c8c86342f7e6b137cc2a6b0/workshop/windowseed"
+      }
+    },
+    {
+      "id": "first-light",
+      "name": "First Light",
+      "mark": "FL",
+      "color": "#edca8c",
+      "description": "Review photos and make a private collection.",
+      "family": "Create",
+      "platform": {
+        "windows": "source-only",
+        "static-os": "room",
+        "android": "desktop-only"
+      },
+      "note": "Native First Light handoff is private. A card alone is not a full work backup.",
+      "source": {
+        "repo": "the-static-collective/static-os",
+        "commit": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+        "path": "workshop/forge/furnish-004",
+        "url": "https://github.com/the-static-collective/static-os/tree/18f93acee85682335c8c86342f7e6b137cc2a6b0/workshop/forge/furnish-004"
+      }
+    },
+    {
+      "id": "folder-check",
+      "name": "GHoT Folder Check",
+      "mark": "GH",
+      "color": "#9bc6ae",
+      "description": "Inventory and compare exact duplicate files.",
+      "family": "Organize",
+      "platform": {
+        "windows": "source-only",
+        "static-os": "room",
+        "android": "desktop-only"
+      },
+      "note": "Use its native saved report. The tool never deletes your originals.",
+      "source": {
+        "repo": "the-static-collective/static-os",
+        "commit": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+        "path": "workshop/forge/furnish-004",
+        "url": "https://github.com/the-static-collective/static-os/tree/18f93acee85682335c8c86342f7e6b137cc2a6b0/workshop/forge/furnish-004"
+      }
+    },
+    {
+      "id": "research",
+      "name": "Research Library",
+      "mark": "RL",
+      "color": "#bfa8de",
+      "description": "Search your local archive.",
+      "family": "Remember",
+      "platform": {
+        "windows": "source-only",
+        "static-os": "room",
+        "android": "desktop-only"
+      },
+      "note": "The index is separate from the memory cards. Use its native export where supported.",
+      "source": {
+        "repo": "the-static-collective/static-os",
+        "commit": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+        "path": "workshop/forge/furnish-004",
+        "url": "https://github.com/the-static-collective/static-os/tree/18f93acee85682335c8c86342f7e6b137cc2a6b0/workshop/forge/furnish-004"
+      }
+    },
+    {
+      "id": "workshop",
+      "name": "Static Workshop",
+      "mark": "SW",
+      "color": "#e7b680",
+      "description": "Make tools, compare files, learn and return.",
+      "family": "Build",
+      "platform": {
+        "windows": "local-launcher",
+        "static-os": "home",
+        "android": "desktop-only"
+      },
+      "note": "Open your existing Workshop launcher, or the native HOME Workshop.",
+      "source": {
+        "repo": "the-static-collective/static-os",
+        "commit": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+        "path": "workshop/offline",
+        "url": "https://github.com/the-static-collective/static-os/tree/18f93acee85682335c8c86342f7e6b137cc2a6b0/workshop/offline"
+      }
+    },
+    {
+      "id": "foundry",
+      "name": "Slow Foundry",
+      "mark": "SF",
+      "color": "#d6a1ca",
+      "description": "Assemble checked tools and portable work.",
+      "family": "Build",
+      "platform": {
+        "windows": "source-only",
+        "static-os": "source-only",
+        "android": "desktop-only"
+      },
+      "note": "Foundry 005 CLI proof exists. Its regular HOME door and universal source installer are not yet built.",
+      "source": {
+        "repo": "the-static-collective/static-os",
+        "commit": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+        "path": "workshop/forge/foundry-005",
+        "url": "https://github.com/the-static-collective/static-os/tree/18f93acee85682335c8c86342f7e6b137cc2a6b0/workshop/forge/foundry-005"
+      }
+    },
+    {
+      "id": "phonograph",
+      "name": "Tab Phonograph",
+      "mark": "TP",
+      "color": "#99c4ee",
+      "description": "Write riffs, answers and drum patterns.",
+      "family": "Create",
+      "platform": {
+        "windows": "local-launcher",
+        "static-os": "source-only",
+        "android": "web-companion"
+      },
+      "note": "Use your existing local build or deliberately open Pass the Riff. This pin is a repository identity, not an admitted Tab release.",
+      "source": {
+        "repo": "the-static-collective/the-haunted-phonography",
+        "commit": "f5709e096756055e1a28c95ac5f9e79873319631",
+        "path": "src",
+        "url": "https://github.com/the-static-collective/the-haunted-phonography/tree/f5709e096756055e1a28c95ac5f9e79873319631/src"
+      },
+      "web": "https://pass-the-riff.thestaticcol-8115.chatgpt.site/"
+    },
+    {
+      "id": "pocket-notes",
+      "name": "Pocket Notes",
+      "mark": "PN",
+      "color": "#bde5b1",
+      "description": "Keep a small offline notebook.",
+      "family": "Remember",
+      "platform": {
+        "windows": "mobile-only",
+        "static-os": "mobile-only",
+        "android": "apk-candidate"
+      },
+      "note": "Install the previously delivered Pocket Notes APK yourself; the Apphouse does not enumerate, install or update other Android apps.",
+      "package": "org.staticcollective.pocketnotes"
+    },
+    {
+      "id": "atlas-pocket",
+      "name": "Static Atlas Pocket",
+      "mark": "AP",
+      "color": "#87c4dd",
+      "description": "Explore the instrument library offline.",
+      "family": "Remember",
+      "platform": {
+        "windows": "mobile-only",
+        "static-os": "mobile-only",
+        "android": "apk-candidate"
+      },
+      "note": "Install your earlier Static Atlas Pocket APK; keep private archive content out of catalog handoffs.",
+      "package": "org.staticcollective.atlaspocket"
+    }
+  ],
+  "managed": {
+    "windowseed": {
+      "002": {
+        "port": 18767,
+        "files": {
+          "index.html": "528c33ebeb935aad9b9181e708d4d7e1d641faab5e9d7c04a09c466fb923a995"
+        },
+        "native_receipt": {
+          "app": "windowseed",
+          "inputs": [
+            {
+              "path": "app.js",
+              "sha256": "9131ad795dfb77d5fd0c743092da32e48dcc3933cff5cbc95a122ebf1b31afd8",
+              "source": "prior-002/app.js"
+            },
+            {
+              "path": "build.mjs",
+              "sha256": "6039cda2ba611a5cafaf68597c171c96afcb6aa40f242a9b42a59fd706272488",
+              "source": "prior-002/build.mjs"
+            },
+            {
+              "path": "core.js",
+              "sha256": "80c291d6db303979817a17f213d9dda3e5420b6ce6d63d3af12fa25c31e98ef2",
+              "source": "core.js"
+            },
+            {
+              "path": "donors-002/metaCARP-core.js",
+              "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac",
+              "source": "donors-002/metaCARP-core.js"
+            },
+            {
+              "path": "garden-ui.js",
+              "sha256": "0586737472cb018116d06716c2025916e7ce278a64422d81c928c6d73af3b3b3",
+              "source": "prior-002/garden-ui.js"
+            },
+            {
+              "path": "grammar.js",
+              "sha256": "4847c8588f7003f8376f35f58aff2c5320793f8350114eb95c62e6dfe0c113d4",
+              "source": "grammar.js"
+            },
+            {
+              "path": "shell.html",
+              "sha256": "700288553310c6c1a8683d2c6ec77b3660affafd290bd9c1f083e91e8831e6bf",
+              "source": "prior-002/shell.html"
+            },
+            {
+              "path": "sources/idea-grove-playtable.ts",
+              "sha256": "334cb748ac786a91e52b243030e00edd8db44c0a0b371b6b0541981ce97c787b",
+              "source": "sources/idea-grove-playtable.ts"
+            }
+          ],
+          "output_sha256": "528c33ebeb935aad9b9181e708d4d7e1d641faab5e9d7c04a09c466fb923a995",
+          "release": "002",
+          "runtime": "node v24.24.0",
+          "schema": "static.toolshed.build/v1",
+          "source_commit": "80f326accc4e1c770db7ff7de5959f035a2d6780"
+        },
+        "folder": "windowseed/002"
+      },
+      "003": {
+        "port": 18767,
+        "files": {
+          "index.html": "a352184099a0d7195e4a7ab8bcfae7f7a288daf0e9d700aa73d46897b176053e"
+        },
+        "native_receipt": {
+          "app": "windowseed",
+          "inputs": [
+            {
+              "path": "app.js",
+              "sha256": "7fb17ee50a8205588f2ec24ddcbfb78ae384cf4260c509c40021449ba826e81c",
+              "source": "app.js"
+            },
+            {
+              "path": "build.mjs",
+              "sha256": "d6a050f8cadf9fa6b49669f4dade6be9741ce501fec5285a8a3a3e7383627e4a",
+              "source": "build.mjs"
+            },
+            {
+              "path": "core.js",
+              "sha256": "80c291d6db303979817a17f213d9dda3e5420b6ce6d63d3af12fa25c31e98ef2",
+              "source": "core.js"
+            },
+            {
+              "path": "donors-002/metaCARP-core.js",
+              "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac",
+              "source": "donors-002/metaCARP-core.js"
+            },
+            {
+              "path": "garden-ui.js",
+              "sha256": "392a9f1331f5e8c9927671f7d372f3a8bbee8a8ebf3d5235950a69d60d1cb93d",
+              "source": "garden-ui.js"
+            },
+            {
+              "path": "grammar.js",
+              "sha256": "4847c8588f7003f8376f35f58aff2c5320793f8350114eb95c62e6dfe0c113d4",
+              "source": "grammar.js"
+            },
+            {
+              "path": "porch.js",
+              "sha256": "4e9e360d68ef5788d2b565dc068bb46010996775966382c3c1ddce4d2801f358",
+              "source": "porch.js"
+            },
+            {
+              "path": "shell.html",
+              "sha256": "636aef6f5d1fa7295ce52b42f63bcb4c7ce5b1c8b2a4a96bed11f7d21873c141",
+              "source": "shell.html"
+            },
+            {
+              "path": "sources/idea-grove-playtable.ts",
+              "sha256": "334cb748ac786a91e52b243030e00edd8db44c0a0b371b6b0541981ce97c787b",
+              "source": "sources/idea-grove-playtable.ts"
+            }
+          ],
+          "output_sha256": "a352184099a0d7195e4a7ab8bcfae7f7a288daf0e9d700aa73d46897b176053e",
+          "release": "003",
+          "runtime": "node v24.24.0",
+          "schema": "static.toolshed.build/v1",
+          "source_commit": "80f326accc4e1c770db7ff7de5959f035a2d6780"
+        },
+        "folder": "windowseed/003"
+      }
+    },
+    "goatnote": {
+      "main-3d1a0ba": {
+        "port": 18773,
+        "files": {
+          "manifest.webmanifest": "b4a653dfc54184bac6b226ad18846cb25759d43d133b91c779c9f9abbe1af756",
+          "index.html": "6f3dbdaec5072d83800bc1570fb1c7c78deb837c6433aed3790805d6e2066373",
+          "icon.svg": "2aaf05d60c7eeb9732be83477ddfc25116da9bec7ffffa913ee1c0a1ed220425",
+          "sw.js": "076f67c1a887b0460eeb66e557195a52152538183be8322c0d550895e23732ef"
+        },
+        "folder": "goatnote"
+      }
+    }
+  }
+}

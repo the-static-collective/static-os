@@ -1,0 +1,17 @@
+5 exact Git blobs verified
+(node:39) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+▶ Paula Playtable
+  ✔ the same seed and birthday produce the same hand (2.118298ms)
+  ✔ structural relations stay descriptive and unadmitted (0.383481ms)
+  ✔ activation records new relevance without changing earlier authority (1.367421ms)
+  ✔ prompt block states the non-retcon laws (0.445425ms)
+✔ Paula Playtable (5.743389ms)
+ℹ tests 4
+ℹ suites 1
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 234.525743

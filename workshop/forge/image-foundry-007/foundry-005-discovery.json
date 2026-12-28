@@ -1,0 +1,52 @@
+{
+  "declarations": {
+    "schema": "capillary.declarations/1",
+    "capabilities": [
+      {
+        "id": "foundry.photo-source",
+        "repo": "the-static-collective/static-os",
+        "branch": "feature/workshop-source-home-041",
+        "commit": "342dec1ebd1265418b41c89526dc6bf939bfcc81"
+      },
+      {
+        "id": "foundry.photo-book",
+        "repo": "the-static-collective/lemonPRESS",
+        "branch": "experiment/bookmakers-seed-001",
+        "commit": "1acf5211017f5095db18711a1b3c3e9b2c8b2571"
+      },
+      {
+        "id": "foundry.local-worker",
+        "repo": "the-static-collective/GHoT",
+        "branch": "carried-intent-dispatch-001",
+        "commit": "6d544c8fd11f69de9f43378896fc4c347a94cc36"
+      }
+    ]
+  },
+  "radar": {
+    "source": "public_github_rolling_snapshot",
+    "all_repositories_observed": false,
+    "branches": [
+      {
+        "github_repo": "the-static-collective/static-os",
+        "name": "feature/workshop-source-home-041",
+        "commit": "342dec1ebd1265418b41c89526dc6bf939bfcc81",
+        "scan_complete": true,
+        "repo_scanned_at": "2026-12-28"
+      },
+      {
+        "github_repo": "the-static-collective/lemonPRESS",
+        "name": "experiment/bookmakers-seed-001",
+        "commit": "1acf5211017f5095db18711a1b3c3e9b2c8b2571",
+        "scan_complete": true,
+        "repo_scanned_at": "2026-12-28"
+      },
+      {
+        "github_repo": "the-static-collective/GHoT",
+        "name": "carried-intent-dispatch-001",
+        "commit": "6d544c8fd11f69de9f43378896fc4c347a94cc36",
+        "scan_complete": true,
+        "repo_scanned_at": "2026-12-28"
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "version": "WINDOWSEED-002",
+  "game": {
+    "schema": "windowseed.game/v0",
+    "fields": [
+      "schema",
+      "title",
+      "root",
+      "library"
+    ],
+    "expressionKinds": [
+      "slot",
+      "rest",
+      "sequence",
+      "parallel",
+      "repeat",
+      "ref"
+    ],
+    "roles": [
+      "SELF",
+      "OTHER",
+      "EITHER"
+    ],
+    "materials": [
+      "WORD",
+      "PHRASE",
+      "IMAGE",
+      "DRAWING",
+      "SOUND",
+      "OBJECT",
+      "MEMORY",
+      "QUESTION",
+      "EXPERIENCE",
+      "GAME",
+      "SCORE",
+      "UNKNOWN"
+    ],
+    "operationMaterialSignatures": {
+      "OFFER": [
+        "WORD",
+        "PHRASE",
+        "IMAGE",
+        "DRAWING",
+        "SOUND",
+        "OBJECT",
+        "MEMORY",
+        "QUESTION",
+        "EXPERIENCE",
+        "GAME",
+        "SCORE",
+        "UNKNOWN"
+      ],
+      "ANSWER": [
+        "WORD",
+        "PHRASE",
+        "IMAGE",
+        "DRAWING",
+        "SOUND",
+        "OBJECT",
+        "MEMORY",
+        "QUESTION",
+        "EXPERIENCE",
+        "GAME",
+        "SCORE",
+        "UNKNOWN"
+      ],
+      "ASSOCIATE": [
+        "WORD",
+        "PHRASE",
+        "QUESTION",
+        "DRAWING",
+        "UNKNOWN"
+      ],
+      "TRANSFORM": [
+        "WORD",
+        "PHRASE",
+        "DRAWING",
+        "IMAGE",
+        "SOUND",
+        "OBJECT",
+        "UNKNOWN"
+      ],
+      "COMBINE": [
+        "WORD",
+        "PHRASE",
+        "IMAGE",
+        "DRAWING",
+        "SOUND",
+        "OBJECT",
+        "MEMORY",
+        "QUESTION",
+        "EXPERIENCE",
+        "GAME",
+        "SCORE",
+        "UNKNOWN"
+      ],
+      "CONTRAST": [
+        "WORD",
+        "PHRASE",
+        "IMAGE",
+        "DRAWING",
+        "SOUND",
+        "OBJECT",
+        "MEMORY",
+        "QUESTION",
+        "EXPERIENCE",
+        "GAME",
+        "SCORE",
+        "UNKNOWN"
+      ],
+      "NAME": [
+        "WORD",
+        "PHRASE",
+        "UNKNOWN"
+      ],
+      "INVITE": [
+        "QUESTION",
+        "PHRASE",
+        "GAME",
+        "UNKNOWN"
+      ],
+      "RETURN": [
+        "WORD",
+        "PHRASE",
+        "IMAGE",
+        "DRAWING",
+        "SOUND",
+        "OBJECT",
+        "MEMORY",
+        "QUESTION",
+        "EXPERIENCE",
+        "GAME",
+        "SCORE",
+        "UNKNOWN"
+      ]
+    },
+    "slotFields": [
+      "kind",
+      "role",
+      "op",
+      "type",
+      "prompt"
+    ],
+    "sequenceFields": [
+      "kind",
+      "children"
+    ],
+    "parallelFields": [
+      "kind",
+      "children"
+    ],
+    "repeatFields": [
+      "kind",
+      "count",
+      "body"
+    ],
+    "referenceFields": [
+      "kind",
+      "name"
+    ],
+    "libraryEntryFields": [
+      "name",
+      "root"
+    ],
+    "limits": {
+      "nodes": 120,
+      "expandedSlots": 64,
+      "definitions": 24,
+      "children": 8,
+      "repeat": 4,
+      "expandedTicks": 128,
+      "gameCharacters": 45000
+    },
+    "executableInterpretation": "Only exact validated declarative shapes; dependency closure, cycle and expansion checks enforced in grammar.js. No machine-generated occurrence."
+  },
+  "compiledPlan": {
+    "schema": "windowseed.grammar/v0",
+    "fields": [
+      "schema",
+      "authority",
+      "nativeTicks",
+      "slots"
+    ],
+    "slotFields": [
+      "id",
+      "at",
+      "path",
+      "expr"
+    ],
+    "authority": "none"
+  },
+  "privateGarden": {
+    "schema": "windowseed.garden/v0",
+    "fields": [
+      "schema",
+      "bookId",
+      "versions",
+      "frozen",
+      "runs",
+      "held"
+    ],
+    "versionFields": [
+      "id",
+      "parent",
+      "game",
+      "at"
+    ],
+    "frozenFields": [
+      "name",
+      "root",
+      "library",
+      "source",
+      "author",
+      "at"
+    ],
+    "runFields": [
+      "id",
+      "version",
+      "actors",
+      "branch",
+      "events"
+    ],
+    "heldFields": [
+      "title",
+      "raw",
+      "reason",
+      "at"
+    ],
+    "eventSchema": "windowseed.play-event/v0",
+    "eventFields": [
+      "schema",
+      "id",
+      "version",
+      "actor",
+      "action",
+      "slot",
+      "content",
+      "material",
+      "at"
+    ],
+    "actions": [
+      "join",
+      "leave",
+      "swap",
+      "pause",
+      "resume",
+      "stop",
+      "contribute",
+      "unresolved",
+      "decline",
+      "pass"
+    ],
+    "limits": {
+      "versions": 60,
+      "runs": 40,
+      "totalEvents": 400,
+      "held": 10,
+      "characters": 700000
+    }
+  },
+  "privateBackup": {
+    "schema": "windowseed.book-and-garden/v0",
+    "fields": [
+      "schema",
+      "book",
+      "garden"
+    ],
+    "legacy": "windowseed.book/v1 remains importable and is used for export when there is no garden content."
+  }
+}

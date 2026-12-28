@@ -1,0 +1,81 @@
+{
+  "schema": "windowseed.grammar/v0",
+  "authority": "none",
+  "nativeTicks": 4,
+  "slots": [
+    {
+      "id": "slot-001",
+      "at": 0,
+      "path": [
+        "node-1",
+        "node-2",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "SELF",
+        "op": "NAME",
+        "type": "WORD",
+        "prompt": "Name the cloud."
+      }
+    },
+    {
+      "id": "slot-002",
+      "at": 0,
+      "path": [
+        "node-1",
+        "node-3",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "OTHER",
+        "op": "CONTRAST",
+        "type": "QUESTION",
+        "prompt": "Ask about a sunny day."
+      }
+    },
+    {
+      "id": "slot-003",
+      "at": 1,
+      "path": [
+        "node-4",
+        "node-5",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "EITHER",
+        "op": "COMBINE",
+        "type": "PHRASE",
+        "prompt": "Try joining two ideas."
+      }
+    },
+    {
+      "id": "slot-004",
+      "at": 2,
+      "path": [
+        "node-4",
+        "node-5",
+        "text"
+      ],
+      "expr": {
+        "kind": "slot",
+        "role": "EITHER",
+        "op": "COMBINE",
+        "type": "PHRASE",
+        "prompt": "Try joining two ideas."
+      }
+    },
+    {
+      "id": "slot-005",
+      "at": 3,
+      "path": [
+        "node-6"
+      ],
+      "expr": {
+        "kind": "rest"
+      }
+    }
+  ]
+}

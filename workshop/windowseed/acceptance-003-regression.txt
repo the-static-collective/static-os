@@ -1,0 +1,11 @@
+PASS new finite blank book; native three-offer deal creates no occurrence
+PASS accept and decline separately; explicitly preserve a linked occurrence
+PASS separate voices, reply, prospective and independent encounter
+PASS drag and edit rotation, width, color
+PASS actual pointer-drawn scrap and local photograph display copy
+PASS blank spread, invented seed and strict private-memory-free export
+PASS cold browser restart returns exact saved book
+PASS independent descendant book receives rules, not memories or acceptance
+PASS portable book restores original volume
+PASS fictional preview and phone-width layout
+PASS zero runtime errors and no observed HTTP requests under offline mode

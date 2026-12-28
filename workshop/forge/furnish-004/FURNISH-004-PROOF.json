@@ -1,0 +1,146 @@
+{
+  "schema": "static.os.furnish-004.proof/v1",
+  "parent_toolshed_commit": "54e3a82efb97ceb3b1ddaa3aff7a55f55abd5dce",
+  "source_commit": "80f326accc4e1c770db7ff7de5959f035a2d6780",
+  "same_stopped_disposable_home_disk_updated_without_reformatting": true,
+  "network_adapter": false,
+  "physical_disk_attached": false,
+  "synthetic_only": true,
+  "apps": {
+    "first-light": {
+      "build_id": "5ab89e17a2e59b347ed6455a4b81fead49b1f796bc6b2087f3438dfe6d407a85",
+      "closure_bytes": 177295,
+      "native_proof": [
+        "four actual images checked",
+        "native contact sheet",
+        "private handoff and return",
+        "source bytes unchanged",
+        "reopened native result without source folder"
+      ],
+      "fictional_kept_result_digest": "afbe28e227af4abd24678aedd348a5e18c2d1fb877c7cbbcb0d9c90c9b9873b8",
+      "independent_capsule_rebuild_exact_id": true,
+      "capsule_bytes": 65765,
+      "capsule_sha256": "8a5000933879ac0ba394891d5af41e5189a7bf81470bc9904bf9f10f1528d723"
+    },
+    "folder-check": {
+      "build_id": "c7438c28c60c020785ddfd79bbc1759d4bbfcd1ce7a274ac9d37244b998427d5",
+      "closure_bytes": 125205,
+      "native_proof": [
+        "three actual files",
+        "one exact duplicate group independently compared",
+        "private report and helpfulness returned",
+        "source bytes unchanged",
+        "reopened native result without source folder"
+      ],
+      "fictional_kept_result_digest": "c300ef17eba0e9776a11117919d009c25d06b98ec503a15a6893b2a8090d5e16",
+      "independent_capsule_rebuild_exact_id": true,
+      "capsule_bytes": 41679,
+      "capsule_sha256": "7e3b1387f1aba5e55a4238b324d8533e07b5de5fe3cd7c45cbd64c3543e5a77d"
+    },
+    "research": {
+      "build_id": "976834d3323110798882d8126ad818efaefa229300dec6eb82db9ae46340aaf2",
+      "closure_bytes": 214283,
+      "native_proof": [
+        "native selected archive ingest",
+        "source-linked results",
+        "private report returned",
+        "source bytes unchanged",
+        "reopened native result without source folder"
+      ],
+      "fictional_kept_result_digest": "5a45ab042cb7cea4df54b89116646eb38efc846a19c58b22dbd416d3713d9001",
+      "independent_capsule_rebuild_exact_id": true,
+      "capsule_bytes": 74653,
+      "capsule_sha256": "f774a166dc3557e1030a4e905f303b9cf39ea34c6570034066f2dff829caeab9"
+    }
+  },
+  "first_installed_boot": {
+    "markers": [
+      "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+      "STATIC_HOME_PORCH_READY 1",
+      "FURNISH_ADMITTED_FIRST_LIGHT",
+      "FURNISH_ADMITTED_FOLDER_CHECK",
+      "FURNISH_ADMITTED_RESEARCH",
+      "FURNISH_NATIVE_FIRST_LIGHT_WORK_KEPT",
+      "FURNISH_NATIVE_FOLDER_CHECK_WORK_KEPT",
+      "FURNISH_NATIVE_RESEARCH_WORK_KEPT",
+      "FURNISH_WINDOWSEED_003_BOOK_AND_REGISTRY_EXACT",
+      "FURNISH_GUI_MANAGER_RENDERED",
+      "FURNISH_GUI_FIRST_LIGHT_RENDERED",
+      "FURNISH_GUI_FOLDER_CHECK_RENDERED",
+      "FURNISH_GUI_RESEARCH_RENDERED",
+      "FURNISH_BROWSER_PROOF_PASS first",
+      "TOOLSHED_GUEST_SESSION_PASS",
+      "STATIC_HOME_SHUTDOWN"
+    ],
+    "test_counts": [
+      6
+    ],
+    "shutdown": true,
+    "sha256": "a557da9b7e1ba2b2f94f9cb6b206d173a402892ce08b7ca54366ed49c8dba241",
+    "readonly_remount_held": false
+  },
+  "cold_return_with_fixture_sources_renamed": {
+    "markers": [
+      "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+      "STATIC_HOME_PORCH_READY 1",
+      "FURNISH_WINDOWSEED_003_BOOK_AND_REGISTRY_EXACT",
+      "FURNISH_COLD_FIRST_LIGHT_EXACT",
+      "FURNISH_COLD_FOLDER_CHECK_EXACT",
+      "FURNISH_COLD_RESEARCH_EXACT",
+      "FURNISH_COLD_HOME_DIRECT_DOORS",
+      "FURNISH_GUI_MANAGER_RENDERED",
+      "FURNISH_GUI_FIRST_LIGHT_RENDERED",
+      "FURNISH_GUI_FOLDER_CHECK_RENDERED",
+      "FURNISH_GUI_RESEARCH_RENDERED",
+      "FURNISH_BROWSER_PROOF_PASS cold",
+      "TOOLSHED_GUEST_SESSION_PASS",
+      "STATIC_HOME_SHUTDOWN"
+    ],
+    "test_counts": [
+      6
+    ],
+    "shutdown": true,
+    "sha256": "a24165b14d939df1bc3098b82a35e9a1a36583dbb36cb3e407ef8b3ec90d999e",
+    "readonly_remount_held": false
+  },
+  "count_correction_retest": {
+    "markers": [
+      "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+      "STATIC_HOME_PORCH_READY 4",
+      "FURNISH_COLD_FIRST_LIGHT_EXACT",
+      "FURNISH_COLD_FOLDER_CHECK_EXACT",
+      "FURNISH_COLD_RESEARCH_EXACT",
+      "FURNISH_WINDOWSEED_003_BOOK_AND_REGISTRY_EXACT",
+      "FURNISH_COLD_HOME_DIRECT_DOORS",
+      "FURNISH_COLD_HOME_FOUR_KEPT_RESULTS",
+      "FURNISH_GUI_MANAGER_RENDERED",
+      "FURNISH_GUI_FIRST_LIGHT_RENDERED",
+      "FURNISH_GUI_FOLDER_CHECK_RENDERED",
+      "FURNISH_GUI_RESEARCH_RENDERED",
+      "FURNISH_BROWSER_PROOF_PASS cold",
+      "TOOLSHED_GUEST_SESSION_PASS",
+      "STATIC_HOME_SHUTDOWN"
+    ],
+    "test_counts": [
+      6
+    ],
+    "shutdown": true,
+    "sha256": "45630c5fcaa350b3041058eec389ae598d2f92065d388799e6c961684df96f83",
+    "readonly_remount_held": false
+  },
+  "host_gates": {
+    "native_builds_and_invalid_activation_controls": "PASS",
+    "three_repeatable_room_tests": "PASS",
+    "all_capsules_rebuilt_in_separate_directories": "PASS",
+    "overlay_preserved_unrelated_synthetic_home": "PASS"
+  },
+  "boundaries": [
+    "No actual user archives, images or book read",
+    "Only pinned installed source closures, no arbitrary synthesis",
+    "No physical hardware test",
+    "Native legacy sibling links not admitted; navigate through HOME or ToolShed",
+    "HOME count correction checked separately from original admission and cold proof",
+    "Room capsules contain source only; private runtime bytes not pushed to public Git"
+  ],
+  "home_kept_reports_after_cold_return": 4
+}

@@ -1,0 +1,113 @@
+{
+  "schema": "static.os.toolshed-proof/v1",
+  "parent_home_commit": "90f23471820a7b819fbf85dabca0f10a24890486",
+  "windowseed_source_commit": "80f326accc4e1c770db7ff7de5959f035a2d6780",
+  "fresh_home_002_install_first_and_cold": "PASS",
+  "same_disposable_disk_updated_without_reformatting": true,
+  "network_adapter": false,
+  "physical_disk_attached": false,
+  "synthetic_only": true,
+  "guest_runs": {
+    "initial_xlock_hold": {
+      "markers": [
+        "STATIC_HOME_DISK_ROOT_MOUNTED",
+        "STATIC_HOME_HELD"
+      ],
+      "test_counts": [],
+      "power_down": true,
+      "sha256": "00ab45cbb053df5ed1d64a897cb7b14e02f60af1b90955f9e2dce18d5e0ebd4a"
+    },
+    "install_and_upgrade": {
+      "markers": [
+        "STATIC_HOME_DISK_ROOT_MOUNTED",
+        "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+        "STATIC_HOME_PORCH_READY 1",
+        "TOOLSHED_NATIVE_002_BUILT_INSTALLED",
+        "TOOLSHED_MANAGER_RENDERED",
+        "TOOLSHED_BROWSER_002_BOOK_AND_GAME_SAVED",
+        "TOOLSHED_BROWSER_003_UPDATE_PRESERVED_EXACT_BOOK_AND_GAME",
+        "STATIC_HOME_HELD"
+      ],
+      "test_counts": [
+        6
+      ],
+      "power_down": true,
+      "sha256": "421dacbeee0f6f830f52c806324a7671f9783d1d015f10cede9dd731990084c2"
+    },
+    "resume_rollback_reactivate": {
+      "markers": [
+        "STATIC_HOME_DISK_ROOT_MOUNTED",
+        "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+        "STATIC_HOME_PORCH_READY 1",
+        "TOOLSHED_MANAGER_RENDERED",
+        "TOOLSHED_BROWSER_003_RESUMED_AFTER_PROBE_HOLD",
+        "TOOLSHED_BROWSER_ROLLBACK_PRESERVED_NEWER_BOOK",
+        "TOOLSHED_BROWSER_REACTIVATED_WITHOUT_DATA_RESET",
+        "TOOLSHED_BROWSER_PROOF_PASS resume",
+        "TOOLSHED_GUEST_SESSION_PASS",
+        "STATIC_HOME_SHUTDOWN"
+      ],
+      "test_counts": [
+        6
+      ],
+      "power_down": true,
+      "sha256": "8ad9d42977427c3bc662c8839e04192fc1adde357e031e96dfc204a97c5ecdeb",
+      "readonly_remount_held": false
+    },
+    "cold_return": {
+      "markers": [
+        "STATIC_HOME_DISK_ROOT_MOUNTED",
+        "STATIC_HOME_REAL_MEMORY_AND_HELPFULNESS_RECALLED",
+        "STATIC_HOME_PORCH_READY 1",
+        "TOOLSHED_MANAGER_RENDERED",
+        "TOOLSHED_COLD_BROWSER_BOOK_AND_GAME_EXACT",
+        "TOOLSHED_COLD_REGISTRY_HISTORY_EXACT",
+        "TOOLSHED_BROWSER_PROOF_PASS return",
+        "TOOLSHED_GUEST_SESSION_PASS",
+        "STATIC_HOME_SHUTDOWN"
+      ],
+      "test_counts": [
+        6
+      ],
+      "power_down": true,
+      "sha256": "a45f74423a8760d3cc7d3ba9bf1b17d10251881deb61c9d7cdb157d929c0440b",
+      "readonly_remount_held": true
+    }
+  },
+  "windowseed_002_sha256": "528c33ebeb935aad9b9181e708d4d7e1d641faab5e9d7c04a09c466fb923a995",
+  "windowseed_003_sha256": "a352184099a0d7195e4a7ab8bcfae7f7a288daf0e9d700aa73d46897b176053e",
+  "expected_active_history": [
+    "002",
+    "003",
+    "002",
+    "003"
+  ],
+  "book_materials_after_update": 2,
+  "saved_game_versions": 1,
+  "host_gates": {
+    "six_lifecycle_tests": "PASS",
+    "overlay_parent_hash_tamper_home_preservation": "PASS",
+    "capsule_rebuilds": [
+      "002 exact",
+      "003 exact"
+    ]
+  },
+  "source_capsule": {
+    "entries": 15,
+    "sha256": "de7b3e764b82dbfbebf0df498fa3ccff1c3591676f9151f7d323f93b680cd7f1",
+    "bytes": 63244,
+    "contains_no_app_data": true
+  },
+  "holds": [
+    "Stale X11 lock held earlier restart; corrected by transient tmpfs mounts",
+    "First upgrade preserved original book and garden, but browser harness called page-global helper from isolated sandbox and held; corrected probe resumed existing book through native UI"
+  ],
+  "nonclaims": [
+    "No general app synthesis or arbitrary package execution",
+    "No real user book accessed",
+    "No actual physical-device install",
+    "No new ToolShed ISO; offline platform overlay of proven HOME 002",
+    "Graphical manager rendered; lifecycle proof used explicit API confirmation and actual native browser DOM controls",
+    "Shutdown synced and powered off; root readonly remount was held on final cold shutdown"
+  ]
+}

@@ -1,0 +1,9 @@
+STATIC APPHOUSE 006
+
+WINDOWS: Unzip the whole folder. Double-click OPEN-APPHOUSE.cmd. Python 3 is needed; leave its small console open while using the shelf. Click Windowseed or GOATnotes to prepare a checked version, then activate. Windowseed native rebuild also needs Node v24.24.0. Toaster and other existing desktop tools: connect the launcher you already use. Tower opens an already-running local station; it does not start/stop one.
+
+STATIC OS: The reviewed HOME 004 overlay lives here; see README.md. No new ISO is required. Apply only to an offline staged/stopped HOME image, not an occupied physical disk.
+
+ANDROID: The separately delivered signed development APK is an offline pocket catalog. It does not install or inspect other applications. Device install is still untested. The standalone HTML can be opened without installing an APK.
+
+WORK: Export within the original app, then choose that export in Save my work. The shelf retains a checked copy. Shelf layout travels separately from private application work and local installations.

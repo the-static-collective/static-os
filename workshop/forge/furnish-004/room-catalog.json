@@ -1,0 +1,308 @@
+{
+  "schema": "static.toolshed.rooms/v1",
+  "source_commit": "80f326accc4e1c770db7ff7de5959f035a2d6780",
+  "local_runtime_sha256": "d1e37b2d696d09163ebe4de12ec84ffbc844a37c21e181c68b5f62869d27bda1",
+  "apps": {
+    "first-light": {
+      "name": "First Light",
+      "port": 18770,
+      "release": "001",
+      "inputs": [
+        {
+          "path": "donors/quarry-041/.gitignore",
+          "sha256": "d1e7d17ed6a84786f16dad70548ffb175c6b5e66175b7b527bfe51f55d7baa67",
+          "bytes": 42
+        },
+        {
+          "path": "donors/quarry-041/CANON-QUARRY-POLAROID-001.md",
+          "sha256": "9e13179ccf5f0d96e0363c37a07637dff7b1b42765823061e7a543ea230cfd35",
+          "bytes": 7671
+        },
+        {
+          "path": "donors/quarry-041/INCOME_PLAYBOOK.md",
+          "sha256": "41a72aaa1b882de387ce73ddb6e2c7de281682c488d21ae7d895a10d845f0040",
+          "bytes": 3071
+        },
+        {
+          "path": "donors/quarry-041/README.md",
+          "sha256": "8e3fcdeeabb8a7b0f9c4cfe1f5164187525d33f0bb435b5faf974af124be72a5",
+          "bytes": 12072
+        },
+        {
+          "path": "donors/quarry-041/handoff.py",
+          "sha256": "7490927796cc5b5c3398e7664193e7e27e539a0b69f38276b0649f999db6ffa3",
+          "bytes": 10709
+        },
+        {
+          "path": "donors/quarry-041/index.html",
+          "sha256": "89b176a68501f6335f313cf93226641b8ff65134f53dcf75b6f070e1c8a7963d",
+          "bytes": 19319
+        },
+        {
+          "path": "donors/quarry-041/pins.json",
+          "sha256": "3bea38be3468d0cfb6569801aaa186092564bea1c13238f7b85a5bb040800054",
+          "bytes": 1050
+        },
+        {
+          "path": "donors/quarry-041/quarry.py",
+          "sha256": "89350b543640c656a4b82ead1b37cd2ffbc85cec8f0ddc78e668fb79020d5ff1",
+          "bytes": 30227
+        },
+        {
+          "path": "donors/quarry-041/requirements.txt",
+          "sha256": "a6aa4945334d7e5c05151676e8dfca726780a9e4d154310a34df06f4137f1c92",
+          "bytes": 17
+        },
+        {
+          "path": "donors/quarry-041/test_handoff.py",
+          "sha256": "add5fca337e325fa3b8b0722fa23d369eca1d4287ac9316c46c0a5e21696eeff",
+          "bytes": 3449
+        },
+        {
+          "path": "donors/quarry-041/test_quarry.py",
+          "sha256": "2f2d9f2e8de7c4b51e9834e68449582f87eb8185e0328b96dc3d46f91230dc63",
+          "bytes": 2936
+        },
+        {
+          "path": "first_light.py",
+          "sha256": "94a00feaf1a92380132d19ef2d3cc5443db109714cc3fec850e480a86a76b868",
+          "bytes": 21975
+        },
+        {
+          "path": "ghot_archive.py",
+          "sha256": "e39364b80f5243aa0032254e70b532b15dbccff22072e050f8d24da78e5108c9",
+          "bytes": 22490
+        },
+        {
+          "path": "ghot_presence.py",
+          "sha256": "85ee5f7daf8c71e164112f3c5bb3cf0c9215fa76dc2f644e45727a34c8dc1a8e",
+          "bytes": 794
+        },
+        {
+          "path": "static_memory.py",
+          "sha256": "8309193ee84d7a02ee63a6c02e8ba77c3d9b33e2b0edd4a2ff9d41e1ae369674",
+          "bytes": 9911
+        },
+        {
+          "path": "web/first-light.css",
+          "sha256": "9985393b86e86e65a6961af4ffb7eb4be5be3808cba54b4c287599992308ef67",
+          "bytes": 1601
+        },
+        {
+          "path": "web/first-light.html",
+          "sha256": "1d3df3de73ae63a9d307580be5e972b5838c22ccc5c4d994923b6db40f82994c",
+          "bytes": 5195
+        },
+        {
+          "path": "web/first-light.js",
+          "sha256": "2e84b34086d10523172222f4d9faac55eb16cd7311c41ca88abfaa12ab041251",
+          "bytes": 10366
+        },
+        {
+          "path": "web/house.css",
+          "sha256": "da3a290671ff065026c636e516f8395868b0fa8aff8e956bd6234f0f18cbfa60",
+          "bytes": 2589
+        }
+      ]
+    },
+    "folder-check": {
+      "name": "Folder Check",
+      "port": 18771,
+      "release": "001",
+      "inputs": [
+        {
+          "path": "atlas/native-routing-receipts.json",
+          "sha256": "cc044eff986562bfef44450ae7e082af900cba9ee716dcdedfd0c0739857f5ee",
+          "bytes": 25049
+        },
+        {
+          "path": "atlas/native/static_workbench/capillary.py",
+          "sha256": "3df33c69a0d8987be177b4589e69e74502a74e306c11f819fbd0f893c4c08723",
+          "bytes": 4361
+        },
+        {
+          "path": "atlas/native/static_workbench/capillary_gap.py",
+          "sha256": "6ff80f26600104c701d91816705f16ead580064b785db1400ae03883fd594851",
+          "bytes": 2557
+        },
+        {
+          "path": "atlas/native/static_workbench/capillary_teachme.py",
+          "sha256": "cb6e12ba7f22cb6c8c76b2140eabe442769caea76e6c1061322e3cd13df97ceb",
+          "bytes": 4513
+        },
+        {
+          "path": "donors/house-039/archive/TEACHME.json",
+          "sha256": "7a39612a02b03df6ffaecabf6660cb34a63fcf92c51c86d954212f82bf9463fd",
+          "bytes": 1682
+        },
+        {
+          "path": "donors/house-039/archive/living-lexicon.js",
+          "sha256": "35823f8a162b752ffb52b033267199593d84f229ac218e65d4cfc0db91f05f24",
+          "bytes": 10768
+        },
+        {
+          "path": "donors/house-039/archive/readme-run.cjs",
+          "sha256": "63da2b2f6eb915d8a618cd3a41c25691bfa8e98f1d44d7c7e477ea55194c09f5",
+          "bytes": 3683
+        },
+        {
+          "path": "donors/house-039/pins.json",
+          "sha256": "f4ee5b24b1e8ee530bb8026fff98ce12154aecf1aa5b2c3c688203c42f059863",
+          "bytes": 1573
+        },
+        {
+          "path": "ghot_archive.py",
+          "sha256": "e39364b80f5243aa0032254e70b532b15dbccff22072e050f8d24da78e5108c9",
+          "bytes": 22490
+        },
+        {
+          "path": "ghot_presence.py",
+          "sha256": "85ee5f7daf8c71e164112f3c5bb3cf0c9215fa76dc2f644e45727a34c8dc1a8e",
+          "bytes": 794
+        },
+        {
+          "path": "house.py",
+          "sha256": "c8ede0147abde30e2c855d901fabf078a27189b57ccdb08ce71bb930566a9e41",
+          "bytes": 13453
+        },
+        {
+          "path": "house_native.cjs",
+          "sha256": "164414eaec6066b4bfe456a2337d7ac1dfe38ac026e9428b2fbaa8b9512b6bd9",
+          "bytes": 1740
+        },
+        {
+          "path": "static_memory.py",
+          "sha256": "8309193ee84d7a02ee63a6c02e8ba77c3d9b33e2b0edd4a2ff9d41e1ae369674",
+          "bytes": 9911
+        },
+        {
+          "path": "web/house.css",
+          "sha256": "da3a290671ff065026c636e516f8395868b0fa8aff8e956bd6234f0f18cbfa60",
+          "bytes": 2589
+        },
+        {
+          "path": "web/house.html",
+          "sha256": "3723ace9e0d84c8872efcd2e06ef9742402324e201192e3381210603f48b921f",
+          "bytes": 3406
+        },
+        {
+          "path": "web/house.js",
+          "sha256": "56e86dbdc04cb4a2e7338e50f64b94d3e1747a22de5e8191faa71d8d52633038",
+          "bytes": 4825
+        }
+      ]
+    },
+    "research": {
+      "name": "Research Library",
+      "port": 18772,
+      "release": "001",
+      "inputs": [
+        {
+          "path": "donors/compost/action_shelf.py",
+          "sha256": "e39d05fc346b43044265b59b29591850dd6026e36364410bdbc4949408209161",
+          "bytes": 476
+        },
+        {
+          "path": "donors/compost/archaeology.py",
+          "sha256": "5d31f4e7da32b6746db6ae94a3e2fca42bfb4abe969e72844b83c714c520f6f2",
+          "bytes": 10679
+        },
+        {
+          "path": "donors/compost/catalog.py",
+          "sha256": "f4a7cf09f0816e16baae1d3fe5838b47a1e6d1ad64876c4a27365714cf04d3b0",
+          "bytes": 7323
+        },
+        {
+          "path": "donors/compost/circulation.py",
+          "sha256": "acd26f61afa19952948d4c9f54b37e19432db2700f34041fe870daba650cafa5",
+          "bytes": 17965
+        },
+        {
+          "path": "donors/compost/compost.py",
+          "sha256": "58b4af9158fa764258ef494289d7ad6738b4004bafb36db3f3d7c34be93b8847",
+          "bytes": 30955
+        },
+        {
+          "path": "donors/compost/demo.json",
+          "sha256": "b1c4e493fdbbfedb0e955d2b8196ac7e3089e5c18ae316d60998208f40682685",
+          "bytes": 1629
+        },
+        {
+          "path": "donors/compost/digestion.py",
+          "sha256": "33ab1d5b717553ab5ece95d74bf0823ca77c79359cf7b2fb1b81645dd55d0894",
+          "bytes": 8526
+        },
+        {
+          "path": "donors/compost/documents.py",
+          "sha256": "084fb50041d6999931a8d544a56a4ff833f5488f582471935284ea4dca6c1dcd",
+          "bytes": 5029
+        },
+        {
+          "path": "donors/compost/germination.py",
+          "sha256": "666f75b208882b4dce4d96e119efc7bd70c4fe361cf554ab86efe622eef44f49",
+          "bytes": 12141
+        },
+        {
+          "path": "donors/compost/grove.py",
+          "sha256": "58136b6ec0f6504ee28f6d5b6e123bff50aede056abcfb801021bcef3793b4ee",
+          "bytes": 2363
+        },
+        {
+          "path": "donors/compost/harvest.py",
+          "sha256": "9007b59b5c986a86c5f751bfabfda50c8f43bd254b9181c9e0eba6b5f83adbfb",
+          "bytes": 1774
+        },
+        {
+          "path": "donors/compost/intake.py",
+          "sha256": "9e2ff2f78945300bb4d1f13d50224f6556bf943e73955c648280394c3916d81c",
+          "bytes": 15027
+        },
+        {
+          "path": "donors/compost/localgit.py",
+          "sha256": "d9f815d72ff337abe28ce9ebc9956ccccc52c0a47bf39bb5399fd7530d14a82e",
+          "bytes": 4649
+        },
+        {
+          "path": "donors/compost/pollination.py",
+          "sha256": "bd0398ae1c396f115163959a265503c0e2c684725d626f0606c547e5e28ddfd5",
+          "bytes": 17552
+        },
+        {
+          "path": "donors/compost/seed_factory.py",
+          "sha256": "6d6cb6747d0360746d9b592a6e79f931064a62c9c41c0d7c0cb3df75de835c77",
+          "bytes": 13220
+        },
+        {
+          "path": "donors/compost/seed_jukebox.py",
+          "sha256": "b5bcb282aaa8efdfd2ab79b974e81944207f78e9bba8f1da54f5558fcbdc0f07",
+          "bytes": 1892
+        },
+        {
+          "path": "donors/compost/seed_lab.py",
+          "sha256": "6eb81936355f25d1c7964240c873d0205c4e28ad8bd4813f58115292b2ec05f0",
+          "bytes": 4337
+        },
+        {
+          "path": "donors/compost/sources.py",
+          "sha256": "9fa7e179ad8e227815c7950345d2668867d37e2805b8d2c3c355e1187c0ff236",
+          "bytes": 8550
+        },
+        {
+          "path": "ghot_archive.py",
+          "sha256": "e39364b80f5243aa0032254e70b532b15dbccff22072e050f8d24da78e5108c9",
+          "bytes": 22490
+        },
+        {
+          "path": "ghot_presence.py",
+          "sha256": "85ee5f7daf8c71e164112f3c5bb3cf0c9215fa76dc2f644e45727a34c8dc1a8e",
+          "bytes": 794
+        },
+        {
+          "path": "static_memory.py",
+          "sha256": "8309193ee84d7a02ee63a6c02e8ba77c3d9b33e2b0edd4a2ff9d41e1ae369674",
+          "bytes": 9911
+        }
+      ]
+    }
+  }
+}

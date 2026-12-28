@@ -1,0 +1,12 @@
+#need{font:1.12rem/1.6 system-ui,sans-serif;min-height:110px}
+#response:not(:empty){border-top:1px solid var(--line);margin-top:20px;padding-top:17px}
+#examples button{font-size:.84rem;padding:7px 10px}
+.decision{display:block;color:var(--mint);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.choice-grid{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}
+.choice-grid button{text-align:left;margin:0;display:block;width:100%;padding:14px}
+.choice-grid button strong{display:block;color:var(--mint)}
+.choice-grid button span{display:block;color:var(--muted);font-size:.88rem}
+.card.terminal-compose{background:#132019;padding:15px;border:1px solid var(--line);border-radius:11px;margin-top:10px}
+.terminal-actions{margin:10px 0}.terminal-compose select{margin:8px 0}
+#response .route{overflow-wrap:anywhere}
+#response input[type=checkbox]{width:auto;margin-right:.5rem}

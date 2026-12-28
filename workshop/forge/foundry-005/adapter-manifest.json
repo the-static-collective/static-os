@@ -1,0 +1,1 @@
+{"schema":"ghot.external-adapter-manifest/v0","adapter_id":"foundry-book-005","capabilities":[{"capability":"foundry.photo-book","protocol":"stdin-json/stdout-json-v0","command":"node","args":["book-adapter.cjs"],"timeout_seconds":25,"limits":{"local_only":true,"preview_only":true,"publication":false,"max_pages":12}}]}
