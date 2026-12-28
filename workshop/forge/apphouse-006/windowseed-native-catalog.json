@@ -1,0 +1,110 @@
+{
+  "schema": "static.toolshed.catalog/v1",
+  "source_commit": "80f326accc4e1c770db7ff7de5959f035a2d6780",
+  "runtime": "node v24.24.0",
+  "apps": {
+    "windowseed": {
+      "name": "Windowseed",
+      "origin": "http://127.0.0.1:18767",
+      "releases": {
+        "002": {
+          "label": "Grammar Garden",
+          "inputs": [
+            {
+              "path": "app.js",
+              "source": "prior-002/app.js",
+              "sha256": "9131ad795dfb77d5fd0c743092da32e48dcc3933cff5cbc95a122ebf1b31afd8"
+            },
+            {
+              "path": "build.mjs",
+              "source": "prior-002/build.mjs",
+              "sha256": "6039cda2ba611a5cafaf68597c171c96afcb6aa40f242a9b42a59fd706272488"
+            },
+            {
+              "path": "core.js",
+              "source": "core.js",
+              "sha256": "80c291d6db303979817a17f213d9dda3e5420b6ce6d63d3af12fa25c31e98ef2"
+            },
+            {
+              "path": "donors-002/metaCARP-core.js",
+              "source": "donors-002/metaCARP-core.js",
+              "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac"
+            },
+            {
+              "path": "garden-ui.js",
+              "source": "prior-002/garden-ui.js",
+              "sha256": "0586737472cb018116d06716c2025916e7ce278a64422d81c928c6d73af3b3b3"
+            },
+            {
+              "path": "grammar.js",
+              "source": "grammar.js",
+              "sha256": "4847c8588f7003f8376f35f58aff2c5320793f8350114eb95c62e6dfe0c113d4"
+            },
+            {
+              "path": "shell.html",
+              "source": "prior-002/shell.html",
+              "sha256": "700288553310c6c1a8683d2c6ec77b3660affafd290bd9c1f083e91e8831e6bf"
+            },
+            {
+              "path": "sources/idea-grove-playtable.ts",
+              "source": "sources/idea-grove-playtable.ts",
+              "sha256": "334cb748ac786a91e52b243030e00edd8db44c0a0b371b6b0541981ce97c787b"
+            }
+          ],
+          "output_sha256": "528c33ebeb935aad9b9181e708d4d7e1d641faab5e9d7c04a09c466fb923a995"
+        },
+        "003": {
+          "label": "Open the Book",
+          "inputs": [
+            {
+              "path": "app.js",
+              "source": "app.js",
+              "sha256": "7fb17ee50a8205588f2ec24ddcbfb78ae384cf4260c509c40021449ba826e81c"
+            },
+            {
+              "path": "build.mjs",
+              "source": "build.mjs",
+              "sha256": "d6a050f8cadf9fa6b49669f4dade6be9741ce501fec5285a8a3a3e7383627e4a"
+            },
+            {
+              "path": "core.js",
+              "source": "core.js",
+              "sha256": "80c291d6db303979817a17f213d9dda3e5420b6ce6d63d3af12fa25c31e98ef2"
+            },
+            {
+              "path": "donors-002/metaCARP-core.js",
+              "source": "donors-002/metaCARP-core.js",
+              "sha256": "aa11e25b251c8beda777c0fb3d6d98de0d41330b9fcd3620614ba8c1381de0ac"
+            },
+            {
+              "path": "garden-ui.js",
+              "source": "garden-ui.js",
+              "sha256": "392a9f1331f5e8c9927671f7d372f3a8bbee8a8ebf3d5235950a69d60d1cb93d"
+            },
+            {
+              "path": "grammar.js",
+              "source": "grammar.js",
+              "sha256": "4847c8588f7003f8376f35f58aff2c5320793f8350114eb95c62e6dfe0c113d4"
+            },
+            {
+              "path": "porch.js",
+              "source": "porch.js",
+              "sha256": "4e9e360d68ef5788d2b565dc068bb46010996775966382c3c1ddce4d2801f358"
+            },
+            {
+              "path": "shell.html",
+              "source": "shell.html",
+              "sha256": "636aef6f5d1fa7295ce52b42f63bcb4c7ce5b1c8b2a4a96bed11f7d21873c141"
+            },
+            {
+              "path": "sources/idea-grove-playtable.ts",
+              "source": "sources/idea-grove-playtable.ts",
+              "sha256": "334cb748ac786a91e52b243030e00edd8db44c0a0b371b6b0541981ce97c787b"
+            }
+          ],
+          "output_sha256": "a352184099a0d7195e4a7ab8bcfae7f7a288daf0e9d700aa73d46897b176053e"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "toaster": {
+    "repo": "the-static-collective/the-haunted-toaster",
+    "commit": "3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+    "files": {
+      "src/full-measure/package.json": "f3838f2cd89567da06ad1c30e25450d834524a72817aa81c9e32611ddf708964",
+      "START_HAUNTED_TOASTER.bat": "0fa6e3850fcef0b3e06eaca2d213962374ffdd551064dd4ebd72d9d3c7caa6a2"
+    }
+  },
+  "tower": {
+    "repo": "the-static-collective/HUMKIN",
+    "commit": "d8751a6078d7fbbefe47f72640124b6438f4f382",
+    "files": {
+      "tools/radio-broadcast/windows/open-tower.ps1": "bab7cf76979fb9450e5a65a95095c608d5df02fa728ecd58c7ce05d384e5b4a4",
+      "tools/radio-broadcast/windows/OPEN-HUMKIN-TOWER.cmd": "060aae5ddf87c3cab05e7198051b674a2dc3406603a3f70570a35d633b108089"
+    }
+  },
+  "goatnote": {
+    "repo": "the-static-collective/GOATnote",
+    "commit": "3d1a0ba760463b67657b8a9250b9fd188c86ba5e",
+    "files": {
+      "index.html": "6f3dbdaec5072d83800bc1570fb1c7c78deb837c6433aed3790805d6e2066373",
+      "icon.svg": "2aaf05d60c7eeb9732be83477ddfc25116da9bec7ffffa913ee1c0a1ed220425",
+      "manifest.webmanifest": "b4a653dfc54184bac6b226ad18846cb25759d43d133b91c779c9f9abbe1af756",
+      "sw.js": "076f67c1a887b0460eeb66e557195a52152538183be8322c0d550895e23732ef"
+    }
+  },
+  "pocket_forge": {
+    "source": "Pocket Forge 001 private source kit, source-only reuse",
+    "forge_sha256": "9eb779420719d4565fadddd994456db1654b0a8f9b6ef8e20d84387afb957bdb",
+    "native_host_sha256": "7787b35eb8938dabad567e118c342c84629ddf6b6e704f87ce459c893af6bbc7",
+    "provision_sha256": "34419635e3f97cc3801f1f63cf7f27add793a1a3f30f079fec48f9e955c6da33"
+  },
+  "toolshed": {
+    "repo": "the-static-collective/static-os",
+    "commit": "18f93acee85682335c8c86342f7e6b137cc2a6b0",
+    "native_inputs": "windowseed-native-catalog.json",
+    "furnish_004": "existing local API"
+  }
+}
