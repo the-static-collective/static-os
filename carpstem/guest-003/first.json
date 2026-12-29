@@ -1,0 +1,12 @@
+{
+  "program": {
+    "schema": "carpstem.program/v1",
+    "inputs": ["int", "int"],
+    "tokens": ["arg0", "arg1", "max", {"int":2}, "mul"]
+  },
+  "examples": [
+    {"values":[4,7],"expected":14},
+    {"values":[-2,-3],"expected":-4},
+    {"values":[0,5],"expected":10}
+  ]
+}
