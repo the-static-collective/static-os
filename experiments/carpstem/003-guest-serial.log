@@ -1,0 +1,266 @@
+CARPSTEM_GUEST_COLD_EMPTY_NO_NIC
+Linux (none) 6.12.117+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.117-1 (2026-11-12) x86_64 GNU/Linux
+Python 3.13.5
+cc (Debian 14.2.0-19) 14.2.0
+TOOLCHAIN_PREFLIGHT
+{
+  "schema": "carpstem.specialization-receipt/v1",
+  "binding": {
+    "capability": "static-os.carpstem-differentiate",
+    "disposition": "BIND",
+    "reason_code": null,
+    "reachable_effects": [
+      "COMPILE_SEED",
+      "CREATE_LOCAL_ARTIFACT",
+      "LOCAL_COMPUTE",
+      "LOCAL_READ"
+    ],
+    "unfenced_effects": [],
+    "parameter_digest": "sha256:776102ba46293e465eec2316ff3ace38ec9ac410865a6dc5a6ce4fa49e999ff8",
+    "authority_delta": "none",
+    "probe_receipt_required": true
+  },
+  "manifest_sha256": "5eb0021a65eb3593a05c52a0fdfcc08ef69e936278e833d4b5d14960a0889a16",
+  "specimen": {
+    "program": {
+      "schema": "carpstem.program/v1",
+      "inputs": [
+        "int",
+        "int"
+      ],
+      "tokens": [
+        "arg0",
+        "arg1",
+        "max",
+        {
+          "int": 2
+        },
+        "mul"
+      ]
+    },
+    "plan": {
+      "inputs": [
+        "int",
+        "int"
+      ],
+      "result": "int",
+      "schema": "carpstem.plan/v1",
+      "tokens": [
+        "arg0",
+        "arg1",
+        "max",
+        {
+          "int": 2
+        },
+        "mul"
+      ]
+    },
+    "native_source_sha256": "c7ff2e62413789af77a48b5fc88784d188e1071e13fae536aeee791e4a692629",
+    "native_sha256": "3cd271c2e037c0463c3dbb7accfbb1a18e2faaefd74995a9db939f960a1c3f68",
+    "tool_bytes": 16184,
+    "observations": [
+      {
+        "values": [
+          4,
+          7
+        ],
+        "expected": 14,
+        "interpreter": 14,
+        "native": "14"
+      },
+      {
+        "values": [
+          -2,
+          -3
+        ],
+        "expected": -4,
+        "interpreter": -4,
+        "native": "-4"
+      },
+      {
+        "values": [
+          0,
+          5
+        ],
+        "expected": 10,
+        "interpreter": 10,
+        "native": "10"
+      }
+    ]
+  },
+  "authority": "none"
+}
+CARPSTEM_GUEST_FIRST_NATIVE_18
+{
+  "schema": "carpstem.specialization-receipt/v1",
+  "binding": {
+    "capability": "static-os.carpstem-differentiate",
+    "disposition": "BIND",
+    "reason_code": null,
+    "reachable_effects": [
+      "COMPILE_SEED",
+      "CREATE_LOCAL_ARTIFACT",
+      "LOCAL_COMPUTE",
+      "LOCAL_READ"
+    ],
+    "unfenced_effects": [],
+    "parameter_digest": "sha256:6fcb16cafb440e2de9fd31bcb30570f81a68d0fb1f2e08a3e99f82b69eb1caf9",
+    "authority_delta": "none",
+    "probe_receipt_required": true
+  },
+  "manifest_sha256": "5eb0021a65eb3593a05c52a0fdfcc08ef69e936278e833d4b5d14960a0889a16",
+  "specimen": {
+    "program": {
+      "schema": "carpstem.program/v1",
+      "inputs": [
+        "int",
+        "int"
+      ],
+      "tokens": [
+        "arg0",
+        "arg1",
+        "min",
+        "arg1",
+        "sub"
+      ]
+    },
+    "plan": {
+      "inputs": [
+        "int",
+        "int"
+      ],
+      "result": "int",
+      "schema": "carpstem.plan/v1",
+      "tokens": [
+        "arg0",
+        "arg1",
+        "min",
+        "arg1",
+        "sub"
+      ]
+    },
+    "native_source_sha256": "32d439a52305ce054dc44f0b73a4a5cf6565b3bc72713acbed7b730ef59eb181",
+    "native_sha256": "19638bbd039a988cabdf65be656012589abeee13f15013c1f5aa2d36b5c56512",
+    "tool_bytes": 16184,
+    "observations": [
+      {
+        "values": [
+          4,
+          7
+        ],
+        "expected": -3,
+        "interpreter": -3,
+        "native": "-3"
+      },
+      {
+        "values": [
+          7,
+          4
+        ],
+        "expected": 0,
+        "interpreter": 0,
+        "native": "0"
+      }
+    ]
+  },
+  "authority": "none"
+}
+CARPSTEM_GUEST_SECOND_NATIVE_NEG3
+5eb0021a65eb3593a05c52a0fdfcc08ef69e936278e833d4b5d14960a0889a16  /work/second/tissue/manifest.json
+19638bbd039a988cabdf65be656012589abeee13f15013c1f5aa2d36b5c56512  /work/second/tool
+{
+  "schema": "carpstem.graft-cross/1",
+  "native_graft": {
+    "schema": "graft030.visual-grammar-evaluation.v0",
+    "status": "HELD_VISUAL_OPERATOR",
+    "gap_sha256": "3cf5ef526bf146ea4db748422209839c64536352a7a8eff79dfe5d284dc841b9",
+    "grammar": "SMALL_PALETTE_RIGID_TRANSLATION_WITH_REMOVAL_V0",
+    "candidates_tried": 3,
+    "rejected": [
+      {
+        "mode": "copy",
+        "source_sha256": "df1e6ea6a9ad2c80b905e95f577756b5a1b7e8a74b6254c6fd201b66450e7039",
+        "failures": [
+          "train:0",
+          "train:1",
+          "train:2",
+          "selection:0",
+          "selection:1",
+          "selection:2"
+        ]
+      },
+      {
+        "mode": "recolor",
+        "source_sha256": "6d4e174623ec57c2d26173580fec1a26860279f838b9a06359af5f4dbbc07a7a",
+        "failures": [
+          "train:0",
+          "train:1",
+          "train:2",
+          "selection:0",
+          "selection:1",
+          "selection:2"
+        ]
+      }
+    ],
+    "chosen": {
+      "schema": "graft030.generated-visual-rule.v0",
+      "mode": "move",
+      "grammar": "SMALL_PALETTE_RIGID_TRANSLATION_WITH_REMOVAL_V0",
+      "source": "const MODE=\"move\";\n// Pure GRAFT-030 generated visual operator: finite pixel-grammar program.\nexport function execute(request){\n const fail=(status)=>({status,frame:null});\n if(!request||typeof request!=='object'||!Array.isArray(request.rows)||\n    request.rows.length<3||request.rows.length>16||\n    request.rows.some(r=>typeof r!=='string'||r.length!==request.rows[0].length||\n      r.length<3||r.length>16||/[^.R#]/.test(r))||\n    !Array.isArray(request.delta)||request.delta.length!==2||\n    request.delta.some(n=>!Number.isInteger(n))||\n    Math.abs(request.delta[0])+Math.abs(request.delta[1])!==1)\n   return fail('HOLD_BAD_FRAME_OR_ACTION');\n const rows=request.rows, width=rows[0].length,height=rows.length;\n const red=[];\n for(let y=0;y<height;y++)for(let x=0;x<width;x++)\n   if(rows[y][x]==='R')red.push([x,y]);\n if(red.length!==4)return fail('HOLD_NOT_ONE_2X2_OBJECT');\n const left=Math.min(...red.map(x=>x[0])), top=Math.min(...red.map(x=>x[1]));\n if(!red.every(([x,y])=>x>=left&&x<=left+1&&y>=top&&y<=top+1))\n   return fail('HOLD_NOT_ONE_2X2_OBJECT');\n const [dx,dy]=request.delta;\n const destination=red.map(([x,y])=>[x+dx,y+dy]);\n if(destination.some(([x,y])=>x<0||y<0||x>=width||y>=height))\n   return fail('HOLD_OUTSIDE_IMAGE');\n if(destination.some(([x,y])=>rows[y][x]==='#'))\n   return fail('HOLD_OBSTACLE');\n let cells=rows.map(r=>r.split(''));\n if(MODE==='move'){\n   for(const [x,y] of red)cells[y][x]='.';\n   for(const [x,y] of destination)cells[y][x]='R';\n }else if(MODE==='copy'){\n   for(const [x,y] of destination)cells[y][x]='R';\n }else if(MODE==='recolor'){\n   for(const [x,y] of red)cells[y][x]='.';\n   for(const [x,y] of destination)cells[y][x]='#';\n }else return fail('HOLD_UNKNOWN_GENERATED_MODE');\n return {status:'PROPOSED_FRAME',frame:cells.map(r=>r.join(''))};\n}\n",
+      "source_sha256": "493ecef0320408eed87ec4e9e56c3960f2b6a168caafaa050a22d003f0e5ebe6",
+      "implementation": "DECLARED_FINITE_IMAGE_EFFECT_TEMPLATE",
+      "installed": false,
+      "network_authority": "NONE"
+    },
+    "training_count": 3,
+    "selection_count": 3,
+    "negative_count": 3,
+    "no_real_images_contacted": true,
+    "live_requests": 0,
+    "external_actions": 0,
+    "automatic_install": false,
+    "owner_signoff": false,
+    "fair_classical_raster_search_can_match": true,
+    "content_sha256": "a313555f95d1ab7a31b31e904108cd3389308c605021d5fc5f7d353ff14743cd"
+  },
+  "synthetic_gap_not_verified_motif_proof": true,
+  "native_step": -1,
+  "start": [
+    ".........",
+    ".........",
+    "...RR....",
+    "...RR....",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "first": [
+    ".........",
+    ".........",
+    "..RR.....",
+    "..RR.....",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "second": [
+    ".........",
+    ".........",
+    ".RR......",
+    ".RR......",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "controls": [
+    "outside refused",
+    "obstacle refused"
+  ],
+  "authority": "none"
+}
+CARPSTEM_GUEST_GRAFT_CROSS_PASS
+CARPSTEM_GUEST_PASS
+[   67.527045] reboot: Power down

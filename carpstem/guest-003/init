@@ -1,0 +1,45 @@
+#!/bin/sh
+set -eu
+export PATH=/usr/bin:/bin HOME=/tmp LC_ALL=C PYTHONDONTWRITEBYTECODE=1
+trap 'echo CARPSTEM_GUEST_HOLD; /usr/bin/busybox poweroff -f' EXIT
+busybox mount -t proc proc /proc
+busybox mount -t sysfs sysfs /sys
+busybox mount -t devtmpfs devtmpfs /dev
+mkdir -p /tmp /work
+chmod 1777 /tmp
+test "$(cat /sys/class/dmi/id/sys_vendor)" = QEMU
+test "$(ls /sys/class/net)" = lo
+test ! -e /opt/static-os/source
+test ! -e /seed/construct.c
+test ! -e /seed/construct
+test ! -e /work/first
+echo CARPSTEM_GUEST_COLD_EMPTY_NO_NIC
+uname -a
+python3 --version
+cc --version | busybox head -1
+printf '#include <stdio.h>\nint main(void){puts("TOOLCHAIN_PREFLIGHT");return 0;}\n' >/tmp/pre.c
+cc -std=c99 -Wall -Wextra -Werror -O0 /tmp/pre.c -o /tmp/pre
+/tmp/pre
+anchor=$(sha256sum /seed/tissue/manifest.json | busybox cut -d' ' -f1)
+test "$anchor" = 5eb0021a65eb3593a05c52a0fdfcc08ef69e936278e833d4b5d14960a0889a16
+python3 -B /seed/run-diagnose.py /seed/tissue "$anchor" /seed/first.json /work/first --loadout /seed/loadout --allow-effect LOCAL_READ --allow-effect LOCAL_COMPUTE --allow-effect CREATE_LOCAL_ARTIFACT --allow-effect COMPILE_SEED
+test "$(/work/first/tool 1 9)" = 18
+echo CARPSTEM_GUEST_FIRST_NATIVE_18
+rm -rf /seed/tissue
+test ! -e /seed/tissue
+python3 -B /seed/run-diagnose.py /work/first/tissue "$anchor" /seed/second.json /work/second --loadout /seed/loadout --allow-effect LOCAL_READ --allow-effect LOCAL_COMPUTE --allow-effect CREATE_LOCAL_ARTIFACT --allow-effect COMPILE_SEED
+test "$(/work/second/tool 5 8)" = -3
+echo CARPSTEM_GUEST_SECOND_NATIVE_NEG3
+rm -rf /work/first
+test ! -e /work/first
+sha256sum /work/second/tissue/manifest.json /work/second/tool
+mkdir -p /work/second/donors
+cp /seed/donors/visual-grammar-030.mjs /work/second/donors/
+cp /seed/graft-cross.mjs /work/second/
+rm -rf /seed/donors /seed/graft-cross.mjs
+test ! -e /seed/donors
+node /work/second/graft-cross.mjs /work/second/tool
+echo CARPSTEM_GUEST_PASS
+sync
+trap - EXIT
+busybox poweroff -f

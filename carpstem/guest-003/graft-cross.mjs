@@ -1,0 +1,23 @@
+import {cultivate,fixtureCases,makeFrame,digest} from './donors/visual-grammar-030.mjs';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+const source=new URL('./donors/visual-grammar-030.mjs',import.meta.url);
+const b=readFileSync(source);
+assert.equal(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),'6a3731deaa6c715e5d32ffdcd36004cf01d54cdf');
+const gapBody={schema:'motif.visual-gap.v0',status:'PROVED_ADD_ONLY_GRAMMAR_CANNOT_RELOCATE',scope:'SYNTHETIC_RASTER_ONLY',proof:{invariant:'ADD_ONLY_CANNOT_REMOVE_OLD_RED_PIXELS',old_red_pixels_must_be_cleared:4,new_red_pixels_must_be_filled:4,add_only_never_removes:true,red_mass_conserved:true,fixed_graft029_add_only_insufficient:true},authority:{produce_held_local_source:true,deploy:false,contact_people:false,read_private_images:false},start_rows:makeFrame(1,1),goal_rows:makeFrame(3,1)};
+// Local synthetic gap packet, not an actual MOTIF proof. Native GRAFT independently selects its finite candidate.
+const result=await cultivate({...gapBody,content_sha256:digest(gapBody)},fixtureCases());
+assert.equal(result.status,'HELD_VISUAL_OPERATOR');assert.equal(result.chosen.mode,'move');assert.equal(result.automatic_install,false);assert.equal(result.owner_signoff,false);
+assert.equal(createHash('sha256').update(result.chosen.source).digest('hex'),result.chosen.source_sha256);
+const {execute}=await import('data:text/javascript;base64,'+Buffer.from(result.chosen.source).toString('base64'));
+const tool=process.argv[2];assert.equal(tool,'/work/second/tool');
+const step=Number(execFileSync(tool,['6','7'],{encoding:'utf8',timeout:10000}).trim());assert.equal(step,-1);
+let frame=makeFrame(3,2);
+const first=execute({rows:frame,delta:[step,0]});assert.equal(first.status,'PROPOSED_FRAME');assert.deepEqual(first.frame,makeFrame(2,2));
+const second=execute({rows:first.frame,delta:[step,0]});assert.equal(second.status,'PROPOSED_FRAME');assert.deepEqual(second.frame,makeFrame(1,2));
+assert.equal(execute({rows:makeFrame(0,2),delta:[step,0]}).status,'HOLD_OUTSIDE_IMAGE');
+assert.equal(execute({rows:makeFrame(3,2,{blocks:[[2,2]]}),delta:[step,0]}).status,'HOLD_OBSTACLE');
+console.log(JSON.stringify({schema:'carpstem.graft-cross/1',native_graft:result,synthetic_gap_not_verified_motif_proof:true,native_step:step,start:frame,first:first.frame,second:second.frame,controls:['outside refused','obstacle refused'],authority:'none'},null,2));
+console.log('CARPSTEM_GUEST_GRAFT_CROSS_PASS');
