@@ -1,0 +1,215 @@
+{
+  "schema": "static-os.carpstem.local-witness/1",
+  "observed_date": "2026-12-29",
+  "result": "supports",
+  "authority": "none",
+  "environment": {
+    "architecture": "x86_64",
+    "python": "3.13.5",
+    "compiler": "GCC 14.2.0 (Debian 14.2.0-19)",
+    "execution": "local Linux container, connector-staged exact blobs, not GitHub CI"
+  },
+  "script_commit": "cdd20cafe87c9c57f939ad7263f34fe04115eee6",
+  "script_blob": "e622d5f60f3368ce2690b4f3fe36ab3da9dffd8b",
+  "donor_commit": "ec15f6079f336268bb24d28df5569aaab88bcf23",
+  "donor_blob": "d5d05a1a4892f8d943a2271d6cad209d3b244e49",
+  "donor_sha256": "d18b772715514d1dc0948adcdee8957b7a38051c3e1e04c075ca5b0f063425b7",
+  "loadout_blobs": {
+    "bind": "5898cc8b9a2c6cb78dc7cb95c03e0a1407b55665",
+    "canonical": "a76d0dfd178efc1bbc1d44c3208faddc365b54c5",
+    "fence": "095bb9a84e8c703f8633904bc3687d9519eec726",
+    "reach": "23b7b6e600f49200ef5d91812a1037f285e70c4e"
+  },
+  "gate": {
+    "disposition": "BIND",
+    "authority_delta": "none",
+    "parameter_digest": "sha256:89b39ce11e7ba71038d6bc121effdc32f277c197cdf79a140c423200b30e9403",
+    "reachable_effects": [
+      "COMPILE_SEED",
+      "CREATE_LOCAL_ARTIFACT",
+      "LOCAL_COMPUTE",
+      "LOCAL_READ"
+    ],
+    "unfenced_effects": []
+  },
+  "germline_source_bytes": 1355,
+  "dormant_constructor_bytes": 16256,
+  "germline_parts": {
+    "emitter.cpart": "5e4ff1608bd7cec122c7e0af64bca540724361f0b743f1d9e7f974e86c359669",
+    "header.cpart": "4b909b0aa84c496b3eb2dacf44a3899155ac62bc0eb3466937c2c3665841c7db",
+    "vocabulary.cpart": "1867d883d031429611f51f4ea66d2a9c38be78284f8e6fa10ec4f8ef9a8b6887"
+  },
+  "generations": [
+    {
+      "purpose": "add",
+      "source_sha256": "1680e045a527d3c0e124ca43d3aba5ddbdabac3ba63f23245d80e540c9f0862d",
+      "tool_bytes": 16096,
+      "observations": [
+        [
+          4,
+          7,
+          "11"
+        ],
+        [
+          -2,
+          3,
+          "1"
+        ]
+      ]
+    },
+    {
+      "purpose": "lt",
+      "source_sha256": "5edd5d7fa8da43b363b5e890d9a960e1315de016e8ab57eaf58ef76e2b689c94",
+      "tool_bytes": 16096,
+      "observations": [
+        [
+          4,
+          7,
+          "true"
+        ],
+        [
+          7,
+          4,
+          "false"
+        ]
+      ]
+    },
+    {
+      "purpose": "and",
+      "source_sha256": "85442dd5b53f723fdee4077c05e0ac4baadec91da8632275b0441f2a6717d44a",
+      "tool_bytes": 16096,
+      "observations": [
+        [
+          1,
+          1,
+          "true"
+        ],
+        [
+          1,
+          0,
+          "false"
+        ]
+      ]
+    }
+  ],
+  "recovered_capability_observations": {
+    "add": [
+      [
+        4,
+        7,
+        "11"
+      ],
+      [
+        -2,
+        3,
+        "1"
+      ]
+    ],
+    "sub": [
+      [
+        4,
+        7,
+        "-3"
+      ],
+      [
+        7,
+        4,
+        "3"
+      ]
+    ],
+    "mul": [
+      [
+        -2,
+        3,
+        "-6"
+      ],
+      [
+        0,
+        7,
+        "0"
+      ]
+    ],
+    "eq": [
+      [
+        4,
+        7,
+        "false"
+      ],
+      [
+        4,
+        4,
+        "true"
+      ]
+    ],
+    "lt": [
+      [
+        4,
+        7,
+        "true"
+      ],
+      [
+        7,
+        4,
+        "false"
+      ]
+    ],
+    "and": [
+      [
+        1,
+        1,
+        "true"
+      ],
+      [
+        1,
+        0,
+        "false"
+      ]
+    ],
+    "or": [
+      [
+        0,
+        1,
+        "true"
+      ],
+      [
+        0,
+        0,
+        "false"
+      ]
+    ],
+    "min": [
+      [
+        4,
+        7,
+        "4"
+      ],
+      [
+        7,
+        4,
+        "4"
+      ]
+    ],
+    "max": [
+      [
+        4,
+        7,
+        "7"
+      ],
+      [
+        7,
+        4,
+        "7"
+      ]
+    ]
+  },
+  "controls": {
+    "amputation": "refused",
+    "corruption": "refused",
+    "dormant": "matched",
+    "parent_executable": "unchanged",
+    "empty_effect_fence": "refused",
+    "wrong_donor": "refused",
+    "existing_receipt": "preserved"
+  },
+  "limits": "Unsigned summary of local execution; entire original constructor source retained in three fragments; trusted external host compiler; no process isolation, OS boot, autonomous propagation or general OS pluripotency."
+}
