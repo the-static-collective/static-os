@@ -1,0 +1,406 @@
+{
+  "ancestry": {
+    "adaptation": "fixed operation vocabulary and bounded native C emission; original source not carried",
+    "blob": "d5d05a1a4892f8d943a2271d6cad209d3b244e49",
+    "commit": "ec15f6079f336268bb24d28df5569aaab88bcf23",
+    "repository": "the-static-collective/carp-seed"
+  },
+  "authority": "none",
+  "binding": {
+    "authority_delta": "none",
+    "capability": "static-os.carpstem-002",
+    "disposition": "BIND",
+    "parameter_digest": "sha256:dec6817736f3be406a54860ca1863c366e797f0196ebe37a63a1436a2275a33b",
+    "probe_receipt_required": true,
+    "reachable_effects": [
+      "COMPILE_SEED",
+      "CREATE_LOCAL_ARTIFACT",
+      "LOCAL_COMPUTE",
+      "LOCAL_READ"
+    ],
+    "reason_code": null,
+    "unfenced_effects": []
+  },
+  "controls": {
+    "budget": "refused",
+    "changed_manifest": "refused",
+    "corrupt": "refused",
+    "injection": "refused",
+    "missing_fabricator.py": "refused",
+    "missing_grammar.py": "refused",
+    "missing_interpreter.py": "refused",
+    "overflow_interpreter": "refused",
+    "overflow_native": "refused",
+    "parent": "unchanged"
+  },
+  "durable_cli_witness": {
+    "descendant_native_observation_5_8": -3,
+    "descendant_request": "min(a,b)-b",
+    "first_native_observation_1_9": 18,
+    "first_request": "max(a,b)*2",
+    "source_of_descendant_tissue": "first exported carrier; no original donor argument to CLI"
+  },
+  "environment": {
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "execution": "local Linux x86_64, exact Git blob donors, host process test; not CI",
+    "guest_isolation": "HOLD: bubblewrap network namespace denied by host; no independent guest trial",
+    "python": "3.12.16"
+  },
+  "extra_controls": {
+    "existing_receipt": "preserved",
+    "missing_effect_fence": "refused",
+    "wrong_donor": "refused"
+  },
+  "generations": [
+    {
+      "native_sha256": "5718e59149f0ede42b0ce6ff42cead5d7b50ecffcc917ef6a4a9a1377116a847",
+      "native_source_sha256": "1045cc90487c5e04faf2ca9b972613ec4ca3e806325b50bd453d5c57122edf06",
+      "observations": [
+        {
+          "expected": 11,
+          "interpreter": 11,
+          "native": "11",
+          "values": [
+            4,
+            7
+          ]
+        },
+        {
+          "expected": 1,
+          "interpreter": 1,
+          "native": "1",
+          "values": [
+            -2,
+            3
+          ]
+        }
+      ],
+      "plan": {
+        "inputs": [
+          "int",
+          "int"
+        ],
+        "result": "int",
+        "schema": "carpstem.plan/v1",
+        "tokens": [
+          "arg0",
+          "arg1",
+          "add"
+        ]
+      },
+      "program": {
+        "inputs": [
+          "int",
+          "int"
+        ],
+        "schema": "carpstem.program/v1",
+        "tokens": [
+          "arg0",
+          "arg1",
+          "add"
+        ]
+      },
+      "tool_bytes": 16184
+    },
+    {
+      "native_sha256": "99ebe49db24deac1a45e4b0e548b9f898148b365e62dbece62a2750f3cb97e75",
+      "native_source_sha256": "9318819c4a1d4b9212e991b44b3af9b3c565ff55c8308473d0fb79a3afe45924",
+      "observations": [
+        {
+          "expected": 42,
+          "interpreter": 42,
+          "native": "42",
+          "values": [
+            4,
+            7
+          ]
+        },
+        {
+          "expected": 8,
+          "interpreter": 8,
+          "native": "8",
+          "values": [
+            2,
+            3
+          ]
+        },
+        {
+          "expected": -4,
+          "interpreter": -4,
+          "native": "-4",
+          "values": [
+            -2,
+            3
+          ]
+        }
+      ],
+      "plan": {
+        "inputs": [
+          "int",
+          "int"
+        ],
+        "result": "int",
+        "schema": "carpstem.plan/v1",
+        "tokens": [
+          "arg0",
+          "arg1",
+          "add",
+          "arg0",
+          "mul",
+          {
+            "int": 2
+          },
+          "sub"
+        ]
+      },
+      "program": {
+        "inputs": [
+          "int",
+          "int"
+        ],
+        "schema": "carpstem.program/v1",
+        "tokens": [
+          "arg0",
+          "arg1",
+          "add",
+          "arg0",
+          "mul",
+          {
+            "int": 2
+          },
+          "sub"
+        ]
+      },
+      "tool_bytes": 16184
+    },
+    {
+      "native_sha256": "d83b416b6f060b79f739b63a64de3814d236963bf95f7ac8595aaef9b88fd234",
+      "native_source_sha256": "5154ed9b395bf11714fe3742d513890215df8d34e3be7471fced600e9440f96c",
+      "observations": [
+        {
+          "expected": true,
+          "interpreter": true,
+          "native": "true",
+          "values": [
+            4,
+            7
+          ]
+        },
+        {
+          "expected": false,
+          "interpreter": false,
+          "native": "false",
+          "values": [
+            7,
+            4
+          ]
+        },
+        {
+          "expected": true,
+          "interpreter": true,
+          "native": "true",
+          "values": [
+            4,
+            4
+          ]
+        }
+      ],
+      "plan": {
+        "inputs": [
+          "int",
+          "int"
+        ],
+        "result": "bool",
+        "schema": "carpstem.plan/v1",
+        "tokens": [
+          "arg0",
+          "arg1",
+          "lt",
+          "arg0",
+          "arg1",
+          "eq",
+          "or"
+        ]
+      },
+      "program": {
+        "inputs": [
+          "int",
+          "int"
+        ],
+        "schema": "carpstem.program/v1",
+        "tokens": [
+          "arg0",
+          "arg1",
+          "lt",
+          "arg0",
+          "arg1",
+          "eq",
+          "or"
+        ]
+      },
+      "tool_bytes": 16184
+    }
+  ],
+  "limits": "Host-side fresh directories and independent subprocesses; external harness, Python, C compiler and host donor remain accessible. No original constructor retained in staged carriers, no isolated guest/OS boot, no arbitrary synthesis or autonomous propagation.",
+  "loadout_blobs": {
+    "bind": "5898cc8b9a2c6cb78dc7cb95c03e0a1407b55665",
+    "canonical": "a76d0dfd178efc1bbc1d44c3208faddc365b54c5",
+    "fence": "095bb9a84e8c703f8633904bc3687d9519eec726",
+    "reach": "23b7b6e600f49200ef5d91812a1037f285e70c4e"
+  },
+  "manifest_sha256": "5eb0021a65eb3593a05c52a0fdfcc08ef69e936278e833d4b5d14960a0889a16",
+  "native_donor_baseline": [
+    "add",
+    "sub",
+    "mul",
+    "eq",
+    "lt",
+    "and",
+    "or",
+    "min",
+    "max"
+  ],
+  "recovered_primitive_checks": [
+    {
+      "observations": [
+        {
+          "expected": 11,
+          "interpreter": 11,
+          "native": "11",
+          "values": [
+            4,
+            7
+          ]
+        }
+      ],
+      "operation": "add"
+    },
+    {
+      "observations": [
+        {
+          "expected": -3,
+          "interpreter": -3,
+          "native": "-3",
+          "values": [
+            4,
+            7
+          ]
+        }
+      ],
+      "operation": "sub"
+    },
+    {
+      "observations": [
+        {
+          "expected": 28,
+          "interpreter": 28,
+          "native": "28",
+          "values": [
+            4,
+            7
+          ]
+        }
+      ],
+      "operation": "mul"
+    },
+    {
+      "observations": [
+        {
+          "expected": false,
+          "interpreter": false,
+          "native": "false",
+          "values": [
+            4,
+            7
+          ]
+        }
+      ],
+      "operation": "eq"
+    },
+    {
+      "observations": [
+        {
+          "expected": true,
+          "interpreter": true,
+          "native": "true",
+          "values": [
+            4,
+            7
+          ]
+        }
+      ],
+      "operation": "lt"
+    },
+    {
+      "observations": [
+        {
+          "expected": false,
+          "interpreter": false,
+          "native": "false",
+          "values": [
+            true,
+            false
+          ]
+        }
+      ],
+      "operation": "and"
+    },
+    {
+      "observations": [
+        {
+          "expected": true,
+          "interpreter": true,
+          "native": "true",
+          "values": [
+            false,
+            true
+          ]
+        }
+      ],
+      "operation": "or"
+    },
+    {
+      "observations": [
+        {
+          "expected": 4,
+          "interpreter": 4,
+          "native": "4",
+          "values": [
+            4,
+            7
+          ]
+        }
+      ],
+      "operation": "min"
+    },
+    {
+      "observations": [
+        {
+          "expected": 7,
+          "interpreter": 7,
+          "native": "7",
+          "values": [
+            4,
+            7
+          ]
+        }
+      ],
+      "operation": "max"
+    }
+  ],
+  "result": "supports",
+  "retained_tissue_bytes": 7599,
+  "schema": "static-os.carpstem/2",
+  "source_sha256": {
+    "carpstem/tissue/fabricator.py": "e8c76573582f1e0865f8edfa6c9dea42aad7793b16ff2ee9cbded33d633fe1f0",
+    "carpstem/tissue/grammar.py": "7bb53065d942c1b1d7bf1611a4358df690082d4f6f3c835323718960ced09278",
+    "carpstem/tissue/interpreter.py": "d21ec6063ccf82b69aef00970f6667f7e915da2bcc8f18e5bfe985fb47b9ea46",
+    "scripts/carpstem-002.py": "d0a874b136439712d1aaf15b7eabd019001d7931a82c3f4c5aba2789c083c524",
+    "scripts/carpstem-differentiate.py": "0405524275d8998e23ca2c9edfef6624095337350567b208973aafaaaf1ed35b"
+  },
+  "standalone": {
+    "fabricator_comparison": "false",
+    "grammar_type_refusal": "refused",
+    "interpreter_comparison": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "carpstem.tissue/v1",
+  "roles": {
+    "type": "grammar.py",
+    "evaluate": "interpreter.py",
+    "emit": "fabricator.py"
+  },
+  "sha256": {
+    "fabricator.py": "e8c76573582f1e0865f8edfa6c9dea42aad7793b16ff2ee9cbded33d633fe1f0",
+    "grammar.py": "7bb53065d942c1b1d7bf1611a4358df690082d4f6f3c835323718960ced09278",
+    "interpreter.py": "d21ec6063ccf82b69aef00970f6667f7e915da2bcc8f18e5bfe985fb47b9ea46"
+  },
+  "ancestry": {
+    "repository": "the-static-collective/carp-seed",
+    "commit": "ec15f6079f336268bb24d28df5569aaab88bcf23",
+    "blob": "d5d05a1a4892f8d943a2271d6cad209d3b244e49",
+    "adaptation": "fixed operation vocabulary and bounded native C emission; original source not carried"
+  },
+  "authority": "none"
+}
