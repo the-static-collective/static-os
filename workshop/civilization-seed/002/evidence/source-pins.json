@@ -1,0 +1,9 @@
+{
+  "native/factory.py": "6647b6b54653003ad3271fcb87d60f6bfef0dd8b4ddb66f58f5e545298403464",
+  "native/test_factory.py": "0efec05b02de23cfce4019959fa93ce84d4a17e182ce4b93413a7d8d037b4e14",
+  "native/garage.json": "30240f72f855591564d59504dec657c0a121f77319b0627caf7d6822e8381504",
+  "native/README.md": "8d6c0d77285afb958f718e8be1f90b275812885c35fc622d2f0e65aee5c20414",
+  "native/SHA256SUMS": "14958894b9624e783ed46187bae841026aa8c74c77ac0710a100f63ecae61dfe",
+  "ancestry/Genesis-Quarry-001.zip": "a2f57312bed4ff13811d8073530ab0a720e3a6484e78a28bf881f2f5468e786e",
+  "ancestry/ouroboros-001.zip": "a16ee80cd8c6f41a635150b4f0d02f50cb092afd7bfba6592863351d9d413e9f"
+}

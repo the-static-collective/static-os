@@ -1,0 +1,15 @@
+{
+ "schema":"genesis-quarry.garage/v1","synthetic":true,"authority":"NONE","energy_minutes":20,
+ "lots":[
+  {"id":"wood","material":"clean wood","grams":48,"dimensions_mm":[120,80,8],"identity":"identified","permission":true,"inspection":"pass","source":"intact offcut"},
+  {"id":"hdpe","material":"identified HDPE","grams":73,"dimensions_mm":[120,80,8],"identity":"identified","permission":true,"inspection":"pass","source":"intact flat offcut"},
+  {"id":"paper","material":"clean paper","grams":30,"dimensions_mm":[150,100,2],"identity":"identified","permission":true,"inspection":"pass","source":"discarded clean card and labels"},
+  {"id":"clips","material":"steel","grams":12,"dimensions_mm":[8,8,4],"identity":"identified","permission":true,"inspection":"pass","source":"two loose already-separated blunt spring clips from an empty appliance casing"},
+  {"id":"appliance","material":"mixed appliance shell","grams":280,"dimensions_mm":[300,200,100],"identity":"identified","permission":true,"inspection":"hold","source":"intact disconnected casing; no dismantling authorized"},
+  {"id":"electronics","material":"mixed electronics","grams":80,"dimensions_mm":[90,60,15],"identity":"identified","permission":true,"inspection":"hold","source":"uncharacterized electronic component lot"},
+  {"id":"unknown","material":"unknown plastic","grams":90,"dimensions_mm":[100,80,10],"identity":"unknown","permission":false,"inspection":"hold","source":"unmarked discarded plastic"},
+  {"id":"metal","material":"steel scrap","grams":50,"dimensions_mm":[50,20,4],"identity":"identified","permission":false,"inspection":"hold","source":"metal offcut without owner permission"}
+ ],
+ "tools":["ruler","pencil","blunt scissors","manual inspection"],
+ "nonclaims":["No physical observation","No appliance disassembly","No energized equipment","No fabrication or purchasing"]
+}

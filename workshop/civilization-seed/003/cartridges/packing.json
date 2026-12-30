@@ -1,0 +1,22 @@
+{
+  "schema":"genesis-quarry.capability/v1",
+  "id":"village.known-item-handoff.v1",
+  "purpose":"Make a countable need actionable using separately declared usable, permitted, identical items and a user-chosen safe load.",
+  "evidence_level":"DIGITAL_ONLY_PENDING_FIELD_WITNESS",
+  "authority":"NONE",
+  "prerequisites":["actual count of requested and available items","independent item identification and permission","a personally checked safe number per trip"],
+  "materials":["countable identical ordinary items already available; e.g. sealed potable water jugs, books or folded blankets"],
+  "tools":["ordinary tally or the offline village desk","optional already available suitable carrier"],
+  "energy":{"physical_energy_measured":false,"no_load_recommendation":true},
+  "skills":["count items","check custody, condition and permission","stop before an unsafe load"],
+  "source":{"native":"Composing Hand search and frozen route; APPLESEED 004 affine/ceil-div computation and recipient admission; Genesis Quarry cartridge contract","license":"private first-party source, review before redistribution","wellspring":"matching/consent rehearsal, not an actual referral"},
+  "human_instructions":["Count the items you need, then count any usable matching items you have permission to move.","Enter only a load you have already checked is safe under current conditions. Unknowns stay out.","The plan shows how many items can be moved and what is still missing. It is not an instruction to do physical work.","If you actually use the plan, optionally record a factual count and whether it helped. Do not record another person's information without permission."],
+  "executable":["village.py","The-Village-That-Builds-Itself.html"],
+  "alternative_embodiments":["tally on paper and divide into groups no larger than your checked capacity"],
+  "smallest_learning_specimen":"Group 7 small harmless papers into sets of at most 3. Independently count 3,3,1.",
+  "verification":["planned + shortfall = requested","allocated + unallocated = original count per lot","no denied/unknown lot allocated","sum of batches equals proposed allocation","recipient's own withheld examples pass before admission"],
+  "refusals":["unknown quantity, permission, identity or condition","unchecked carrying capacity","mismatched recipient tool","duplicate lot","changed source or frozen plan"],
+  "limitations":["Does not establish water potability, load rating, vehicle compatibility, safety, legal permission or actual aid.","No medical, potable-water requirements, irrigation, hazardous material, or lifting advice.","Receipts are local self-reports, not independently verified physical outcomes."],
+  "descendants":["supply exchange candidate","reusable packing calculator","shared capability request without private inventory"],
+  "reconstruction":["Open the offline HTML on a device, or execute village.py against field JSON using Python 3.","Verify local source pins; use separate APPLESEED request/holdout/admission before invoking a transferred tool."]
+}

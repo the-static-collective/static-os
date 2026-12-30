@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>The Village That Builds Itself</title>
+<style>
+:root{--bg:#172321;--card:#20332e;--ink:#f7edda;--faint:#b5c5b6;--green:#d9eeb2;--gold:#f8bf79;--line:#466154;--dark:#121d18}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#395044 0,#172321 58%);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:22px 16px 42px}header{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:24px;padding:28px 22px;background:linear-gradient(150deg,#243a32,#101f1b);min-height:225px}header svg{position:absolute;width:240px;right:-28px;bottom:-20px;opacity:.45}header>*:not(svg){position:relative;z-index:1}h1{font:700 clamp(38px,7vw,66px)/.98 Georgia,serif;max-width:590px;letter-spacing:-.04em;margin:16px 0}h2{font:700 27px/1.15 Georgia,serif;margin:0 0 14px}h3{margin:0 0 8px;font-size:18px}p{margin:8px 0}small,.muted{color:var(--faint)}.eyebrow{font:700 11px/1.3 system-ui;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}.pill{border:1px solid var(--line);border-radius:999px;padding:6px 12px;display:inline-block;font-size:12px;color:var(--green)}.card{border:1px solid var(--line);border-radius:20px;background:var(--card);padding:20px;margin-top:14px}button,input,select{font:inherit}button{border:1px solid var(--line);border-radius:12px;padding:11px 15px;background:#304c3c;color:var(--ink);cursor:pointer;font-weight:650;min-height:44px}button.primary{background:var(--green);color:var(--dark);border-color:var(--green)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}label{display:block;font-weight:650;margin:12px 0 4px}input:not([type=checkbox]),select{width:100%;border-radius:10px;border:1px solid var(--line);padding:11px;background:#14251e;color:var(--ink)}input[type=checkbox]{width:22px;height:22px;accent-color:var(--green);margin:0 9px 0 0;flex-shrink:0}.check{display:flex;align-items:flex-start;font-weight:400;color:var(--faint)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.lot{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:8px;padding:12px;border:1px solid var(--line);border-radius:13px;margin-top:8px}.lot label{margin:0}.lot input,.lot select{min-width:0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.metric{background:#14251e;border:1px solid var(--line);padding:14px 10px;border-radius:13px}.metric strong{display:block;font:700 clamp(24px,5vw,38px)/1 Georgia,serif;color:var(--green)}.metric.warning strong{color:var(--gold)}.batch{display:inline-grid;place-items:center;width:44px;height:44px;background:#344b36;border:1px solid #789164;border-radius:10px;margin:4px 4px 0 0;color:var(--green);font-weight:bold}.error{color:#ffd0a3;font-weight:600}.status{border-left:3px solid var(--gold);padding-left:10px;margin-top:14px}.divider{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}details summary{cursor:pointer;color:var(--green);font-weight:650}footer{font-size:13px;color:var(--faint);margin:24px 2px}.hidden,[hidden]{display:none!important}@media(max-width:460px){.card{padding:16px}.lot{grid-template-columns:1fr 1fr}.lot button{grid-column:span 2;justify-self:start}.metric{padding:11px 8px}.grid{gap:9px}}
+</style></head><body><main>
+<header><svg viewBox="0 0 240 160" aria-hidden="true"><path d="M0 130L47 74l25 25L117 36l72 81 51-34v77H0Z" fill="#657859"/><path d="M0 145h240M18 145V84l28-26 29 26v61M30 145v-34h21v34M90 145V99l25-24 25 24v46M102 145v-25h22v25M154 145V60l31-27 30 27v85M166 145V88h16v18h-16m24-18h16v18h-16" stroke="#d8eaba" stroke-width="2" fill="#263e2c"/><circle cx="174" cy="27" r="17" fill="#ebbc73"/><path d="M10 143q9-23 18 0m117 0q9-28 18 0m58 0q7-25 15 0" fill="none" stroke="#d8eaba" stroke-width="3"/></svg><div class="eyebrow">Civilization Seed 003 · Jubilee</div><h1>The Village<br>That Builds Itself</h1><p>What do we need? What do we already have?</p><span class="pill">01 · The little supply relay</span></header>
+<section class="card"><div class="eyebrow">First doorway</div><h2>One thing worth making easier</h2><p class="muted" id="modeInfo">Practice with fictional items first. Nothing is being promised, moved or ordered.</p><div class="actions"><button id="practice" class="primary">Try a practice run</button><button id="personal">Use my own items</button></div></section>
+<section class="card"><h2>1. Name the need</h2><label for="item">Matching items (all the same kind)</label><input id="item" maxlength="80" placeholder="e.g. sealed water jugs, book boxes, folded blankets"><div class="grid"><div><label for="need">How many do you need?</label><input id="need" type="number" min="1" max="256" inputmode="numeric"></div><div><label for="capacity">Checked safe number per trip</label><input id="capacity" type="number" min="1" max="16" inputmode="numeric"></div></div><label class="check"><input id="load" type="checkbox">I have already checked that this load and route are safe for me. The tool does not decide what's safe.</label>
+<p class="muted">Only count items you know are usable. For water, use already verified potable, sealed supplies; this does not test water quality.</p>
+</section><section class="card"><h2>2. Gather what's available</h2><p class="muted">Distinct groups only. An uncertain group stays on hold. Do not enter names or addresses.</p><div id="lots"></div><div class="actions"><button id="add">+ Another group</button><button id="calculate" class="primary">Find the next move</button></div><p id="notice" class="error" role="alert"></p></section>
+<section id="result" class="card" hidden><div class="eyebrow">Plan, not a promise</div><h2>3. Here's the next move</h2><div id="metrics" class="metrics"></div><div id="batches"></div><div id="summary" class="status"></div><div id="held" class="muted divider"></div><div class="actions"><button id="savePlan">Save field card</button></div><details class="divider"><summary>See the instruments underneath</summary><p class="muted">Inventory → eligible lots → allocation → packing groups → checked proposal. Browser arithmetic is a local equivalent of the native Python path, not the native recipient ledger. No external service runs.</p></details></section>
+<section id="field" class="card" hidden><div class="eyebrow">The witness</div><h2>4. Did it help?</h2><p>Only after you actually try it. It's fine to stop or say no.</p><label for="actual">Number of items actually moved</label><input type="number" id="actual" min="0" max="256" inputmode="numeric" value="0"><label for="helpful">Your verdict</label><select id="helpful"><option value="not tried">Not tried yet</option><option value="helped">It helped</option><option value="not helpful">It didn't help</option></select><div class="actions"><button id="saveWitness" class="primary">Save my local witness</button></div><small id="witnessStatus" role="status"></small></section>
+<section class="card"><h3>What grows from this?</h3><p class="muted">The reusable rule can travel independently of anyone's private need or inventory. Another village can test and adopt its own copy. A real field report stays distinct from a software test.</p><details><summary>Local roots</summary><p>Genesis Quarry · Composing Hand · Johnny Appleseed · Wellspring · Guild of Little Signals. The portable workshop contains the verified source and independent software rehearsal.</p></details></section>
+<footer>Offline. No account. No network. Nothing is submitted or saved unless you download a card. No real supply or physical result is assumed.</footer>
+</main>
+<script>/* Browser embodiment of the bounded village field planner. No execution of imported code.
+   Cross-checked with the original Python planner; not a browser port of the native ledgers. */
+(function(root){
+'use strict';
+const exact=(x,keys)=>x&&typeof x==='object'&&!Array.isArray(x)&&Object.keys(x).length===keys.length&&keys.every(k=>Object.hasOwn(x,k));
+const must=(ok,msg)=>{if(!ok)throw Error(msg)};
+const int=(x,l,h)=>Number.isInteger(x)&&x>=l&&x<=h;
+function plan(f){
+ must(exact(f,['schema','mode','item','need','lots','capacity','checked_load'])&&f.schema==='village.field/v1'&&['practice','personal'].includes(f.mode),'Check the field card format.');
+ must(typeof f.item==='string'&&f.item.trim().length>0&&f.item.length<=80,'Name the matching items.');
+ must(int(f.need,1,256)&&int(f.capacity,1,16),'Enter whole numbers: 1–256 needed, 1–16 per trip.');
+ must(f.checked_load===true,'Choose and confirm a load you already know you can safely carry.');
+ must(Array.isArray(f.lots)&&f.lots.length<=12,'At most twelve groups of items.');
+ let ids=new Set(),remaining=f.need;
+ const lots=f.lots.map(l=>{
+  must(exact(l,['id','quantity','identity','permission','condition'])&&typeof l.id==='string'&&l.id.length>0&&l.id.length<=32&&!ids.has(l.id),'Each group must be distinct.');
+  ids.add(l.id);must(int(l.quantity,0,256)&&['checked','unknown'].includes(l.identity)&&['allowed','unknown','denied'].includes(l.permission)&&['usable','unknown','failed'].includes(l.condition),'Check group count and condition.');
+  const holds=[['identity','checked'],['permission','allowed'],['condition','usable']].filter(([k,v])=>l[k]!==v).map(([k])=>k);
+  const allocated=holds.length?0:Math.min(remaining,l.quantity);remaining-=allocated;
+  return {id:l.id,quantity:l.quantity,eligible:holds.length===0,holds,allocated,unallocated:l.quantity-allocated};
+ });
+ const n=f.need-remaining,batches=[];for(let left=n;left>0;left-=f.capacity)batches.push(Math.min(left,f.capacity));
+ must(batches.reduce((a,b)=>a+b,0)===n&&batches.length===Math.ceil(n/f.capacity),'Packing check failed.');
+ return {schema:'village.plan-result/v1',mode:f.mode,item:f.item,requested:f.need,planned:n,shortfall:remaining,trips:batches.length,batches,lots,capacity:f.capacity,conserved:lots.every(l=>l.allocated+l.unallocated===l.quantity),status:remaining?(n?'PARTIAL_PROPOSAL':'HOLD_NO_ELIGIBLE_STOCK'):'PROPOSAL_ONLY',actual_moved:null,actual_helpfulness:null,authority:'NONE'};
+}
+function witness(f,result,actual,helpfulness){
+ must(f.mode==='personal','Switch to your own items for an actual-use note.');
+ must(JSON.stringify(plan(f))===JSON.stringify(result),'Plan changed. Recalculate before recording.');
+ must(int(actual,0,result.planned)&&['helped','not helpful','not tried'].includes(helpfulness),'Record only what actually occurred, or not tried.');
+ must(helpfulness!=='not tried'||actual===0,'Not tried cannot claim items moved.');
+ return {schema:'village.field-witness/v1',mode:'personal',field:f,proposal:result,report:{actual_moved:actual,helpfulness,status:helpfulness==='not tried'?'NOT_TRIED':'SELF_REPORTED',independent_confirmation:false},at:new Date().toISOString(),authority:'NONE'};
+}
+const V={plan,witness};if(typeof module!=='undefined')module.exports=V;else root.Village=V;
+})(globalThis);
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);let mode='practice',counter=0,current=null,field=null;
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+function invalidate(){current=null;field=null;$('result').hidden=true;$('field').hidden=true;$('notice').textContent='';$('witnessStatus').textContent=''}
+function newLot(q='',status='unknown',invalidateNow=true){
+ if($('lots').children.length>=12)return;const i=++counter,div=el('div',undefined,'lot');div.dataset.id='lot-'+i;
+ const a=el('label','Count in group '+i),inp=el('input');inp.type='number';inp.min=0;inp.max=256;inp.inputMode='numeric';inp.value=q;inp.className='count';a.append(inp);
+ const b=el('label','Ready to use?'),sel=el('select');sel.className='readiness';for(const [v,t] of [['unknown','Not checked'],['ready','Checked & allowed'],['denied','No permission'],['failed','Not usable']]){const o=el('option',t);o.value=v;sel.append(o)}sel.value=status;b.append(sel);
+ const remove=el('button','Remove');remove.type='button';remove.onclick=()=>{div.remove();invalidate()};div.append(a,b,remove);$('lots').append(div);div.addEventListener('input',invalidate);div.addEventListener('change',invalidate);if(invalidateNow)invalidate()
+}
+function switchMode(m){
+ mode=m;counter=0;$('lots').replaceChildren();invalidate();
+ $('practice').classList.toggle('primary',m==='practice');$('personal').classList.toggle('primary',m==='personal');
+ $('modeInfo').textContent=m==='practice'?'Practice with fictional items. Nothing is being promised, moved or ordered.':'Your own local planning card. No one else sees it unless you choose to share it.';
+ $('item').value=m==='practice'?'Identical sealed jugs (fictional)':'';$('need').value=m==='practice'?9:'';$('capacity').value=m==='practice'?3:'';$('load').checked=m==='practice';
+ if(m==='practice'){newLot(5,'ready',false);newLot(2,'ready',false);newLot(4,'unknown',false)}else newLot('','unknown',false);
+}
+function num(v){return v.trim()===''?NaN:Number(v)}
+function makeField(){
+ return {schema:'village.field/v1',mode,item:$('item').value,need:num($('need').value),capacity:num($('capacity').value),checked_load:$('load').checked,lots:[...$('lots').children].map(div=>{const state=div.querySelector('select').value;return {id:div.dataset.id,quantity:num(div.querySelector('input').value),identity:state==='unknown'?'unknown':'checked',permission:state==='ready'||state==='failed'?'allowed':state==='denied'?'denied':'unknown',condition:state==='ready'||state==='denied'?'usable':state==='failed'?'failed':'unknown'}})}
+}
+function calculate(){
+ invalidate();try{field=makeField();current=Village.plan(field);const r=current;
+ $('metrics').replaceChildren(...[['Planned',r.planned],['Still missing',r.shortfall],['Trips',r.trips]].map(([name,value])=>{const x=el('div',undefined,'metric '+(name==='Still missing'&&value?'warning':''));x.append(el('strong',String(value)),el('small',name));return x}));
+ $('batches').replaceChildren(el('small','Groups of items: '),...r.batches.map(n=>el('span',String(n),'batch')));
+ $('summary').textContent=r.shortfall?'Only '+r.planned+' of '+r.requested+' can be proposed. Leave the remaining '+r.shortfall+' visible.':'There are enough checked items for this proposed task. Stop if conditions change.';
+ const holds=r.lots.filter(x=>!x.eligible);$('held').textContent=holds.length?holds.reduce((a,l)=>a+l.quantity,0)+' items on hold: '+holds.map(l=>l.id+' ('+l.holds.join(', ')+')').join('; '):'No unchecked group was included.';
+ $('result').hidden=false;$('field').hidden=mode!=='personal';$('actual').max=r.planned;$('actual').value=0;$('helpful').value='not tried';$('result').scrollIntoView({behavior:'smooth',block:'nearest'});
+ }catch(e){$('notice').textContent=e.message}}
+function download(name,body){const a=el('a');const url=URL.createObjectURL(new Blob([JSON.stringify(body,null,2)+'\n'],{type:'application/json'}));a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('practice').onclick=()=>{switchMode('practice');calculate()};$('personal').onclick=()=>switchMode('personal');$('add').onclick=()=>newLot();$('calculate').onclick=calculate;
+for(const id of ['item','need','capacity','load'])$(id).addEventListener('input',invalidate);
+$('savePlan').onclick=()=>{if(current)download('village-field.json',field)};
+$('saveWitness').onclick=()=>{try{const w=Village.witness(field,current,num($('actual').value),$('helpful').value);download('village-field-witness.json',w);$('witnessStatus').textContent='Saved a local self-report. No independent confirmation claimed.'}catch(e){$('witnessStatus').textContent=e.message}};
+switchMode('practice');
+</script></body></html>

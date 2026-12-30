@@ -1,0 +1,27 @@
+{
+  "schema": "composing-hand.plan/v1",
+  "inputs": [
+    "field"
+  ],
+  "goals": [
+    "result"
+  ],
+  "steps": [
+    "village.inventory",
+    "village.allocate",
+    "village.batch",
+    "village.return"
+  ],
+  "cost": 4,
+  "budget": 12,
+  "allowed": [
+    "village.allocate",
+    "village.batch",
+    "village.inventory",
+    "village.return"
+  ],
+  "effects": "local-read-and-return-only",
+  "plan_sha256": "b89397aa4ff557f85a75ebdebbeace116ac9ff01a1c5710ce9fff3b9303561eb",
+  "status": "CANDIDATE",
+  "states": 5
+}

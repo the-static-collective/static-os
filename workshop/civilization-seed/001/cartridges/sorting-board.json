@@ -1,0 +1,23 @@
+{
+ "schema":"genesis-quarry.capability/v1",
+ "id":"workshop.sorting-board.v1",
+ "family":"material workshop",
+ "purpose":"Keep small inspected parts distinguishable during a repair or reuse session; give unidentified objects a separate HOLD space.",
+ "evidence_level":"DIGITAL_SIMULATION_AND_NATIVE_CAD_ONLY",
+ "authority":"NONE",
+ "prerequisites":["identify-and-label material","scoped ownership permission","manual condition inspection","measure length"],
+ "materials":[{"id":"wood","use":"intact 120 by 80 mm board; 48 g synthetic allocation"},{"id":"clips","use":"two clean already-separated blunt clips, inspect fit before use"},{"id":"paper","use":"removable clean paper labels, 8 g modeled allocation"}],
+ "tools":["ruler","pencil","blunt scissors if needed"],
+ "energy":{"kind":"manual","simulated_minutes":4,"physical_energy_measured":false},
+ "skills":["reading a ruler","recognizing an identified versus unknown part","maintaining separate labels"],
+ "provenance":{"original":"FIRST-RAIN-017.zip and FIRST-RAIN-003.zip; original Matter Compiler, FORAGE 001/002, Robot Garden 001 (bounding-box primitive only); exact pins in evidence/native-pins.json","license":"First-party recovered sources; license not established for every historical package; retain privately, review before redistribution. CadQuery upstream Apache-2.0; not bundled as executable."},
+ "human_instructions":["Start only with clean, previously separated, safe materials you own or have explicit permission to use. Do not open appliances, handle batteries, energize components, or process unknown material.","Choose a clean flat board or intact card. Draw three zones KNOWN / COMPARE / HOLD on removable paper, using a ruler. Place the paper on the board and attach only with existing compatible blunt clips; otherwise use the paper alone as a learning exercise.","Sort a few clean, ordinary objects of known origin that are safe to handle. Label the known ones, compare similar ones, leave uncertain ones out of use. Do not make a material identification from the board alone.","Check for sharp edges, contamination, instability, loose clips, and ambiguous labeling. If any check fails, stop and use a plain paper sketch instead. Never use this as a load-bearing, electrical, food-contact or safety-critical instrument."],
+ "executable_instruments":["quarry.py","witness.py","cad.py (optional CadQuery 2.7.0)","design/layout.svg"],
+ "alternative_embodiments":["intact identified HDPE offcut; no melting","folded clean cardstock, modeled 4 g trim; no machine cutting"],
+ "smallest_learning_specimen":"Draw three boxes on scrap paper and classify three harmless items; one intentionally unknown or unlabeled item remains HOLD.",
+ "verification":["Symbolic mass by original lot is conserved; no physical authority","Independent replay of declared route; alternative route checked","Native CAD solid imports at 120×80×8 mm","Native Robot Garden synthetic bounding-box primitive detects short width","Physical specimen: separately check measured size, smoothness, stability, clip fit, and correct label placement. Record actual observations, not a simulation."],
+ "refusal_conditions":["unknown/contaminated materials","missing permission","incompatible dimensions","insufficient usable resources","failed inspection","unsafe or live electrical parts"],
+ "limitations":["Synthetic grams, time and fit are assumptions; no measured yield or field observation","CAD is the passive rectangular envelope; no actual manufactured board, no signed fabrication packet, no toolpath","A simulation MATCH never proves physical fit, safety or usefulness"],
+ "descendant_capabilities":[{"id":"workshop.parts-inventory.v1","status":"PROPOSED","use":"Count and label inspected parts; no new physical capability admitted"},{"id":"workshop.repair-kit.v1","status":"PROPOSED","use":"Preserve part provenance and compatible replacements; requires validated dimensions and real observations"}],
+ "reconstruction":["Open START-HERE.html offline; SVG layout is printable at checked scale.","Use Python 3.10+ to run quarry.py, witness.py and tests; CadQuery only required for CAD regeneration.","Recover original donor archives by their SHA-256 from ancestry pack; check manifest before unpacking and never execute unknown source.","Teach a second person with separate materials, record their own observations, and retain a new version without overwriting the first."]
+}
