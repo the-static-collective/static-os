@@ -1,0 +1,50 @@
+{
+  "schema": "genesis-quarry.capability/v1",
+  "id": "arts.knitting.candidate",
+  "family": "Other Arts",
+  "purpose": "Diagram knit and purl symbols in two rows",
+  "evidence_level": "RESEARCH_CANDIDATE_NOT_ADMITTED",
+  "authority": "NONE",
+  "prerequisites": [
+    "human participation; explicit choice",
+    "source and license review before installing donor"
+  ],
+  "materials": [],
+  "tools": [
+    "paper or local text editor"
+  ],
+  "energy": {
+    "kind": "unknown; human time not metered"
+  },
+  "skills": [
+    "compare examples; preserve uncertainty"
+  ],
+  "provenance": {
+    "candidate": "Knitout",
+    "url": "https://textiles-lab.github.io/knitout/",
+    "license": "not verified",
+    "status": "pointer from recovered Other Arts; no native execution"
+  },
+  "human_instructions": [
+    "Diagram knit and purl symbols in two rows"
+  ],
+  "executable_instruments": [],
+  "alternative_embodiments": [
+    "manual paper specimen before software"
+  ],
+  "smallest_learning_specimen": "Diagram knit and purl symbols in two rows",
+  "verification": [
+    "Read a stitch chart, compare row direction"
+  ],
+  "refusal_conditions": [
+    "unknown permissions, unsupported claims, or missing prerequisites"
+  ],
+  "limitations": [
+    "Candidate teaching specimen only; tool not installed or tested",
+    "Not a consumable-stock recipe unless actually appropriate"
+  ],
+  "descendant_capabilities": [],
+  "reconstruction": [
+    "Retain this card and the Other Arts source index; confirm upstream exact version/license and run independent examples before admission."
+  ]
+}

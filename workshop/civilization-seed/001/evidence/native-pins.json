@@ -1,0 +1,329 @@
+[
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "forage/__init__.py",
+    "blob": "e45b6592f98e6b666b224f55ef50ada0e5340a72",
+    "sha256": "e95a09a6187fbdfe55b2015b9c1538be9f618237c8cd73dd49591800375ba936",
+    "local": "native/forage/__init__.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "forage/ledger.py",
+    "blob": "d75223a3693436169f0e8f2a5698e58a077542bb",
+    "sha256": "20109e9cdeb79fdfa21167ded3e0fa3f7f007dcaccf077f44f2863f24c99a19e",
+    "local": "native/forage/ledger.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "forage/scout.py",
+    "blob": "61e97716811b3e31abee0bfd8fda5717ccd9ca50",
+    "sha256": "833d8e399ac37c2b8548966faf0bf90a2d776e64d49ccd0dca2cb157903ac0d3",
+    "local": "native/forage/scout.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "fixtures/forage-001/owner-offered-stepper.json",
+    "blob": "472f2473a91365a075fff2d2f71d6f50d275f14f",
+    "sha256": "7738c22215ca755044b6fefa337ffd75a97d6e95a85e78ef44b7f8524d701e14",
+    "local": "native/fixtures/forage-001/owner-offered-stepper.json"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "fixtures/forage-001/owner-stepper-human-review.json",
+    "blob": "0f340f2a300a46863577bad02a9d74798969915b",
+    "sha256": "4cf87ab29ef123169cea185ace386cb21c95876670e29fbb5175112422361938",
+    "local": "native/fixtures/forage-001/owner-stepper-human-review.json"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "fixtures/forage-001/owner-stepper-operator-pickup.json",
+    "blob": "b7d300cc4f7b6cd0e5f51a8f4ad02df0252870a2",
+    "sha256": "753fe0a402b4b120f6f6b3b82c7bd6decd28823eb2b2b7075bb0e163c1c478e1",
+    "local": "native/fixtures/forage-001/owner-stepper-operator-pickup.json"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "tests/test_forage_001.py",
+    "blob": "f5f396462272ed3a2bd7b7b6d9a5317d8c547dd4",
+    "sha256": "f5544ad2eaf583ae7a3614370f7c30c55cf617885487fe5a58427fd76d0ec809",
+    "local": "native/tests/test_forage_001.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7a3ede43d635205bdf465a284f0053d7c0963b3c",
+    "path": "tests/test_forage_scout_002.py",
+    "blob": "581cff3353fe7df21fa7354bdb241074bc8832a3",
+    "sha256": "71d42873b551883f0aaff0576c74c9279cdc3f87ee048263a77282e15c41ea8f",
+    "local": "native/tests/test_forage_scout_002.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "a40d9ee1ee7d59c1d1dede6a0ba88ae7b99014c1",
+    "path": "question_first/robot_garden.py",
+    "blob": "8b2f69d18462857c0676bac5e1bec4e271d308d4",
+    "sha256": "00477f6feb735742a347a7d88bedccc885b1a38d05bf7bcd36e9a5ce6b2c54f0",
+    "local": "native/question_first/robot_garden.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "a40d9ee1ee7d59c1d1dede6a0ba88ae7b99014c1",
+    "path": "question_first/session.py",
+    "blob": "63cf610ba724cc338158cbdae7f68e71457c2094",
+    "sha256": "9949fce9a477b75cb2d91a09c65fa3c0b77fa84b8b5667457ae59d3ca3bbd29d",
+    "local": "native/question_first/session.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "a40d9ee1ee7d59c1d1dede6a0ba88ae7b99014c1",
+    "path": "question_first/gear_donor.py",
+    "blob": "30b345f4e305f61fb39c8bcad50b7403ed782f99",
+    "sha256": "9efcc14c8e84c694d7c6bdd819dc38f3d49963eeab11de2f41623e6e6314295d",
+    "local": "native/question_first/gear_donor.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "a40d9ee1ee7d59c1d1dede6a0ba88ae7b99014c1",
+    "path": "crank/runtime.py",
+    "blob": "35dc8953f24cd25fbaeb62343c4f6d04944507e5",
+    "sha256": "93342c06fac6571e2ca36ea06a977e1f93424e6df28d6b9fc1c3ba635edd5803",
+    "local": "native/crank/runtime.py"
+  },
+  {
+    "repo": "lemonPRESS",
+    "commit": "aae960f13d45eb4713460ed9660b7baf5ba3c473",
+    "path": "machine-book/edition.mjs",
+    "blob": "1b078f26da6f92c62d635ed78c967d1cd4862691",
+    "sha256": "ff1167d6973037a19b99f2f63e4bd01b54d7f336c6ec8f67b102fbbe886dbf0d",
+    "local": "native/machine-book/edition.mjs"
+  },
+  {
+    "repo": "lemonPRESS",
+    "commit": "aae960f13d45eb4713460ed9660b7baf5ba3c473",
+    "path": "machine-book/edition.test.mjs",
+    "blob": "19ad7bc3eb9ba0048460e193043f10de8b3f0951",
+    "sha256": "384d100e22a6e600abc8d0b3e71a35b7e7f0947cb91ca671f6898401182b85e1",
+    "local": "native/machine-book/edition.test.mjs"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/foundry-005/native/ghot/executor_pantry.py",
+    "blob": "96900a6a42276c9a1ad2aa99aa68694fcdf1b795",
+    "sha256": "2b0411e2f49f6905356385b7fffeeef5df61d59261c09384f84998f83781210e",
+    "local": "native/workshop/forge/foundry-005/native/ghot/executor_pantry.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/foundry-005/native/ghot/external_adapters.py",
+    "blob": "84d63a5f3f5e9b6f15a7b263d9a7356ded40497b",
+    "sha256": "eac79892ec203ed8541c9d0bef8578fcbc06d13bf9e0b62eec307583b27d5fbf",
+    "local": "native/workshop/forge/foundry-005/native/ghot/external_adapters.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/foundry-005/native/ghot/power_field.py",
+    "blob": "9ca30072b7552c82796cf02709d889ba1dd9efd5",
+    "sha256": "36a70249041153c2073070882ea0f94ac4a26b48c52dec1018f677308c53cfb4",
+    "local": "native/workshop/forge/foundry-005/native/ghot/power_field.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/foundry-005/native/ghot/reference_node.py",
+    "blob": "80aa9b3a5d64dac53888c10196ef126c75883d12",
+    "sha256": "897e69e874b830f5594ae9ddd3c2b4d25c8e02550f63a58415e6de262fc63da0",
+    "local": "native/workshop/forge/foundry-005/native/ghot/reference_node.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/foundry-005/native/ghot/relatte_identity.py",
+    "blob": "2b3b3ccb656e92597ba589735757667ed5bc1285",
+    "sha256": "3c20b45bc57809e92cb30ddca883cfedcffcdfb4027337bb4f242001332f067f",
+    "local": "native/workshop/forge/foundry-005/native/ghot/relatte_identity.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/foundry-005/native/capillary/capillary.py",
+    "blob": "00ab73148cebd04306f786aa6fbb6673f546a53b",
+    "sha256": "3df33c69a0d8987be177b4589e69e74502a74e306c11f819fbd0f893c4c08723",
+    "local": "native/workshop/forge/foundry-005/native/capillary/capillary.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/foundry-005/discovery.json",
+    "blob": "3fc464a2e9a2a79fe69070d18052002f1578c779",
+    "sha256": "589416f2a52286063e2cfda0ae58cadbb95909075f1b72e0aa057e4822a171f3",
+    "local": "native/workshop/forge/foundry-005/discovery.json"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/offline/static_memory.py",
+    "blob": "104771ffd31b0578bcfb8f92fe517706766bf714",
+    "sha256": "8309193ee84d7a02ee63a6c02e8ba77c3d9b33e2b0edd4a2ff9d41e1ae369674",
+    "local": "native/workshop/offline/static_memory.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/offline/ghot_archive.py",
+    "blob": "f1931fab139cad513b98c3fa7cdb5a64c1230e66",
+    "sha256": "e39364b80f5243aa0032254e70b532b15dbccff22072e050f8d24da78e5108c9",
+    "local": "native/workshop/offline/ghot_archive.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/offline/ghot_presence.py",
+    "blob": "4456da271491e770bbb838e3a915207342694a5b",
+    "sha256": "85ee5f7daf8c71e164112f3c5bb3cf0c9215fa76dc2f644e45727a34c8dc1a8e",
+    "local": "native/workshop/offline/ghot_presence.py"
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/haunted-projector-009/HAUNTED-PROJECTOR-009-PROOF.json",
+    "blob": "e56b62562b15a630e8e122a2b26e1320e7242cd0",
+    "sha256": "6cfe6a899ee59a04e046631157b0e5c49556c9bfedbb3b2d7b7311441d71316d",
+    "local": "evidence/recovered-sources/static-os/65fb7eea/workshop/forge/haunted-projector-009/HAUNTED-PROJECTOR-009-PROOF.json",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "static-os",
+    "commit": "3a694c3cc1ffc38386aa4d503b686636412ab235",
+    "path": "resurrection/init.c",
+    "blob": "41c4bcd0eabf08f4cded3f06fb5116572c6d07ba",
+    "sha256": "146a75c316a1864cca36a7b58c1e635f0365bffbbab7e1bad01f9ed07157d4d5",
+    "local": "evidence/recovered-sources/static-os/3a694c3c/resurrection/init.c",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "static-os",
+    "commit": "3a694c3cc1ffc38386aa4d503b686636412ab235",
+    "path": "living-ark/ark_shards.py",
+    "blob": "6f3900ab9794a5827a5bbff9a3ac3a3b01ae008f",
+    "sha256": "1bebaa6fd6b8b3eaa33553df75eb67ed654dbad272ce48ca55e40c52423bb377",
+    "local": "evidence/recovered-sources/static-os/3a694c3c/living-ark/ark_shards.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7bc551610421bd60a8dbf624d93d7a6682ce3987",
+    "path": "question_first/solid_body.py",
+    "blob": "ac426f2fba7ec2b9c0e4d5ad47bb28e5adf3e66c",
+    "sha256": "c20b9b6718e5dc006735672eac03857908435f591b69ab468f969a45b5c76ea1",
+    "local": "evidence/recovered-sources/static-os/7bc55161/question_first/solid_body.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "static-os",
+    "commit": "7bc551610421bd60a8dbf624d93d7a6682ce3987",
+    "path": "question_first/fabrication_request.py",
+    "blob": "fcfd96934b991a713dc2695db2bbc680a9607cb1",
+    "sha256": "da8b98ae84dd82ff7f0a3cbfc880244f2b95a0ea4f96bd05872efd1dd9ec0fe7",
+    "local": "evidence/recovered-sources/static-os/7bc55161/question_first/fabrication_request.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "static-os",
+    "commit": "03539a6c2c39be28395c0df57ecfb7234136c4e1",
+    "path": "forage/ledger.py",
+    "blob": "d75223a3693436169f0e8f2a5698e58a077542bb",
+    "sha256": "20109e9cdeb79fdfa21167ded3e0fa3f7f007dcaccf077f44f2863f24c99a19e",
+    "local": "evidence/recovered-sources/static-os/03539a6c/forage/ledger.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "GHoT",
+    "commit": "bd05633274da9165d32a0e11392d618fd5340054",
+    "path": "ghot/sovereign_print_shop_002.py",
+    "blob": "cdbb44f9f62444eac0c1b07a86350035c19eacfd",
+    "sha256": "f292414a652c8b6983ff87b8cbab1f964c68d482d7cff481adcf0f769435e97e",
+    "local": "evidence/recovered-sources/GHoT/bd056332/ghot/sovereign_print_shop_002.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "GHoT",
+    "commit": "11c4dbe2ba92f08ca04c48f99c6a3d0884a4663f",
+    "path": "ghot/living_workshop.py",
+    "blob": "7d0e3ec344122dc45174df02f9b7de15b95f080f",
+    "sha256": "63d2fb112ce138e3c1f6fe96f5c3df1a33ab194a23a67f7dce269761b50975ff",
+    "local": "evidence/recovered-sources/GHoT/11c4dbe2/ghot/living_workshop.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "GHoT",
+    "commit": "3d0ef810347fc6a8c63ee0aa407495a343c2732b",
+    "path": "ghot/ecology_router.py",
+    "blob": "85341973d247f4f433cdb61f74c0cfc8e6c23c5c",
+    "sha256": "d59b7dd49faf9808de1d69815f68e7b6b57d263b276cdd479683cfcf245e92fa",
+    "local": "evidence/recovered-sources/GHoT/3d0ef810/ghot/ecology_router.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "WebZ",
+    "commit": "6f8a39e78384c61805881a474acec46c774bf122",
+    "path": "bridge/mit-solve/infinite-fabricator.mjs",
+    "blob": "01b86cfa7ba7d531b7d76a522247b649d7f71eb9",
+    "sha256": "f03eff0c6b0b0917995529dc5f3f68a64434ed563e887b9a239f1633d66c9da2",
+    "local": "evidence/recovered-sources/WebZ/6f8a39e7/bridge/mit-solve/infinite-fabricator.mjs",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "carp-seed",
+    "commit": "660f5b0d6132e5de293ad73de85660b50a76f57b",
+    "path": "seed.py",
+    "blob": "e665dd3b6c92e179242becb97d182e50971821eb",
+    "sha256": "9bc670e8ee71ac1164872e6a067334cd010f0b303aa63265ed9866bdacbf275d",
+    "local": "evidence/recovered-sources/carp-seed/660f5b0d/seed.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "020f96b9501cd015fe940af4ff9b0c4ff0c9873b",
+    "path": "experiments/009/cartridge.py",
+    "blob": "a5ae6e6adc2c31a3fa120f444076b1333ffeae07",
+    "sha256": "9a8eb1a0514ccacb8756d823747328f792e7c8a3321e6eff8f7c8bf597e8396c",
+    "local": "evidence/recovered-sources/MOTIF/020f96b9/experiments/009/cartridge.py",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "f06fed6d055082fb9e9574037205bd4134b5ff68",
+    "path": "candidate-registry.json",
+    "blob": "3b03496659645ab604c54147c29ffb9d0941011c",
+    "sha256": "a66df3425f1d2f2476dd1a764a8160f9ba6084bd37f101c18f378eac97c7cce0",
+    "local": "evidence/recovered-sources/GRAFT/f06fed6d/candidate-registry.json",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "reLATTE",
+    "commit": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+    "path": "src/receiver.ts",
+    "blob": "8efb28c815dad6cf469cba11686b4c61a56c16e4",
+    "sha256": "3d1f2d0892d92531bcfc9bd63b09aedccf4615af1419c20f9c689994c26dc92f",
+    "local": "evidence/recovered-sources/reLATTE/d2f18b0a/src/receiver.ts",
+    "status": "recovered reference; NOT invoked in Genesis"
+  },
+  {
+    "repo": "reLATTE",
+    "commit": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+    "path": "src/ecology.ts",
+    "blob": "1758926a28abeb0603e5d9eab982ec43d195d3c2",
+    "sha256": "ce3c5a1a731c255ae32b46fd4c7c9b06a1af3b11249fdb9d7f3cbc4b7d9bcaed",
+    "local": "evidence/recovered-sources/reLATTE/d2f18b0a/src/ecology.ts",
+    "status": "recovered reference; NOT invoked in Genesis"
+  }
+]

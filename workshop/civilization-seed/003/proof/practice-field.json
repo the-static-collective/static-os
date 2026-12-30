@@ -1,0 +1,31 @@
+{
+  "schema": "village.field/v1",
+  "mode": "practice",
+  "item": "sealed identical water jugs (fictional)",
+  "need": 9,
+  "capacity": 3,
+  "checked_load": true,
+  "lots": [
+    {
+      "id": "lot-1",
+      "quantity": 5,
+      "identity": "checked",
+      "permission": "allowed",
+      "condition": "usable"
+    },
+    {
+      "id": "lot-2",
+      "quantity": 2,
+      "identity": "checked",
+      "permission": "allowed",
+      "condition": "usable"
+    },
+    {
+      "id": "lot-3",
+      "quantity": 4,
+      "identity": "checked",
+      "permission": "unknown",
+      "condition": "usable"
+    }
+  ]
+}

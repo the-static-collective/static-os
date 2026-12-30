@@ -1,0 +1,50 @@
+{
+  "schema": "genesis-quarry.capability/v1",
+  "id": "arts.choreography.candidate",
+  "family": "Other Arts",
+  "purpose": "Offer an optional three-gesture score and invite variation",
+  "evidence_level": "RESEARCH_CANDIDATE_NOT_ADMITTED",
+  "authority": "NONE",
+  "prerequisites": [
+    "human participation; explicit choice",
+    "source and license review before installing donor"
+  ],
+  "materials": [],
+  "tools": [
+    "paper or local text editor"
+  ],
+  "energy": {
+    "kind": "unknown; human time not metered"
+  },
+  "skills": [
+    "compare examples; preserve uncertainty"
+  ],
+  "provenance": {
+    "candidate": "p5.score",
+    "url": "https://www.processingfoundation.org/blog/negotiating-the-movement/",
+    "license": "not verified",
+    "status": "pointer from recovered Other Arts; no native execution"
+  },
+  "human_instructions": [
+    "Offer an optional three-gesture score and invite variation"
+  ],
+  "executable_instruments": [],
+  "alternative_embodiments": [
+    "manual paper specimen before software"
+  ],
+  "smallest_learning_specimen": "Offer an optional three-gesture score and invite variation",
+  "verification": [
+    "Demonstrate optional interpretation, no recording needed"
+  ],
+  "refusal_conditions": [
+    "unknown permissions, unsupported claims, or missing prerequisites"
+  ],
+  "limitations": [
+    "Candidate teaching specimen only; tool not installed or tested",
+    "Not a consumable-stock recipe unless actually appropriate"
+  ],
+  "descendant_capabilities": [],
+  "reconstruction": [
+    "Retain this card and the Other Arts source index; confirm upstream exact version/license and run independent examples before admission."
+  ]
+}

@@ -1,0 +1,14 @@
+{"schema":"genesis-quarry.arrivals/v1","synthetic":true,"authority":"NONE","manual_minutes":20,"parts":[
+ {"id":"A","grams":1,"material":"clean wood","identity":"identified","permission":true,"condition":"pass"},
+ {"id":"B","grams":1,"material":"clean wood","identity":"identified","permission":true,"condition":"pass"},
+ {"id":"C","grams":1,"material":"clean wood","identity":"identified","permission":true,"condition":"pass"},
+ {"id":"D","grams":1,"material":"clean wood","identity":"identified","permission":true,"condition":"pass"},
+ {"id":"E","grams":1,"material":"clean wood","identity":"identified","permission":true,"condition":"pass"},
+ {"id":"F","grams":1,"material":"clean wood","identity":"identified","permission":true,"condition":"pass"},
+ {"id":"G","grams":1,"material":"unknown","identity":"unknown","permission":true,"condition":"hold"},
+ {"id":"H","grams":1,"material":"clean wood","identity":"identified","permission":false,"condition":"pass"},
+ {"id":"I","grams":1,"material":"clean wood","identity":"identified","permission":true,"condition":"fail"}],
+ "gauge-card":{"grams":2,"material":"clean paper","identity":"identified","permission":true,"condition":"pass"},
+ "purpose":"Two pairs of already-separated blunt wooden layout tabs for noncritical craft layout. Synthetic image dimensions are not actual measurements.",
+ "limits":"No cutting, heat, disassembly, live electrical activity, physical handling or manufacture."
+}

@@ -1,0 +1,1 @@
+{"schema":"ghot.external-adapter-manifest/v0","adapter_id":"genesis-quarry-001","capabilities":[{"capability":"genesis.garage.plan.submit","protocol":"stdin-json/stdout-json-v0","command":"python3","args":["-B","submit.py"],"timeout_seconds":15,"limits":{"queue_only":true,"execution":false,"publication":false,"local_only":true,"hardware":false}}]}

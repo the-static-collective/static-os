@@ -1,0 +1,58 @@
+{
+  "FIRST-RAIN-003.zip": {
+    "sha256": "a2f15a9f85d3af8513432fc00d9051305251be9cfe88882e9adc8ea99c834812",
+    "bytes": 427222
+  },
+  "FIRST-RAIN-017.zip": {
+    "sha256": "f9c5ea13d034fcc0bf35fec3489f0be1089138fafe0594bfce487347afa7d113",
+    "bytes": 1507214
+  },
+  "PHOENIX-011-MYCELIUM.zip": {
+    "sha256": "6730a45bebd51e1c6920afd8973f9fe528cb7e1a9f03d3f91a281b6e2f56eebc",
+    "bytes": 41663
+  },
+  "ouroboros-001.zip": {
+    "sha256": "a16ee80cd8c6f41a635150b4f0d02f50cb092afd7bfba6592863351d9d413e9f",
+    "bytes": 9191
+  },
+  "ouroboros-002.zip": {
+    "sha256": "d1083117e093ed91fa91d21c01f0823d43e768ac9ac1cdc7fe8bac059d42f9aa",
+    "bytes": 11674
+  },
+  "ouroboros-003.zip": {
+    "sha256": "71e9ea32373a5d12d26cc375e8cb0532a3129fb5cb3508729f3cd7da69f2035a",
+    "bytes": 20655
+  },
+  "ouroboros-004.zip": {
+    "sha256": "5ba68d0454ce76170fc6891cc1f287a07d3ef2df907207babb284c5e39c0aa72",
+    "bytes": 21036
+  },
+  "ouroboros-005.zip": {
+    "sha256": "e21b96f8e3114404bd6e820558ad05842094f8621e79156ce52e570b28a92c73",
+    "bytes": 15401
+  },
+  "ouroboros-006.zip": {
+    "sha256": "fd592041e45663c52037f88a3401ded7c78581021e15103661711afc701d82fe",
+    "bytes": 27576
+  },
+  "ouroboros-007.zip": {
+    "sha256": "042522653b987c74825e6801ac59fb75e8db53809c01cfaead99d29cdc5c5ac0",
+    "bytes": 38220
+  },
+  "ouroboros-008.zip": {
+    "sha256": "3f688adc8a0d3612be6013b2da3ee9f72224b838d2960891e18cbfea4732ebea",
+    "bytes": 51559
+  },
+  "ouroboros-009.zip": {
+    "sha256": "848f1311f29be400a2de2082cbd788d42d800dd9060373a809262d4c5cfe66c1",
+    "bytes": 66715
+  },
+  "ouroboros-010.zip": {
+    "sha256": "666f020d4970fa86627bc331535fd41d9626da46cbd592bd2395dbb31c102cb6",
+    "bytes": 75881
+  },
+  "ouroboros-011.zip": {
+    "sha256": "d8d1152c9d12da2eb9e53df0be577649652df1bed22237ddf78ba832a2e107b6",
+    "bytes": 90127
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "village.reusable/v1",
+  "tool": {
+    "family": "ceil-div",
+    "divisor": 3
+  },
+  "route": {
+    "schema": "composing-hand.plan/v1",
+    "inputs": [
+      "admitted",
+      "field"
+    ],
+    "goals": [
+      "result"
+    ],
+    "steps": [
+      "village.inventory",
+      "village.allocate",
+      "village.batch",
+      "village.return"
+    ],
+    "cost": 4,
+    "budget": 12,
+    "allowed": [
+      "village.allocate",
+      "village.batch",
+      "village.inventory",
+      "village.return"
+    ],
+    "effects": "local-read-and-return-only",
+    "plan_sha256": "fdcfbed21c1c2e2d3df9bcf0753765c7d9bf97a91479bcc2e7a3ea1fb6c63c7a",
+    "status": "CANDIDATE",
+    "states": 5
+  },
+  "scope": "bounded arithmetic and typed input",
+  "contains_private_stock": false,
+  "authority": "NONE",
+  "recipient_admission_required": true
+}

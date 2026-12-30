@@ -1,0 +1,11 @@
+{
+  "schema": "genesis-quarry.gauge-design/v1",
+  "svg_sha256": "711964ce7ede8e9929e1f799dea825cae9e24ecd04852e91b8331d4d7cc68462",
+  "nominal_mm": [
+    30,
+    20
+  ],
+  "scale_mm": 100,
+  "verified": "declared SVG geometry only",
+  "physical_print": false
+}

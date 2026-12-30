@@ -1,0 +1,50 @@
+{
+  "schema": "genesis-quarry.capability/v1",
+  "id": "arts.culinary-knowledge.candidate",
+  "family": "Other Arts",
+  "purpose": "Write and compare two ingredient lists for a familiar recipe",
+  "evidence_level": "RESEARCH_CANDIDATE_NOT_ADMITTED",
+  "authority": "NONE",
+  "prerequisites": [
+    "human participation; explicit choice",
+    "source and license review before installing donor"
+  ],
+  "materials": [],
+  "tools": [
+    "paper or local text editor"
+  ],
+  "energy": {
+    "kind": "unknown; human time not metered"
+  },
+  "skills": [
+    "compare examples; preserve uncertainty"
+  ],
+  "provenance": {
+    "candidate": "Cooklang",
+    "url": "https://cooklang.org/",
+    "license": "not verified",
+    "status": "pointer from recovered Other Arts; no native execution"
+  },
+  "human_instructions": [
+    "Write and compare two ingredient lists for a familiar recipe"
+  ],
+  "executable_instruments": [],
+  "alternative_embodiments": [
+    "manual paper specimen before software"
+  ],
+  "smallest_learning_specimen": "Write and compare two ingredient lists for a familiar recipe",
+  "verification": [
+    "Check quantities and dietary constraints before real cooking"
+  ],
+  "refusal_conditions": [
+    "unknown permissions, unsupported claims, or missing prerequisites"
+  ],
+  "limitations": [
+    "Candidate teaching specimen only; tool not installed or tested",
+    "Not a consumable-stock recipe unless actually appropriate"
+  ],
+  "descendant_capabilities": [],
+  "reconstruction": [
+    "Retain this card and the Other Arts source index; confirm upstream exact version/license and run independent examples before admission."
+  ]
+}

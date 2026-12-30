@@ -1,0 +1,50 @@
+{
+  "schema": "genesis-quarry.capability/v1",
+  "id": "arts.origami.candidate",
+  "family": "Other Arts",
+  "purpose": "Fold a clean sheet into a simple pocket",
+  "evidence_level": "RESEARCH_CANDIDATE_NOT_ADMITTED",
+  "authority": "NONE",
+  "prerequisites": [
+    "human participation; explicit choice",
+    "source and license review before installing donor"
+  ],
+  "materials": [],
+  "tools": [
+    "paper or local text editor"
+  ],
+  "energy": {
+    "kind": "unknown; human time not metered"
+  },
+  "skills": [
+    "compare examples; preserve uncertainty"
+  ],
+  "provenance": {
+    "candidate": "ORIPA",
+    "url": "https://github.com/oripa/oripa",
+    "license": "not verified",
+    "status": "pointer from recovered Other Arts; no native execution"
+  },
+  "human_instructions": [
+    "Fold a clean sheet into a simple pocket"
+  ],
+  "executable_instruments": [],
+  "alternative_embodiments": [
+    "manual paper specimen before software"
+  ],
+  "smallest_learning_specimen": "Fold a clean sheet into a simple pocket",
+  "verification": [
+    "Compare the crease pattern with folded geometry"
+  ],
+  "refusal_conditions": [
+    "unknown permissions, unsupported claims, or missing prerequisites"
+  ],
+  "limitations": [
+    "Candidate teaching specimen only; tool not installed or tested",
+    "Not a consumable-stock recipe unless actually appropriate"
+  ],
+  "descendant_capabilities": [],
+  "reconstruction": [
+    "Retain this card and the Other Arts source index; confirm upstream exact version/license and run independent examples before admission."
+  ]
+}

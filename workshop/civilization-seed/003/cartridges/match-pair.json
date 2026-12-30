@@ -1,0 +1,75 @@
+{
+  "schema": "genesis-quarry.capability/v1",
+  "id": "craft.match-pair.v1",
+  "purpose": "Package two independently matched noncritical craft-layout tabs, with distinct provenance; repeatedly use the same reference gauge.",
+  "evidence_level": "DIGITAL_REUSE_ADMITTED_ONLY",
+  "authority": "NONE",
+  "prerequisites": [
+    "reference-gauge.v1",
+    "known source, condition and permission for each part",
+    "compatible nominal dimensions",
+    "calibration still valid"
+  ],
+  "materials": [
+    "two distinct already-separated blunt clean wooden tabs, 1g each in fixture"
+  ],
+  "tools": [
+    "same reusable reference gauge and sorting board"
+  ],
+  "energy": {
+    "modeled_minutes_per_pair": 3,
+    "physical_energy_measured": false
+  },
+  "skills": [
+    "compare dimensions and source claims",
+    "label distinct parts",
+    "avoid duplicate allocation"
+  ],
+  "source": {
+    "registry_id": "3af2e2063cd0edf5f8c62fb7a32a95b71c3474dfba3a4e1a3453f9527ca942ce",
+    "proof": "evidence/growth.json, independent-witness.json, continuation-witness.json",
+    "license": "private first-party source; review before redistribution"
+  },
+  "human_instructions": [
+    "Use only harmless noncritical craft pieces. Keep separate identities. Compare the dimensions against your independently checked template and record rather than assume fit. If origin, permission, geometry, or condition is unclear, keep that piece out of use.",
+    "Place two confirmed similar pieces in a labelled packet. Keep the gauge for the next batch."
+  ],
+  "executable": [
+    "growth.py:pair_recipes",
+    "register_capability.py",
+    "continuation.py",
+    "audit_continuation.py"
+  ],
+  "alternative_embodiments": [
+    "paper records paired by hand; would need its own witnessed teaching specimen"
+  ],
+  "smallest_learning_specimen": "Pair two identical clean small craft scraps; intentionally leave a third unknown or different one held.",
+  "verification": [
+    "fixed garage 0 pairs vs growing garage 2",
+    "separate batch after cold return 1 more pair with no new tools",
+    "withdrawn gauge or bad calibration blocks new work",
+    "mass conserved by original lot, no double allocation"
+  ],
+  "refusals": [
+    "held material",
+    "already allocated part",
+    "withdrawn gauge",
+    "bad calibration",
+    "insufficient stock or time"
+  ],
+  "limitations": [
+    "Simulated material and visual evidence only",
+    "matching rectangle and recorded source class do not establish real fit or safety",
+    "bounded two-element recipe generator, no arbitrary learning or synthesis"
+  ],
+  "descendants": [
+    {
+      "id": "workshop.reference-library.v1",
+      "status": "PROPOSED",
+      "purpose": "Keep independently checked dimensional standards for multiple noncritical crafts"
+    }
+  ],
+  "reconstruction": [
+    "Verify the exact parent archive and registry; run audit_growth.py then continuation.py and audit_continuation.py. Do not adopt private real-world data or effects from this cartridge."
+  ]
+}
